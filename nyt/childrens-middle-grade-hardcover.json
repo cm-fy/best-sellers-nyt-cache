@@ -5,120 +5,8 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 13,
-  "uri": "nyt://bestsellerslist/4052e0e6-9280-5cd5-bb9f-b82d538c63c3",
+  "uri": "nyt://bestsellerslist/f1e67f7f-d064-50d3-81c6-62a3f7552191",
   "books": [
-    {
-      "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/1665986808?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Stuart Gibbs",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781665986809.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "",
-      "book_uri": "nyt://book/a2b4c2ae-1d6f-51ae-bb9c-5efa356f3464",
-      "contributor": "by Stuart Gibbs. Illustrated by Ward Jenkins",
-      "contributor_note": "Illustrated by Ward Jenkins",
-      "created_date": "2026-11-18T17:05:44.466Z",
-      "dagger": 0,
-      "description": "Benjamin Ripley shares the true stories behind some of World War II’s most courageous spies. (Ages 8 to 12)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781665986809",
-      "publisher": "Simon & Schuster",
-      "rank": 1,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "TOTALLY TRUE TALES FROM WORLD WAR II",
-      "updated_date": "2026-11-18T17:05:44.466Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781665986809"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1665986808?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781665986809?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781665986809&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ftotally-true-tales-from-world-war-ii-stuart-gibbs%2F1149526077%3Fean%3D9781665986809&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTotally-True-Tales-from-World%2FStuart-Gibbs%2F9781665986809"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781665986809"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 10 to 14",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GQ6PGS7P?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Rick Riordan and Annabelle Oh",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217445981.jpg",
-      "book_image_height": 500,
-      "book_image_width": 343,
-      "book_review_link": "",
-      "book_uri": "nyt://book/0f8b6044-80a5-51b1-9013-df5b18e1d6b1",
-      "contributor": "by Rick Riordan and Annabelle Oh",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:18:37.398Z",
-      "dagger": 0,
-      "description": "Campers venture into the forest’s forbidden Wild Zone. (Ages 10 to 14)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217445981",
-      "publisher": "Random House",
-      "rank": 2,
-      "rank_last_week": 1,
-      "sunday_review_link": "",
-      "title": "THE WILD ZONE",
-      "updated_date": "2026-10-07T18:18:37.398Z",
-      "weeks_on_list": 7,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217445981"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GQ6PGS7P?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217445981?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217445981&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-wild-zone-rick-riordan%2F1150147982%3Fean%3D9798217445981&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFrom-World-Percy-Jackson-Wild%2FRick-Riordan%2F9798217445981"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217445981"
-        }
-      ]
-    },
     {
       "age_group": "Ages 8 and up",
       "amazon_product_url": "https://www.amazon.com/Complete-Cookbook-Young-Chefs/dp/1492670022?tag=thenewyorktim-20",
@@ -140,12 +28,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781492670025",
       "publisher": "Sourcebooks Jabberwocky",
-      "rank": 3,
-      "rank_last_week": 2,
+      "rank": 1,
+      "rank_last_week": 3,
       "sunday_review_link": "",
       "title": "THE COMPLETE COOKBOOK FOR YOUNG CHEFS",
       "updated_date": "2026-03-04T23:40:05.9Z",
-      "weeks_on_list": 295,
+      "weeks_on_list": 296,
       "isbns": [
         {
           "isbn10": "",
@@ -176,282 +64,58 @@
       ]
     },
     {
-      "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/0063515105?tag=thenewyorktim-20",
+      "age_group": "Ages 10 to 14",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GQ6PGS7P?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Lois Lowry",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063515109.jpg",
+      "author": "Rick Riordan and Annabelle Oh",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217445981.jpg",
       "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "https://www.nytimes.com/2026/09/25/books/review/lois-lowry-building-903.html",
-      "book_uri": "nyt://book/b7066fde-7f8c-5937-9610-7293f47f2301",
-      "contributor": "by Lois Lowry",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:18:37.525Z",
-      "dagger": 0,
-      "description": "Tessa delves into the mystery of her missing twin brother, Theo. (Ages 8 to 12)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063515109",
-      "publisher": "Clarion",
-      "rank": 4,
-      "rank_last_week": 4,
-      "sunday_review_link": "",
-      "title": "BUILDING 903",
-      "updated_date": "2026-10-07T18:18:37.525Z",
-      "weeks_on_list": 7,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780063515109"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063515105?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063515109?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063515109&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fbuilding-903-lois-lowry%2F1148965492%3Fean%3D9780063515109&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBuilding%2FLois-Lowry%2F9780063515109"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063515109"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/1250424992?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Aaron Blabey",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250424990.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
+      "book_image_width": 343,
       "book_review_link": "",
-      "book_uri": "nyt://book/77e03599-0421-5285-9ebf-1642ceffd419",
-      "contributor": "by Aaron Blabey",
+      "book_uri": "nyt://book/0f8b6044-80a5-51b1-9013-df5b18e1d6b1",
+      "contributor": "by Rick Riordan and Annabelle Oh",
       "contributor_note": "",
-      "created_date": "2026-10-07T22:08:31.992Z",
+      "created_date": "2026-10-07T18:18:37.398Z",
       "dagger": 0,
-      "description": "An 11-year-old named Griff is Earth’s last hope against an extraterrestrial threat. (Ages 8 to 12)",
+      "description": "Campers venture into the forest’s forbidden Wild Zone. (Ages 10 to 14)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781250424990",
-      "publisher": "Odd Dot",
-      "rank": 5,
-      "rank_last_week": 6,
+      "primary_isbn13": "9798217445981",
+      "publisher": "Random House",
+      "rank": 2,
+      "rank_last_week": 2,
       "sunday_review_link": "",
-      "title": "GAME OF PETS: THE BOY WHO KNEW TOO MUCH",
-      "updated_date": "2026-10-07T22:08:31.992Z",
-      "weeks_on_list": 7,
+      "title": "THE WILD ZONE",
+      "updated_date": "2026-10-07T18:18:37.398Z",
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781250424990"
+          "isbn13": "9798217445981"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250424992?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0GQ6PGS7P?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250424990?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250424990&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fgame-of-pets-book-1-aaron-blabey%2F1148921652%3Fean%3D9781250424990&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FGame-Pets-Book%2FAaron-Blabey%2F9781250424990"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250424990"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/1546185941?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Kara LaReau",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781546185949.jpg",
-      "book_image_height": 500,
-      "book_image_width": 351,
-      "book_review_link": "https://www.nytimes.com/2026/10/16/books/review/rebecca-daphne-dumaurier-kids-novel-licorice-kara-lareau.html",
-      "book_uri": "nyt://book/d27f0683-9a1c-539f-829d-875cc8571c38",
-      "contributor": "by Kara LaReau. Illustrated by Kelly Murphy",
-      "contributor_note": "Illustrated by Kelly Murphy",
-      "created_date": "2026-10-28T17:47:49.26Z",
-      "dagger": 0,
-      "description": "Kitty feels like she's living in the shadow of Max's former cat, Licorice. (Ages 8 to 12)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781546185949",
-      "publisher": "Scholastic",
-      "rank": 6,
-      "rank_last_week": 8,
-      "sunday_review_link": "",
-      "title": "LICORICE",
-      "updated_date": "2026-10-28T17:47:49.26Z",
-      "weeks_on_list": 4,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781546185949"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1546185941?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781546185949?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217445981?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781546185949&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Flicorice-kara-lareau%2F1148764998%3Fean%3D9781546185949&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217445981&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-wild-zone-rick-riordan%2F1150147982%3Fean%3D9798217445981&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLicorice%2FKara-Lareau%2F9781546185949"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFrom-World-Percy-Jackson-Wild%2FRick-Riordan%2F9798217445981"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781546185949"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/B0G432W2KC?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Eiko Kadono",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217236558.jpg",
-      "book_image_height": 500,
-      "book_image_width": 317,
-      "book_review_link": "",
-      "book_uri": "nyt://book/49e68640-575e-5956-9944-5c694e2e217b",
-      "contributor": "by Eiko Kadono. Illustrated by Yuta Onoda",
-      "contributor_note": "Illustrated by Yuta Onoda",
-      "created_date": "2026-11-18T17:05:44.604Z",
-      "dagger": 0,
-      "description": "When Kiki turns 13, she follows the witches’ tradition of living in another town for a year, the seaside village of Koriko; translated by Emily Balistrieri. (Ages 8 to 12)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217236558",
-      "publisher": "Delacorte",
-      "rank": 7,
-      "rank_last_week": 5,
-      "sunday_review_link": "",
-      "title": "KIKI'S DELIVERY SERVICE",
-      "updated_date": "2026-11-18T17:05:44.604Z",
-      "weeks_on_list": 12,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217236558"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0G432W2KC?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217236558?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217236558&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fkikis-delivery-service-eiko-kadono%2F1102380864%3Fean%3D9798217236558&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FKikis-Delivery-Service-Deluxe%2FEiko-Kadono%2F9798217236558"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217236558"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/0063221179?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Katherine Applegate",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063221178.jpg",
-      "book_image_height": 500,
-      "book_image_width": 352,
-      "book_review_link": "",
-      "book_uri": "nyt://book/da28fcee-aaa3-59b1-8196-199383f1716d",
-      "contributor": "by Katherine Applegate",
-      "contributor_note": "",
-      "created_date": "2026-05-13T17:27:20.403Z",
-      "dagger": 0,
-      "description": "A homeless pup patiently waits for her “special person.” (Ages 8 to 12)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063221178",
-      "publisher": "Storytide",
-      "rank": 8,
-      "rank_last_week": 7,
-      "sunday_review_link": "",
-      "title": "WOMBAT WAITING",
-      "updated_date": "2026-05-13T17:27:20.403Z",
-      "weeks_on_list": 27,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780063221178"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063221179?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063221178?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063221178&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwombat-waiting-katherine-applegate%2F1148362930%3Fean%3D9780063221178&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWombat-Waiting%2FKatherine-Applegate%2F9780063221178"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063221178"
+          "url": "https://bookshop.org/a/3546/9798217445981"
         }
       ]
     },
@@ -468,7 +132,7 @@
       "book_uri": "nyt://book/ae6bd2cf-a5d7-535a-99dd-ca8e283c2b01",
       "contributor": "by R.J. Palacio",
       "contributor_note": "",
-      "created_date": "2026-11-18T17:05:44.734Z",
+      "created_date": "2026-11-25T16:39:24.727Z",
       "dagger": 0,
       "description": "A boy with a facial deformity starts school. (Ages 8 to 12)",
       "first_chapter_link": "",
@@ -476,12 +140,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780375869020",
       "publisher": "Knopf",
-      "rank": 9,
-      "rank_last_week": 3,
+      "rank": 3,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "WONDER",
-      "updated_date": "2026-11-18T17:05:44.734Z",
-      "weeks_on_list": 569,
+      "updated_date": "2026-11-25T16:39:24.727Z",
+      "weeks_on_list": 570,
       "isbns": [
         {
           "isbn10": "",
@@ -513,6 +177,342 @@
     },
     {
       "age_group": "Ages 8 to 12",
+      "amazon_product_url": "https://www.amazon.com/Complete-Baking-Book-Young-Chefs/dp/1492677698?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "America's Test Kitchen Kids",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781492677697.jpg",
+      "book_image_height": 421,
+      "book_image_width": 330,
+      "book_review_link": "",
+      "book_uri": "nyt://book/cfc8a4ea-1d7f-521c-81db-e806d80f4468",
+      "contributor": "by America's Test Kitchen Kids",
+      "contributor_note": "",
+      "created_date": "2026-03-25T22:37:42.847Z",
+      "dagger": 0,
+      "description": "One hundred plus kid-tested baking recipes. (Ages 8 to 12)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781492677697",
+      "publisher": "Sourcebooks Explore",
+      "rank": 4,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE COMPLETE BAKING BOOK FOR YOUNG CHEFS",
+      "updated_date": "2026-03-25T22:37:42.847Z",
+      "weeks_on_list": 85,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781492677697"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/Complete-Baking-Book-Young-Chefs/dp/1492677698?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781492677697?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781492677697&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-complete-baking-book-for-young-chefs-americas-test-kitchen-kids%2F1139339041%3Fean%3D9781492677697&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BCOMPLETE%2BBAKING%2BBOOK%2BFOR%2BYOUNG%2BCHEFS%2FAmerica%2527s%2BTest%2BKitchen%2BKids%2F9781492677697"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781492677697"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 8 to 12",
+      "amazon_product_url": "https://www.amazon.com/dp/0063515105?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Lois Lowry",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063515109.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "https://www.nytimes.com/2026/09/25/books/review/lois-lowry-building-903.html",
+      "book_uri": "nyt://book/b7066fde-7f8c-5937-9610-7293f47f2301",
+      "contributor": "by Lois Lowry",
+      "contributor_note": "",
+      "created_date": "2026-10-07T18:18:37.525Z",
+      "dagger": 0,
+      "description": "Tessa delves into the mystery of her missing twin brother, Theo. (Ages 8 to 12)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780063515109",
+      "publisher": "Clarion",
+      "rank": 5,
+      "rank_last_week": 4,
+      "sunday_review_link": "",
+      "title": "BUILDING 903",
+      "updated_date": "2026-10-07T18:18:37.525Z",
+      "weeks_on_list": 8,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780063515109"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0063515105?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780063515109?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063515109&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fbuilding-903-lois-lowry%2F1148965492%3Fean%3D9780063515109&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBuilding%2FLois-Lowry%2F9780063515109"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780063515109"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 8 to 12",
+      "amazon_product_url": "https://www.amazon.com/dp/1546185941?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Kara LaReau",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781546185949.jpg",
+      "book_image_height": 500,
+      "book_image_width": 351,
+      "book_review_link": "https://www.nytimes.com/2026/10/16/books/review/rebecca-daphne-dumaurier-kids-novel-licorice-kara-lareau.html",
+      "book_uri": "nyt://book/d27f0683-9a1c-539f-829d-875cc8571c38",
+      "contributor": "by Kara LaReau. Illustrated by Kelly Murphy",
+      "contributor_note": "Illustrated by Kelly Murphy",
+      "created_date": "2026-10-28T17:47:49.26Z",
+      "dagger": 0,
+      "description": "Kitty feels like she's living in the shadow of Max's former cat, Licorice. (Ages 8 to 12)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781546185949",
+      "publisher": "Scholastic",
+      "rank": 6,
+      "rank_last_week": 6,
+      "sunday_review_link": "",
+      "title": "LICORICE",
+      "updated_date": "2026-10-28T17:47:49.26Z",
+      "weeks_on_list": 5,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781546185949"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1546185941?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781546185949?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781546185949&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Flicorice-kara-lareau%2F1148764998%3Fean%3D9781546185949&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLicorice%2FKara-Lareau%2F9781546185949"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781546185949"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 8 to 12",
+      "amazon_product_url": "https://www.amazon.com/dp/1250424992?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Aaron Blabey",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250424990.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/77e03599-0421-5285-9ebf-1642ceffd419",
+      "contributor": "by Aaron Blabey",
+      "contributor_note": "",
+      "created_date": "2026-10-07T22:08:31.992Z",
+      "dagger": 0,
+      "description": "An 11-year-old named Griff is Earth’s last hope against an extraterrestrial threat. (Ages 8 to 12)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250424990",
+      "publisher": "Odd Dot",
+      "rank": 7,
+      "rank_last_week": 5,
+      "sunday_review_link": "",
+      "title": "GAME OF PETS: THE BOY WHO KNEW TOO MUCH",
+      "updated_date": "2026-10-07T22:08:31.992Z",
+      "weeks_on_list": 8,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250424990"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250424992?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250424990?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250424990&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fgame-of-pets-book-1-aaron-blabey%2F1148921652%3Fean%3D9781250424990&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FGame-Pets-Book%2FAaron-Blabey%2F9781250424990"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250424990"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 8 to 12",
+      "amazon_product_url": "https://www.amazon.com/dp/1665986808?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Stuart Gibbs",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781665986809.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/a2b4c2ae-1d6f-51ae-bb9c-5efa356f3464",
+      "contributor": "by Stuart Gibbs. Illustrated by Ward Jenkins",
+      "contributor_note": "Illustrated by Ward Jenkins",
+      "created_date": "2026-11-18T17:05:44.466Z",
+      "dagger": 0,
+      "description": "Benjamin Ripley shares the true stories behind some of World War II’s most courageous spies. (Ages 8 to 12)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781665986809",
+      "publisher": "Simon & Schuster",
+      "rank": 8,
+      "rank_last_week": 1,
+      "sunday_review_link": "",
+      "title": "TOTALLY TRUE TALES FROM WORLD WAR II",
+      "updated_date": "2026-11-18T17:05:44.466Z",
+      "weeks_on_list": 2,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781665986809"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1665986808?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781665986809?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781665986809&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ftotally-true-tales-from-world-war-ii-stuart-gibbs%2F1149526077%3Fean%3D9781665986809&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTotally-True-Tales-from-World%2FStuart-Gibbs%2F9781665986809"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781665986809"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 8 to 12",
+      "amazon_product_url": "https://www.amazon.com/dp/0063221179?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Katherine Applegate",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063221178.jpg",
+      "book_image_height": 500,
+      "book_image_width": 352,
+      "book_review_link": "",
+      "book_uri": "nyt://book/da28fcee-aaa3-59b1-8196-199383f1716d",
+      "contributor": "by Katherine Applegate",
+      "contributor_note": "",
+      "created_date": "2026-05-13T17:27:20.403Z",
+      "dagger": 0,
+      "description": "A homeless pup patiently waits for her “special person.” (Ages 8 to 12)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780063221178",
+      "publisher": "Storytide",
+      "rank": 9,
+      "rank_last_week": 8,
+      "sunday_review_link": "",
+      "title": "WOMBAT WAITING",
+      "updated_date": "2026-05-13T17:27:20.403Z",
+      "weeks_on_list": 28,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780063221178"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0063221179?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780063221178?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063221178&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwombat-waiting-katherine-applegate%2F1148362930%3Fean%3D9780063221178&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWombat-Waiting%2FKatherine-Applegate%2F9780063221178"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780063221178"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 8 to 12",
       "amazon_product_url": "https://www.amazon.com/dp/1464246025?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -533,11 +533,11 @@
       "primary_isbn13": "9781464246029",
       "publisher": "Stonefruit Studio",
       "rank": 10,
-      "rank_last_week": 9,
+      "rank_last_week": 10,
       "sunday_review_link": "",
       "title": "THIS IS A DOOR",
       "updated_date": "2026-11-04T19:53:51.735Z",
-      "weeks_on_list": 3,
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",

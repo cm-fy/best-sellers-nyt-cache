@@ -5,173 +5,117 @@
   "normal_list_ends_at": 15,
   "updated": "WEEKLY",
   "list_id": 704,
-  "uri": "nyt://bestsellerslist/2dc50b40-8297-5ddb-8a4d-60765725ddaf",
+  "uri": "nyt://bestsellerslist/71a04e09-8758-5bd0-840e-29a47d1f8588",
   "books": [
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GPJPND4T?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/B0G75CYLYX?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Janet Evanovich",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781668069738.jpg",
+      "author": "Nora Roberts",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250431370.jpg",
       "book_image_height": 500,
-      "book_image_width": 329,
+      "book_image_width": 335,
       "book_review_link": "",
-      "book_uri": "nyt://book/29fee809-79d9-52b9-8b5d-687b2eeaedd7",
-      "contributor": "by Janet Evanovich",
+      "book_uri": "nyt://book/d4c7a552-0a8e-5f27-8e17-9a10978585b5",
+      "contributor": "by Nora Roberts",
       "contributor_note": "",
-      "created_date": "2026-11-18T17:05:46.315Z",
+      "created_date": "2026-11-25T16:39:26.699Z",
       "dagger": 0,
-      "description": "The 32nd book in the Stephanie Plum series. Newly married, Stephanie needs to find a bond jumper and an invisible stalker.",
+      "description": "Thirteen-year-old Neve McShane learns of her magical heritage and is tasked with stopping a growing darkness.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781668069738",
-      "publisher": "Atria",
+      "primary_isbn13": "9781250431370",
+      "publisher": "St. Martin's",
       "rank": 1,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "SPLIT SECOND",
-      "updated_date": "2026-11-18T17:05:46.315Z",
+      "title": "BIRTH OF THE WITCH",
+      "updated_date": "2026-11-25T16:39:26.699Z",
       "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781668069738"
+          "isbn13": "9781250431370"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GPJPND4T?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0G75CYLYX?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781668069738?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781250431370?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668069738&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsplit-second-janet-evanovich%2F1149664332%3Fean%3D9781668069738&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250431370&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fbirth-of-the-witch-nora-roberts%2F1148909813%3Fean%3D9781250431370&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSplit-Second%2FJanet-Evanovich%2F9781668069707"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBirth-Witch%2FNora-Roberts%2F9781250431363"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781668069738"
+          "url": "https://bookshop.org/a/3546/9781250431370"
         }
       ]
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GQZ8S2PZ?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GSJ5HZCR?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "David Baldacci",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781538758090.jpg",
+      "author": "Matt Dinniman",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217192199.jpg",
       "book_image_height": 500,
-      "book_image_width": 331,
+      "book_image_width": 347,
       "book_review_link": "",
-      "book_uri": "nyt://book/2b30ca4b-e640-5843-b5e5-3cc8d2441e65",
-      "contributor": "by David Baldacci",
+      "book_uri": "nyt://book/7f364c29-4e57-5e33-93ea-929d07e14c14",
+      "contributor": "by Matt Dinniman",
       "contributor_note": "",
-      "created_date": "2026-11-18T17:05:46.443Z",
+      "created_date": "2026-11-25T16:39:26.835Z",
       "dagger": 0,
-      "description": "The fourth book in the 6:20 Man series. Travis Devine’s investigation uncovers a cabal intent on changing the global balance of power.",
+      "description": "A Coast Guard vet named Carl and his ex-girlfriend’s cat, Princess Donut, are trapped in a fantasy dungeon.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781538758090",
-      "publisher": "Grand Central",
+      "primary_isbn13": "9798217192199",
+      "publisher": "Ace",
       "rank": 2,
-      "rank_last_week": 0,
+      "rank_last_week": 6,
       "sunday_review_link": "",
-      "title": "ALL IN",
-      "updated_date": "2026-11-18T17:05:46.443Z",
-      "weeks_on_list": 1,
+      "title": "DUNGEON CRAWLER CARL",
+      "updated_date": "2026-11-25T16:39:26.835Z",
+      "weeks_on_list": 46,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781538758090"
+          "isbn13": "9798217192199"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GQZ8S2PZ?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0GSJ5HZCR?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781538758090?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217192199?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538758090&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fall-in-david-baldacci%2F1149880732%3Fean%3D9781538758090&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217192199&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdungeon-crawler-carl-matt-dinniman%2F1145437169%3Fean%3D9798217192199&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAll%2FDavid-Baldacci%2F9781538758069"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDungeon-Crawler-Carl-Deluxe%2FMatt-Dinniman%2F9798217192199"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781538758090"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1639739130?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Sarah J. Maas",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781639739134.jpg",
-      "book_image_height": 500,
-      "book_image_width": 327,
-      "book_review_link": "",
-      "book_uri": "nyt://book/4b77005a-d34d-5bee-8a88-f8bacc2601c1",
-      "contributor": "by Sarah J. Maas",
-      "contributor_note": "",
-      "created_date": "2026-11-04T19:00:06.185Z",
-      "dagger": 0,
-      "description": "The sixth book in the \"Court of Thorns and Roses\" series. Former alliances must be restored to fight the threat of Koschei the Deathless.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781639739134",
-      "publisher": "Bloomsbury",
-      "rank": 3,
-      "rank_last_week": 1,
-      "sunday_review_link": "",
-      "title": "A COURT OF SPLINTERED HARMONY",
-      "updated_date": "2026-11-04T19:00:06.185Z",
-      "weeks_on_list": 3,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781639739134"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1639739130?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781639739134?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781639739134&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fa-court-of-splintered-harmony-sarah-j-maas%2F1151104530%3Fean%3D9781639739134&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCourt-Splintered-Harmony%2FSarah-J-Maas%2F9781639739134"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781639739134"
+          "url": "https://bookshop.org/a/3546/9798217192199"
         }
       ]
     },
@@ -196,12 +140,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781668236512",
       "publisher": "Atria",
-      "rank": 4,
-      "rank_last_week": 2,
+      "rank": 3,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "THEO OF GOLDEN",
       "updated_date": "2026-03-04T23:40:20.88Z",
-      "weeks_on_list": 50,
+      "weeks_on_list": 51,
       "isbns": [
         {
           "isbn10": "",
@@ -233,6 +177,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1639739130?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Sarah J. Maas",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781639739134.jpg",
+      "book_image_height": 500,
+      "book_image_width": 327,
+      "book_review_link": "",
+      "book_uri": "nyt://book/4b77005a-d34d-5bee-8a88-f8bacc2601c1",
+      "contributor": "by Sarah J. Maas",
+      "contributor_note": "",
+      "created_date": "2026-11-04T19:00:06.185Z",
+      "dagger": 0,
+      "description": "The sixth book in the \"Court of Thorns and Roses\" series. Former alliances must be restored to fight the threat of Koschei the Deathless.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781639739134",
+      "publisher": "Bloomsbury",
+      "rank": 4,
+      "rank_last_week": 3,
+      "sunday_review_link": "",
+      "title": "A COURT OF SPLINTERED HARMONY",
+      "updated_date": "2026-11-04T19:00:06.185Z",
+      "weeks_on_list": 4,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781639739134"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1639739130?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781639739134?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781639739134&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fa-court-of-splintered-harmony-sarah-j-maas%2F1151104530%3Fean%3D9781639739134&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCourt-Splintered-Harmony%2FSarah-J-Maas%2F9781639739134"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781639739134"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1954118813?tag=thenewyorktim-20&linkCode=osi&th=1&psc=1",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -253,11 +253,11 @@
       "primary_isbn13": "9781954118812",
       "publisher": "Spiegel & Grau",
       "rank": 5,
-      "rank_last_week": 4,
+      "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "THE CALAMITY CLUB",
       "updated_date": "2026-05-13T21:30:50.865Z",
-      "weeks_on_list": 28,
+      "weeks_on_list": 29,
       "isbns": [
         {
           "isbn10": "",
@@ -289,57 +289,113 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593820258?tag=thenewyorktim-20&linkCode=osi&th=1&psc=1",
+      "amazon_product_url": "https://www.amazon.com/dp/1682816745?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Matt Dinniman",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593820254.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
+      "author": "Abigail Owen",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781682816745.jpg",
+      "book_image_height": 500,
+      "book_image_width": 309,
       "book_review_link": "",
-      "book_uri": "nyt://book/e3ca1e41-0c69-5bc3-9f5c-e4668af53e44",
-      "contributor": "by Matt Dinniman",
+      "book_uri": "nyt://book/0a3c4cbb-e620-5c46-8a05-176f77279613",
+      "contributor": "by Abigail Owen",
       "contributor_note": "",
-      "created_date": "2026-10-21T17:57:40.507Z",
+      "created_date": "2026-11-25T16:39:26.974Z",
       "dagger": 0,
-      "description": "A Coast Guard vet named Carl and his ex-girlfriend’s cat, Princess Donut, are trapped in a fantasy dungeon.",
+      "description": "The third book in the Crucible series. Shifts in power happen at the same time that a hidden enemy poses a threat.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780593820254",
-      "publisher": "Ace",
+      "primary_isbn13": "9781682816745",
+      "publisher": "Red Tower",
       "rank": 6,
-      "rank_last_week": 7,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "DUNGEON CRAWLER CARL",
-      "updated_date": "2026-10-21T17:57:40.507Z",
-      "weeks_on_list": 45,
+      "title": "THE WRATH GODS REAP",
+      "updated_date": "2026-11-25T16:39:26.974Z",
+      "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780593820254"
+          "isbn13": "9781682816745"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593820258?tag=thenewyorktim-20&linkCode=osi&th=1&psc=1"
+          "url": "https://www.amazon.com/dp/1682816745?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593820254?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781682816745?at=10lIEQ"
         },
         {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593820254&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdungeon-crawler-carl-matt-dinniman%2F1145437169%3Fean%3D9780593820254&intsrc=APIG_15890"
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781682816745&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwrath-gods-reap-abigail-owen%2F1148169225%3Fean%3D9781682816745&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDungeon-Crawler-Carl%2FMatt-Dinniman%2F9780593820254"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWrath-Gods-Reap%2FAbigail-Owen%2F9781682816745"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593820254"
+          "url": "https://bookshop.org/a/3546/9781682816745"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1662545630?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Rebecca Yarros",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781662545634.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/6732c6b9-8931-5f5a-93b8-d52aa04cbf35",
+      "contributor": "by Rebecca Yarros",
+      "contributor_note": "",
+      "created_date": "2026-11-25T16:51:25.119Z",
+      "dagger": 0,
+      "description": "After a tragedy during a storm, Callista is stranded on an island, where she develops a relationship with her fiancé’s cousin.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781662545634",
+      "publisher": "Montlake",
+      "rank": 7,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "PECULIAR STARS",
+      "updated_date": "2026-11-25T16:51:25.119Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781662545634"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1662545630?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781420541212?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781662545634&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fpeculiar-stars-rebecca-yarros%2F1150032493%3Fean%3D9781662545634&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPeculiar-Stars-Deluxe%2FRebecca-Yarros%2F9781662545634"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781662545634"
         }
       ]
     },
@@ -364,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780385550543",
       "publisher": "Doubleday",
-      "rank": 7,
-      "rank_last_week": 6,
+      "rank": 8,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "THE FRENCH ILLUSION",
       "updated_date": "2026-10-07T18:18:44.279Z",
-      "weeks_on_list": 7,
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -401,6 +457,286 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1668224631?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Mary Beth Keane",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668224632.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/dd9fcf8b-8e7b-5845-ad86-afe0cb7d240d",
+      "contributor": "by Mary Beth Keane",
+      "contributor_note": "",
+      "created_date": "2026-11-18T17:05:42.52Z",
+      "dagger": 0,
+      "description": "After a tragedy in Ireland in the 1960s, a father chooses to send his 11 grieving sons in different directions.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781668224632",
+      "publisher": "Scribner",
+      "rank": 9,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "WHALE HARBOR",
+      "updated_date": "2026-11-18T17:05:42.52Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781668224632"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1668224631?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781668224632?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668224632&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwhale-harbor-mary-beth-keane%2F1149510265%3Fean%3D9781668224632&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWhale-Harbor%2FMary-Beth-Keane%2F9781668224632"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781668224632"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/059397333X?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Danielle Steel",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593973332.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/a7c2fafe-2ecb-56c2-b7ed-aa708889cf55",
+      "contributor": "by Danielle Steel",
+      "contributor_note": "",
+      "created_date": "2026-11-25T16:39:27.237Z",
+      "dagger": 0,
+      "description": "A widow and a widower begin spending time together and question whether their later-life relationship can become something more.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780593973332",
+      "publisher": "Delacorte",
+      "rank": 10,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "CELEBRATION",
+      "updated_date": "2026-11-25T16:39:27.237Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780593973332"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/059397333X?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593973332?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593973332&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcelebration-danielle-steel%2F1149500922%3Fean%3D9780593973332&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCelebration%2FDanielle-Steel%2F9780593973332"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593973332"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "http://www.amazon.com/The-Nightingale-Kristin-Hannah/dp/0312577222?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Kristin Hannah",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250080400.jpg",
+      "book_image_height": 195,
+      "book_image_width": 128,
+      "book_review_link": "",
+      "book_uri": "nyt://book/8a85f33a-5d68-560b-9eb4-6979ba3331bc",
+      "contributor": "by Kristin Hannah",
+      "contributor_note": "",
+      "created_date": "2026-11-25T16:39:27.382Z",
+      "dagger": 0,
+      "description": "Two sisters are separated in World War II France: one in the countryside, the other in Paris.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250080400",
+      "publisher": "St. Martin's Griffin",
+      "rank": 11,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE NIGHTINGALE",
+      "updated_date": "2026-11-25T16:39:27.382Z",
+      "weeks_on_list": 89,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250080400"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "http://www.amazon.com/The-Nightingale-Kristin-Hannah/dp/0312577222?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250080400?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250080400&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-nightingale-kristin-hannah%2F1119169484%3Fean%3D9781250080400&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BNIGHTINGALE%2FKristin%2BHannah%2F9781250080400"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250080400"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1538758067?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "David Baldacci",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781538758069.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "",
+      "book_uri": "nyt://book/7eaf6c47-10b6-5ef2-a638-f2ce108f5639",
+      "contributor": "by David Baldacci",
+      "contributor_note": "",
+      "created_date": "2026-11-18T17:05:42.22Z",
+      "dagger": 0,
+      "description": "The fourth book in the 6:20 Man series. Travis Devine’s investigation uncovers a cabal intent on changing the global balance of power.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781538758069",
+      "publisher": "Grand Central",
+      "rank": 12,
+      "rank_last_week": 2,
+      "sunday_review_link": "",
+      "title": "ALL IN",
+      "updated_date": "2026-11-18T17:05:42.22Z",
+      "weeks_on_list": 2,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781538758069"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1538758067?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781538758069?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538758069&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fall-in-david-baldacci%2F1149880732%3Fean%3D9781538758069&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAll%2FDavid-Baldacci%2F9781538758069"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781538758069"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1250284546?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Sally Hepworth",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250284549.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/5f243b1b-9205-5936-bccb-e00e106cc594",
+      "contributor": "by Sally Hepworth",
+      "contributor_note": "",
+      "created_date": "2026-04-29T16:56:33.551Z",
+      "dagger": 0,
+      "description": "An elderly woman who was once Australia’s youngest convicted murderer tries to keep her previous life hidden.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250284549",
+      "publisher": "St. Martin's",
+      "rank": 13,
+      "rank_last_week": 15,
+      "sunday_review_link": "",
+      "title": "MAD MABEL",
+      "updated_date": "2026-04-29T16:56:33.551Z",
+      "weeks_on_list": 12,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250284549"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250284546?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250284549?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250284549&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fmad-mabel-sally-hepworth%2F1147243855%3Fean%3D9781250284549&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FMad-Mabel%2FSally-Hepworth%2F9781250284549"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250284549"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1682818098?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -420,12 +756,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781682818091",
       "publisher": "Red Tower",
-      "rank": 8,
-      "rank_last_week": 5,
+      "rank": 14,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "THRESHING DAY",
       "updated_date": "2026-11-18T17:17:54.585Z",
-      "weeks_on_list": 7,
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -457,393 +793,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0316563854?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1668069709?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Michael Connelly",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780316563857.jpg",
-      "book_image_height": 500,
-      "book_image_width": 313,
-      "book_review_link": "",
-      "book_uri": "nyt://book/b5ba7f15-b69b-5438-b2d6-5673cb3141fa",
-      "contributor": "by Michael Connelly",
-      "contributor_note": "",
-      "created_date": "2026-11-04T18:59:56.828Z",
-      "dagger": 0,
-      "description": "The 21st book in the Harry Bosch series. Bosch investigates the facility where he was a ward of the state in his youth.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780316563857",
-      "publisher": "Little, Brown",
-      "rank": 9,
-      "rank_last_week": 3,
-      "sunday_review_link": "",
-      "title": "THE HOLLOW",
-      "updated_date": "2026-11-04T18:59:56.828Z",
-      "weeks_on_list": 3,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780316563857"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0316563854?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780316563857?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316563857&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-hollow-michael-connelly%2F1149460640%3Fean%3D9780316563857&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHollow%2FMichael-Connelly%2F9780316563857"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780316563857"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1538780046?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Abby Jimenez",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781538780046.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/4c5deee0-e7f6-54c2-808d-d041c067cb58",
-      "contributor": "by Abby Jimenez",
-      "contributor_note": "",
-      "created_date": "2026-10-28T18:20:48.055Z",
-      "dagger": 0,
-      "description": "A collection of three holiday novellas: “Sweater Weather,” “Stealing Christmas” and “Marry Little Christmas.”",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781538780046",
-      "publisher": "Forever",
-      "rank": 10,
-      "rank_last_week": 13,
-      "sunday_review_link": "",
-      "title": "A MARRIED LITTLE CHRISTMAS",
-      "updated_date": "2026-10-28T18:20:48.055Z",
-      "weeks_on_list": 4,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781538780046"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1538780046?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781538786208?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538780046&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fa-married-little-christmas-abby-jimenez%2F1149363322%3Fean%3D9781538780046&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FMarried-Little-Christmas-Deluxe%2FAbby-Jimenez%2F9781538780046"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781538780046"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1464249644?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Freida McFadden",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781464249648.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/03927983-f9f9-53a4-98c0-fa29be7c3340",
-      "contributor": "by Freida McFadden",
-      "contributor_note": "",
-      "created_date": "2026-10-14T17:25:49.17Z",
-      "dagger": 0,
-      "description": "Circumstances force Julia Barlow to retreat to her family’s estate, which contains the dark energy of a 1692 witchcraft execution.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781464249648",
-      "publisher": "Poisoned Pen",
-      "rank": 11,
-      "rank_last_week": 9,
-      "sunday_review_link": "",
-      "title": "THE WITCH",
-      "updated_date": "2026-10-14T17:25:49.17Z",
-      "weeks_on_list": 6,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781464249648"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1464249644?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798349169328?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781464249648&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-witch-freida-mcfadden%2F1149622698%3Fean%3D9781464249648&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWitch-Deluxe%2FFreida-McFadden%2F9781464249648"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781464249648"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0HB3J45FS?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "M. John Harrison",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217438679.jpg",
-      "book_image_height": 500,
-      "book_image_width": 335,
-      "book_review_link": "",
-      "book_uri": "nyt://book/de0aab50-eef4-51be-9abd-7aff5c945e32",
-      "contributor": "by M. John Harrison",
-      "contributor_note": "",
-      "created_date": "2026-11-18T17:05:46.707Z",
-      "dagger": 0,
-      "description": "Winner of the 2026 Booker Prize. After a major crisis, Phillip pulls a creature that keeps changing out of the water.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217438679",
-      "publisher": "Riverhead",
-      "rank": 12,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "THE END OF EVERYTHING",
-      "updated_date": "2026-11-18T17:05:46.707Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217438679"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0HB3J45FS?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217438679?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217438679&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-end-of-everything-m-john-harrison%2F1148330812%3Fean%3D9798217438679&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FEnd-Everything%2FM-John-Harrison%2F9798217438655"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217438679"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GC2GMKW3?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Jodi Picoult",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593726266.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/2ff16d86-24bf-524f-9aa9-8988f948c900",
-      "contributor": "by Jodi Picoult",
-      "contributor_note": "",
-      "created_date": "2026-11-18T17:05:46.865Z",
-      "dagger": 0,
-      "description": "A woman who runs the Rhode Island Department for Emergency Preparedness and her husband, who is a police polygraph expert, face a crisis in their marriage.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780593726266",
-      "publisher": "Ballantine",
-      "rank": 13,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "HOLLOW BONES",
-      "updated_date": "2026-11-18T17:05:46.865Z",
-      "weeks_on_list": 7,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780593726266"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GC2GMKW3?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593726266?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593726266&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhollow-bones-jodi-picoult%2F1149014562%3Fean%3D9780593726266&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHollow-Bones%2FJodi-Picoult%2F9780593726259"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593726266"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1635575567?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Sarah J. Maas",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781635575569.jpg",
-      "book_image_height": 500,
-      "book_image_width": 333,
-      "book_review_link": "",
-      "book_uri": "nyt://book/cc163d0f-b8a2-573c-8e81-d804ac7844af",
-      "contributor": "by Sarah J. Maas",
-      "contributor_note": "",
-      "created_date": "2026-07-14T17:46:25.966Z",
-      "dagger": 0,
-      "description": "After killing a wolf in the woods, Feyre is taken from her home and placed inside the world of the Fae.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781635575569",
-      "publisher": "Bloomsbury",
-      "rank": 14,
-      "rank_last_week": 8,
-      "sunday_review_link": "",
-      "title": "A COURT OF THORNS AND ROSES",
-      "updated_date": "2026-07-14T17:46:25.966Z",
-      "weeks_on_list": 56,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781635575569"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1635575567?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781635575569?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781635575569&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fa-court-of-thorns-and-roses-sarah-j-maas%2F1120160516%3Fean%3D9781635575569&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCourt-Thorns-Roses%2FSarah-J-Maas%2F9781635575569"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781635575569"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1250284546?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Sally Hepworth",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250284549.jpg",
+      "author": "Janet Evanovich",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668069707.jpg",
       "book_image_height": 500,
       "book_image_width": 329,
       "book_review_link": "",
-      "book_uri": "nyt://book/5f243b1b-9205-5936-bccb-e00e106cc594",
-      "contributor": "by Sally Hepworth",
+      "book_uri": "nyt://book/2319a34a-becc-5103-bf01-71df191cbbe4",
+      "contributor": "by Janet Evanovich",
       "contributor_note": "",
-      "created_date": "2026-04-29T16:56:33.551Z",
+      "created_date": "2026-11-18T17:05:41.848Z",
       "dagger": 0,
-      "description": "An elderly woman who was once Australia’s youngest convicted murderer tries to keep her previous life hidden.",
+      "description": "The 32nd book in the Stephanie Plum series. Newly married, Stephanie needs to find a bond jumper and an invisible stalker.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781250284549",
-      "publisher": "St. Martin's",
+      "primary_isbn13": "9781668069707",
+      "publisher": "Atria",
       "rank": 15,
-      "rank_last_week": 11,
+      "rank_last_week": 1,
       "sunday_review_link": "",
-      "title": "MAD MABEL",
-      "updated_date": "2026-04-29T16:56:33.551Z",
-      "weeks_on_list": 11,
+      "title": "SPLIT SECOND",
+      "updated_date": "2026-11-18T17:05:41.848Z",
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781250284549"
+          "isbn13": "9781668069707"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250284546?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1668069709?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250284549?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781668069707?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250284549&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fmad-mabel-sally-hepworth%2F1147243855%3Fean%3D9781250284549&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668069707&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsplit-second-janet-evanovich%2F1149664332%3Fean%3D9781668069707&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FMad-Mabel%2FSally-Hepworth%2F9781250284549"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSplit-Second%2FJanet-Evanovich%2F9781668069707"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250284549"
+          "url": "https://bookshop.org/a/3546/9781668069707"
         }
       ]
     }

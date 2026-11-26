@@ -5,7 +5,7 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 14,
-  "uri": "nyt://bestsellerslist/c0ae7dfe-03cf-55f4-984b-f1bbde9d160a",
+  "uri": "nyt://bestsellerslist/dd464b60-1071-593e-8fb6-354e203a7935",
   "books": [
     {
       "age_group": "Ages 14 and up",
@@ -20,7 +20,7 @@
       "book_uri": "nyt://book/1ebf0f35-08bc-59cd-a97b-3728cb21f80d",
       "contributor": "by Lynn Painter",
       "contributor_note": "",
-      "created_date": "2026-11-18T17:05:44.841Z",
+      "created_date": "2026-11-25T16:39:24.864Z",
       "dagger": 0,
       "description": "As a condition of a surprise inheritance, a small-town Nebraskan girl and her family move to New York City. (Ages 14 and up)",
       "first_chapter_link": "",
@@ -29,11 +29,11 @@
       "primary_isbn13": "9798347100217",
       "publisher": "Simon & Schuster",
       "rank": 1,
-      "rank_last_week": 2,
+      "rank_last_week": 1,
       "sunday_review_link": "",
       "title": "TRUST FALL",
-      "updated_date": "2026-11-18T17:05:44.841Z",
-      "weeks_on_list": 7,
+      "updated_date": "2026-11-25T16:39:24.864Z",
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -85,11 +85,11 @@
       "primary_isbn13": "9780063462540",
       "publisher": "HarperCollins",
       "rank": 2,
-      "rank_last_week": 3,
+      "rank_last_week": 2,
       "sunday_review_link": "",
       "title": "THE SIXTH FACTION",
       "updated_date": "2026-10-14T17:13:56.25Z",
-      "weeks_on_list": 6,
+      "weeks_on_list": 7,
       "isbns": [
         {
           "isbn10": "",
@@ -141,11 +141,11 @@
       "primary_isbn13": "9780593903476",
       "publisher": "Knopf",
       "rank": 3,
-      "rank_last_week": 1,
+      "rank_last_week": 3,
       "sunday_review_link": "",
       "title": "THE LAST KING OF FAERIE",
       "updated_date": "2026-11-10T21:23:43.648Z",
-      "weeks_on_list": 2,
+      "weeks_on_list": 3,
       "isbns": [
         {
           "isbn10": "",
@@ -176,62 +176,6 @@
       ]
     },
     {
-      "age_group": "Ages 12 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GJ3M4C4P?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Erin A. Craig",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217124183.jpg",
-      "book_image_height": 500,
-      "book_image_width": 309,
-      "book_review_link": "",
-      "book_uri": "nyt://book/4ccb17b0-6cc0-55d6-9ada-83aec0579311",
-      "contributor": "by Erin A. Craig",
-      "contributor_note": "",
-      "created_date": "2026-09-09T18:10:32.228Z",
-      "dagger": 0,
-      "description": "Christine Daaé is visited by the Opera Ghost. Inspired by “The Phantom of the Opera.” (Ages 12 and up)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217124183",
-      "publisher": "Delacorte",
-      "rank": 4,
-      "rank_last_week": 8,
-      "sunday_review_link": "",
-      "title": "OUR STRANGE DUET",
-      "updated_date": "2026-09-09T18:10:32.228Z",
-      "weeks_on_list": 11,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217124183"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GJ3M4C4P?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217124183?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217124183&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Four-strange-duet-erin-a-craig%2F1149680621%3Fean%3D9798217124183&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FOur-Strange-Duet%2FErin-A-Craig%2F9798217124183"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217124183"
-        }
-      ]
-    },
-    {
       "age_group": "Ages 11 to 15",
       "amazon_product_url": "https://www.amazon.com/dp/0544824385?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -252,12 +196,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780544824386",
       "publisher": "Clarion",
-      "rank": 5,
-      "rank_last_week": 7,
+      "rank": 4,
+      "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "THE WAY THINGS WORK: NEWLY REVISED EDITION",
       "updated_date": "2026-07-01T20:45:18.253Z",
-      "weeks_on_list": 19,
+      "weeks_on_list": 20,
       "isbns": [
         {
           "isbn10": "",
@@ -288,6 +232,118 @@
       ]
     },
     {
+      "age_group": "Ages 13 to 18",
+      "amazon_product_url": "https://www.amazon.com/dp/1250450896?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Kristen Ciccarelli",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250450890.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/d0bf8a2e-b16e-5756-99a9-8d2523b687e2",
+      "contributor": "by Kristen Ciccarelli",
+      "contributor_note": "",
+      "created_date": "2026-11-25T16:39:25.022Z",
+      "dagger": 0,
+      "description": "Rune, a witch, and Gideon, a witch-hunter, fall in love. (Ages 13 to 18)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250450890",
+      "publisher": "Wednesday",
+      "rank": 5,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "HEARTLESS HUNTER",
+      "updated_date": "2026-11-25T16:39:25.022Z",
+      "weeks_on_list": 58,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250450890"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250450896?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250450890?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250450890&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fheartless-hunter-kristen-ciccarelli%2F1149688716%3Fean%3D9781250450890&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHeartless-Hunter-Collectors-Crimson-Moth%2FKristen-Ciccarelli%2F9781250450890"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250450890"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 13 to 18",
+      "amazon_product_url": "https://www.amazon.com/dp/1250376319?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "CG Drews",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250376312.jpg",
+      "book_image_height": 500,
+      "book_image_width": 324,
+      "book_review_link": "",
+      "book_uri": "nyt://book/adb88774-348e-50e8-a1fa-717349b4846f",
+      "contributor": "by CG Drews",
+      "contributor_note": "",
+      "created_date": "2026-11-25T16:39:25.163Z",
+      "dagger": 0,
+      "description": "Jonathan Covey performs a ritual that awakens the god Scorpion Deep, which he later regrets. (Ages 13 to 18)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250376312",
+      "publisher": "Feiwel & Friends",
+      "rank": 6,
+      "rank_last_week": 7,
+      "sunday_review_link": "",
+      "title": "SCORPION DEEP",
+      "updated_date": "2026-11-25T16:39:25.163Z",
+      "weeks_on_list": 4,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250376312"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250376319?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250376312?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250376312&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fscorpion-deep-cg-drews%2F1148605651%3Fean%3D9781250376312&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FScorpion-Deep%2FCg-Drews%2F9781250376312"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250376312"
+        }
+      ]
+    },
+    {
       "age_group": "Ages 14 and up",
       "amazon_product_url": "https://www.amazon.com/dp/0063516489?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -308,12 +364,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063516489",
       "publisher": "Storytide",
-      "rank": 6,
-      "rank_last_week": 4,
+      "rank": 7,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "SHARPEST COURT",
       "updated_date": "2026-11-10T21:23:43.943Z",
-      "weeks_on_list": 2,
+      "weeks_on_list": 3,
       "isbns": [
         {
           "isbn10": "",
@@ -344,118 +400,6 @@
       ]
     },
     {
-      "age_group": "Ages 13 to 18",
-      "amazon_product_url": "https://www.amazon.com/dp/1250376319?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "CG Drews",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250464637.jpg",
-      "book_image_height": 500,
-      "book_image_width": 324,
-      "book_review_link": "",
-      "book_uri": "nyt://book/5f1fd8cf-b942-5dd0-b0cf-92d90bde5bf8",
-      "contributor": "by CG Drews",
-      "contributor_note": "",
-      "created_date": "2026-11-04T18:59:59.635Z",
-      "dagger": 0,
-      "description": "Jonathan Covey performs a ritual that awakens the god Scorpion Deep, which he later regrets. (Ages 13 to 18)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781250464637",
-      "publisher": "Feiwel & Friends",
-      "rank": 7,
-      "rank_last_week": 6,
-      "sunday_review_link": "",
-      "title": "SCORPION DEEP",
-      "updated_date": "2026-11-04T18:59:59.635Z",
-      "weeks_on_list": 3,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781250464637"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250376319?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250376312?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250464637&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fscorpion-deep-cg-drews%2F1148605651%3Fean%3D9781250464637&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FScorpion-Deep%2FCg-Drews%2F9781250376312"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250464637"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 12 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/0736447369?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Anna Bright",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780736447362.jpg",
-      "book_image_height": 500,
-      "book_image_width": 353,
-      "book_review_link": "",
-      "book_uri": "nyt://book/1a98bc13-924f-57e2-9f5d-8f0cf5435702",
-      "contributor": "by Anna Bright",
-      "contributor_note": "",
-      "created_date": "2026-09-16T18:02:43.834Z",
-      "dagger": 0,
-      "description": "Periwinkle and Weaver embark on a quest to find the magic tools to save the Pixie Dust Tree. (Ages 12 and up)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780736447362",
-      "publisher": "Random House/Disney",
-      "rank": 8,
-      "rank_last_week": 9,
-      "sunday_review_link": "",
-      "title": "WINGS OF REVERIE",
-      "updated_date": "2026-09-16T18:02:43.834Z",
-      "weeks_on_list": 15,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780736447362"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0736447369?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780736447362?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780736447362&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwings-of-reverie-anna-bright%2F1149150097%3Fean%3D9780736447362&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWings-Reverie%2FAnna-Bright%2F9780736447362"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780736447362"
-        }
-      ]
-    },
-    {
       "age_group": "Ages 12 to 18",
       "amazon_product_url": "https://www.amazon.com/dp/1250438845?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -476,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781250438843",
       "publisher": "Feiwel & Friends",
-      "rank": 9,
-      "rank_last_week": 5,
+      "rank": 8,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "HEARTLESS",
       "updated_date": "2026-11-10T21:23:44.143Z",
-      "weeks_on_list": 24,
+      "weeks_on_list": 25,
       "isbns": [
         {
           "isbn10": "",
@@ -512,58 +456,114 @@
       ]
     },
     {
-      "age_group": "Ages 13 to 18",
-      "amazon_product_url": "https://www.amazon.com/dp/1250857430?tag=thenewyorktim-20",
+      "age_group": "Ages 14 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/1665960167?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Rebecca Ross",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250857439.jpg",
+      "author": "Chloe Gong",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781665960168.jpg",
       "book_image_height": 500,
-      "book_image_width": 329,
+      "book_image_width": 331,
       "book_review_link": "",
-      "book_uri": "nyt://book/4e2ba9dd-e1e3-510d-9830-66259b3e98ec",
-      "contributor": "by Rebecca Ross",
+      "book_uri": "nyt://book/166bf97b-bf95-56dc-877e-5e975e959128",
+      "contributor": "by Chloe Gong",
       "contributor_note": "",
-      "created_date": "2026-07-14T17:46:21.008Z",
+      "created_date": "2026-11-25T16:39:25.325Z",
       "dagger": 0,
-      "description": "Two young rival journalists find love through a magical connection. (Ages 13 to 18)",
+      "description": "In this sequel to “Coldwire,” the Coalition continues its battle to take down NileCorp. (Ages 14 and up)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781250857439",
-      "publisher": "Wednesday",
-      "rank": 10,
+      "primary_isbn13": "9781665960168",
+      "publisher": "Margaret K. McElderry",
+      "rank": 9,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "DIVINE RIVALS",
-      "updated_date": "2026-07-14T17:46:21.008Z",
-      "weeks_on_list": 105,
+      "title": "DEADLOCK",
+      "updated_date": "2026-11-25T16:39:25.325Z",
+      "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781250857439"
+          "isbn13": "9781665960168"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250857430?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1665960167?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250857439?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781665960168?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250857439&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdivine-rivals-rebecca-ross%2F1141344106%3Fean%3D9781250857439&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781665960168&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdeadlock-chloe-gong%2F1149526012%3Fean%3D9781665960168&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDIVINE%2BRIVALS%2FRebecca%2BRoss%2F9781250857439"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDeadlock%2FChloe-Gong%2F9781665960168"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250857439"
+          "url": "https://bookshop.org/a/3546/9781665960168"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 12 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/0736447369?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Anna Bright",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780736447362.jpg",
+      "book_image_height": 500,
+      "book_image_width": 353,
+      "book_review_link": "",
+      "book_uri": "nyt://book/1a98bc13-924f-57e2-9f5d-8f0cf5435702",
+      "contributor": "by Anna Bright",
+      "contributor_note": "",
+      "created_date": "2026-09-16T18:02:43.834Z",
+      "dagger": 0,
+      "description": "Periwinkle and Weaver embark on a quest to find the magic tools to save the Pixie Dust Tree. (Ages 12 and up)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780736447362",
+      "publisher": "Random House/Disney",
+      "rank": 10,
+      "rank_last_week": 8,
+      "sunday_review_link": "",
+      "title": "WINGS OF REVERIE",
+      "updated_date": "2026-09-16T18:02:43.834Z",
+      "weeks_on_list": 16,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780736447362"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0736447369?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780736447362?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780736447362&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwings-of-reverie-anna-bright%2F1149150097%3Fean%3D9780736447362&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWings-Reverie%2FAnna-Bright%2F9780736447362"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780736447362"
         }
       ]
     }

@@ -5,176 +5,8 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 7,
-  "uri": "nyt://bestsellerslist/72216dcd-3434-5f1b-a05a-693dda138886",
+  "uri": "nyt://bestsellerslist/b852cdbc-5484-5ebf-86be-f0fd77b5c451",
   "books": [
-    {
-      "age_group": "Ages 4 to 8",
-      "amazon_product_url": "https://www.amazon.com/dp/0063589834?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Jory John",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063589834.jpg",
-      "book_image_height": 500,
-      "book_image_width": 411,
-      "book_review_link": "",
-      "book_uri": "nyt://book/cadebbbe-a0d9-54da-878c-1cdfe753041a",
-      "contributor": "by Jory John. Illustrated by Pete Oswald",
-      "contributor_note": "Illustrated by Pete Oswald",
-      "created_date": "2026-11-18T17:05:44.19Z",
-      "dagger": 0,
-      "description": "An obliging slice of toast helps the citizens of Breadsburg. (Ages 4 to 8)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063589834",
-      "publisher": "HarperCollins",
-      "rank": 1,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "THE TOAST OF THE TOWN",
-      "updated_date": "2026-11-18T17:05:44.19Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780063589834"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063589834?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063589834?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063589834&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-toast-of-the-town-jory-john%2F1150177146%3Fean%3D9780063589834&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FToast-Town%2FJory-John%2F9780063589834"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063589834"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 5 to 9",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GJJ3VTBJ?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Alastair Heim",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217228072.jpg",
-      "book_image_height": 500,
-      "book_image_width": 366,
-      "book_review_link": "",
-      "book_uri": "nyt://book/72d6efeb-7a59-5d57-b8b8-f0db02712869",
-      "contributor": "by Alastair Heim. Illustrated by Aristides Ruiz",
-      "contributor_note": "Illustrated by Aristides Ruiz",
-      "created_date": "2026-11-10T21:23:42.577Z",
-      "dagger": 0,
-      "description": "The Grinch’s dog, Max, tells his side of the story. (Ages 5 to 9)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217228072",
-      "publisher": "Random House",
-      "rank": 2,
-      "rank_last_week": 3,
-      "sunday_review_link": "",
-      "title": "DR. SEUSS'S HOW THE GRINCH STOLE CHRISTMAS... ACCORDING TO MAX!",
-      "updated_date": "2026-11-10T21:23:42.577Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217228072"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GJJ3VTBJ?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217228072?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217228072&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdr-seusss-how-the-grinch-stole-christmasaccording-to-max-alastair-heim%2F1149284092%3Fean%3D9798217228072&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDr-Seusss-How-Grinch-Stole%2FAlastair-Heim%2F9798217228072"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217228072"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 4 to 8",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GJKD21CF?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Devin Elle Kurtz",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217450152.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/d91897c0-6157-59e3-85b1-86bb47538efc",
-      "contributor": "by Devin Elle Kurtz",
-      "contributor_note": "",
-      "created_date": "2026-11-10T21:32:28.754Z",
-      "dagger": 0,
-      "description": "While delivering Christmas cookies in a snowstorm, Ember the dragon is blown off course down the chimney of a cantankerous giant. (Ages 4 to 8)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217450152",
-      "publisher": "Knopf",
-      "rank": 3,
-      "rank_last_week": 2,
-      "sunday_review_link": "",
-      "title": "THE BAKERY DRAGON AND THE GIANT COOKIE",
-      "updated_date": "2026-11-10T21:32:28.754Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217450152"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GJKD21CF?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217118748?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217450152&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-bakery-dragon-and-the-giant-cookie-devin-elle-kurtz%2F1149731561%3Fean%3D9798217450152&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBakery-Dragon-Giant-Cookie%2FDevin-Elle-Kurtz%2F9798217118748"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217118748"
-        }
-      ]
-    },
     {
       "age_group": "Ages 4 to 8",
       "amazon_product_url": "https://www.amazon.com/How-Catch-Turkey-Adam-Wallace/dp/1492664359?tag=thenewyorktim-20",
@@ -196,12 +28,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781492664352",
       "publisher": "Sourcebooks Jabberwocky",
-      "rank": 4,
-      "rank_last_week": 5,
+      "rank": 1,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "HOW TO CATCH A TURKEY",
       "updated_date": "2026-11-04T19:52:44.531Z",
-      "weeks_on_list": 30,
+      "weeks_on_list": 31,
       "isbns": [
         {
           "isbn10": "",
@@ -233,62 +65,6 @@
     },
     {
       "age_group": "Ages 4 to 8",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GLGCSF59?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Caitlin Clark",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217224913.jpg",
-      "book_image_height": 500,
-      "book_image_width": 500,
-      "book_review_link": "",
-      "book_uri": "nyt://book/389f1307-0e7c-53a5-a90d-1316f870ac11",
-      "contributor": "by Caitlin Clark. Illustrated by Adriana Predoi",
-      "contributor_note": "Illustrated by Adriana Predoi",
-      "created_date": "2026-11-10T21:23:42.303Z",
-      "dagger": 0,
-      "description": "The WNBA star inspires children to give a little extra in everything they do. (Ages 4 to 8)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217224913",
-      "publisher": "Random House",
-      "rank": 5,
-      "rank_last_week": 1,
-      "sunday_review_link": "",
-      "title": "EXTRAORDINARY! A LITTLE EXTRA TO REACH BIG DREAMS",
-      "updated_date": "2026-11-10T21:23:42.303Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217224913"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GLGCSF59?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217224913?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217224913&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fextraordinary-a-little-extra-to-reach-big-dreams-caitlin-clark%2F1149980947%3Fean%3D9798217224913&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FExtraordinary-Little-Extra-Reach-Big%2FCaitlin-Clark%2F9798217224913"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217224913"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 4 to 8",
       "amazon_product_url": "https://www.amazon.com/dp/1728276136?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -308,12 +84,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781728276137",
       "publisher": "Sourcebooks Wonderland",
-      "rank": 6,
-      "rank_last_week": 0,
+      "rank": 2,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "HOW TO CATCH A REINDEER",
       "updated_date": "2026-11-18T17:05:44.33Z",
-      "weeks_on_list": 14,
+      "weeks_on_list": 15,
       "isbns": [
         {
           "isbn10": "",
@@ -344,6 +120,286 @@
       ]
     },
     {
+      "age_group": "Ages 4 to 8",
+      "amazon_product_url": "https://www.amazon.com/dp/B0HCWBX5BV?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Tucker Budzyn",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798951035028.jpg",
+      "book_image_height": 451,
+      "book_image_width": 500,
+      "book_review_link": "",
+      "book_uri": "nyt://book/f1ba6490-5b1d-546a-919f-e80c40c26d0a",
+      "contributor": "by Tucker Budzyn. Illustrated by Keri Green",
+      "contributor_note": "Illustrated by Keri Green",
+      "created_date": "2026-11-25T16:39:24.017Z",
+      "dagger": 0,
+      "description": "Tucker's favorite sniff is family. (Ages 4 to 8)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798951035028",
+      "publisher": "Cedar & Stone",
+      "rank": 3,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "OF ALL THE SNIFFS I LOVE THE MOST",
+      "updated_date": "2026-11-25T16:39:24.017Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798951035028"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HCWBX5BV?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798951035028?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798951035028&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fof-all-the-sniffs-i-love-the-most-tucker-budzyn%2F1151131352%3Fean%3D9798951035028&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAll-Sniffs-Love-Most%2FTucker-Budzyn%2F9798951035028"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798951035028"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 4 to 8",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GJKD21CF?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Devin Elle Kurtz",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217450152.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/d91897c0-6157-59e3-85b1-86bb47538efc",
+      "contributor": "by Devin Elle Kurtz",
+      "contributor_note": "",
+      "created_date": "2026-11-10T21:32:28.754Z",
+      "dagger": 0,
+      "description": "While delivering Christmas cookies in a snowstorm, Ember the dragon is blown off course down the chimney of a cantankerous giant. (Ages 4 to 8)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217450152",
+      "publisher": "Knopf",
+      "rank": 4,
+      "rank_last_week": 3,
+      "sunday_review_link": "",
+      "title": "THE BAKERY DRAGON AND THE GIANT COOKIE",
+      "updated_date": "2026-11-10T21:32:28.754Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217450152"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0GJKD21CF?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798217118748?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217450152&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-bakery-dragon-and-the-giant-cookie-devin-elle-kurtz%2F1149731561%3Fean%3D9798217450152&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBakery-Dragon-Giant-Cookie%2FDevin-Elle-Kurtz%2F9798217118748"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798217118748"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 5 to 9",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GJJ3VTBJ?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Alastair Heim",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217228072.jpg",
+      "book_image_height": 500,
+      "book_image_width": 366,
+      "book_review_link": "",
+      "book_uri": "nyt://book/72d6efeb-7a59-5d57-b8b8-f0db02712869",
+      "contributor": "by Alastair Heim. Illustrated by Aristides Ruiz",
+      "contributor_note": "Illustrated by Aristides Ruiz",
+      "created_date": "2026-11-10T21:23:42.577Z",
+      "dagger": 0,
+      "description": "The Grinch’s dog, Max, tells his side of the story. (Ages 5 to 9)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217228072",
+      "publisher": "Random House",
+      "rank": 5,
+      "rank_last_week": 2,
+      "sunday_review_link": "",
+      "title": "DR. SEUSS'S HOW THE GRINCH STOLE CHRISTMAS... ACCORDING TO MAX!",
+      "updated_date": "2026-11-10T21:23:42.577Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217228072"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0GJJ3VTBJ?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798217228072?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217228072&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdr-seusss-how-the-grinch-stole-christmasaccording-to-max-alastair-heim%2F1149284092%3Fean%3D9798217228072&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDr-Seusss-How-Grinch-Stole%2FAlastair-Heim%2F9798217228072"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798217228072"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 3 to 6",
+      "amazon_product_url": "https://www.amazon.com/dp/1510704841?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Sally Hopgood",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781510704848.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/09e2bb62-b598-56cb-8dfe-d267fb8e3ede",
+      "contributor": "by Sally Hopgood. Illustrated by Emma Levey",
+      "contributor_note": "Illustrated by Emma Levey",
+      "created_date": "2026-05-27T22:36:37.131Z",
+      "dagger": 0,
+      "description": "A departing tortoise says goodbye to all his animal friends. (Ages 3 to 6)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781510704848",
+      "publisher": "Sky Pony",
+      "rank": 6,
+      "rank_last_week": 9,
+      "sunday_review_link": "",
+      "title": "SEE YOU LATER, ALLIGATOR!",
+      "updated_date": "2026-05-27T22:36:37.131Z",
+      "weeks_on_list": 45,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781510704848"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1510704841?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781510704855?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781510704848&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsee-you-later-alligator-sally-hopgood%2F1123362706%3Fean%3D9781510704848&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSEE%2BYOU%2BLATER%252C%2BALLIGATOR%2521%2FSally%2BHopgood.%2F9781510704848"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781510704848"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 4 to 8",
+      "amazon_product_url": "https://www.amazon.com/Dasher-Little-Changed-Christmas-Forever/dp/1536201375?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Matt Tavares",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781536201376.jpg",
+      "book_image_height": 296,
+      "book_image_width": 330,
+      "book_review_link": "",
+      "book_uri": "nyt://book/04e17aad-c063-5bbe-bfee-557dfd3c2e06",
+      "contributor": "by Matt Tavares",
+      "contributor_note": "",
+      "created_date": "2026-11-25T16:39:24.17Z",
+      "dagger": 0,
+      "description": "The origin story of Dasher, the first of Santa's flying reindeer. (Ages 4 to 8)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781536201376",
+      "publisher": "Candlewick",
+      "rank": 7,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "DASHER",
+      "updated_date": "2026-11-25T16:39:24.17Z",
+      "weeks_on_list": 10,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781536201376"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/Dasher-Little-Changed-Christmas-Forever/dp/1536201375?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781536201376?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781536201376&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdasher-matt-tavares%2F1130336444%3Fean%3D9781536201376&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDASHER%2FMatt%2BTavares%2F9781536201376"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781536201376"
+        }
+      ]
+    },
+    {
       "age_group": "Ages 4 to 7",
       "amazon_product_url": "https://www.amazon.com/dp/0547199457?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -364,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780547199450",
       "publisher": "Clarion",
-      "rank": 7,
-      "rank_last_week": 6,
+      "rank": 8,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "BALLOONS OVER BROADWAY",
       "updated_date": "2026-06-08T16:03:46.653Z",
-      "weeks_on_list": 4,
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
@@ -401,169 +457,113 @@
     },
     {
       "age_group": "Ages 4 to 8",
-      "amazon_product_url": "https://www.amazon.com/dp/1728235200?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0063589834?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Alice Hemming",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781728235202.jpg",
+      "author": "Jory John",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063589834.jpg",
       "book_image_height": 500,
-      "book_image_width": 455,
+      "book_image_width": 411,
       "book_review_link": "",
-      "book_uri": "nyt://book/97fbd95d-e73e-555c-ac4c-b5537a99fd66",
-      "contributor": "by Alice Hemming. Illustrated by Nicola Slater",
-      "contributor_note": "Illustrated by Nicola Slater",
-      "created_date": "2026-06-08T16:03:46.797Z",
+      "book_uri": "nyt://book/cadebbbe-a0d9-54da-878c-1cdfe753041a",
+      "contributor": "by Jory John. Illustrated by Pete Oswald",
+      "contributor_note": "Illustrated by Pete Oswald",
+      "created_date": "2026-11-18T17:05:44.19Z",
       "dagger": 0,
-      "description": "Squirrel attempts to figure out who has stolen his leaves. (Ages 4 to 8)",
+      "description": "An obliging slice of toast helps the citizens of Breadsburg. (Ages 4 to 8)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781728235202",
-      "publisher": "Sourcebooks Jabberwocky",
-      "rank": 8,
-      "rank_last_week": 4,
+      "primary_isbn13": "9780063589834",
+      "publisher": "HarperCollins",
+      "rank": 9,
+      "rank_last_week": 1,
       "sunday_review_link": "",
-      "title": "THE LEAF THIEF",
-      "updated_date": "2026-06-08T16:03:46.797Z",
-      "weeks_on_list": 44,
+      "title": "THE TOAST OF THE TOWN",
+      "updated_date": "2026-11-18T17:05:44.19Z",
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781728235202"
+          "isbn13": "9780063589834"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1728235200?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0063589834?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781728235202?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780063589834?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781728235202&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-leaf-thief-alice-hemming%2F1137949751%3Fean%3D9781728235202&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063589834&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-toast-of-the-town-jory-john%2F1150177146%3Fean%3D9780063589834&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BLEAF%2BTHIEF%2FAlice%2BHemming.%2F9781728235202"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FToast-Town%2FJory-John%2F9780063589834"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781728235202"
+          "url": "https://bookshop.org/a/3546/9780063589834"
         }
       ]
     },
     {
-      "age_group": "Ages 3 to 6",
-      "amazon_product_url": "https://www.amazon.com/dp/1510704841?tag=thenewyorktim-20",
+      "age_group": "Ages 3 to 7",
+      "amazon_product_url": "https://www.amazon.com/dp/B0FR88W56X?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Sally Hopgood",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781510704848.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/09e2bb62-b598-56cb-8dfe-d267fb8e3ede",
-      "contributor": "by Sally Hopgood. Illustrated by Emma Levey",
-      "contributor_note": "Illustrated by Emma Levey",
-      "created_date": "2026-05-27T22:36:37.131Z",
-      "dagger": 0,
-      "description": "A departing tortoise says goodbye to all his animal friends. (Ages 3 to 6)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781510704848",
-      "publisher": "Sky Pony",
-      "rank": 9,
-      "rank_last_week": 7,
-      "sunday_review_link": "",
-      "title": "SEE YOU LATER, ALLIGATOR!",
-      "updated_date": "2026-05-27T22:36:37.131Z",
-      "weeks_on_list": 44,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781510704848"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1510704841?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781510704855?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781510704848&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsee-you-later-alligator-sally-hopgood%2F1123362706%3Fean%3D9781510704848&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSEE%2BYOU%2BLATER%252C%2BALLIGATOR%2521%2FSally%2BHopgood.%2F9781510704848"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781510704848"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 3 to 5",
-      "amazon_product_url": "https://www.amazon.com/dp/1454952776?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Mo Willems",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781454952770.jpg",
-      "book_image_height": 500,
+      "author": "Dan Ojari and Finn Ojari",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217223138.jpg",
+      "book_image_height": 498,
       "book_image_width": 500,
       "book_review_link": "",
-      "book_uri": "nyt://book/a1f68c4a-abb8-5a3a-a404-1fcbfbc36187",
-      "contributor": "by Mo Willems",
+      "book_uri": "nyt://book/cf81d92e-9c6c-5f0c-889c-0eca20e37560",
+      "contributor": "by Dan Ojari and Finn Ojari",
       "contributor_note": "",
-      "created_date": "2026-11-10T21:23:42.739Z",
+      "created_date": "2026-11-25T16:39:24.316Z",
       "dagger": 0,
-      "description": "The pigeon has his sights set on driving Santa's sleigh. (Ages 3 to 5)",
+      "description": "Images aren’t quite what they seem to be. (Ages 3 to 7)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781454952770",
-      "publisher": "Union Square Kids",
+      "primary_isbn13": "9798217223138",
+      "publisher": "Random House",
       "rank": 10,
-      "rank_last_week": 8,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "DON'T LET THE PIGEON DRIVE THE SLEIGH!",
-      "updated_date": "2026-11-10T21:23:42.739Z",
-      "weeks_on_list": 34,
+      "title": "IS THIS A PLUM?",
+      "updated_date": "2026-11-25T16:39:24.316Z",
+      "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781454952770"
+          "isbn13": "9798217223138"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1454952776?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0FR88W56X?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781454952770?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217223138?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781454952770&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdont-let-the-pigeon-drive-the-sleigh-mo-willems%2F1143204428%3Fean%3D9781454952770&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217223138&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fis-this-a-plum-a-peek-through-picture-book-dan-ojari%2F1148300427%3Fean%3D9798217223138&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDON%2527T%2BLET%2BTHE%2BPIGEON%2BDRIVE%2BTHE%2BSLEIGH%2521%2FMo%2BWillems%2F9781454952770"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FThis-Plum-Peek-Through-Picture%2FDan-Ojari%2F9798217223138"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781454952770"
+          "url": "https://bookshop.org/a/3546/9798217223138"
         }
       ]
     }
