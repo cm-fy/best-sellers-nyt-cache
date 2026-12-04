@@ -5,7 +5,7 @@
   "normal_list_ends_at": 15,
   "updated": "WEEKLY",
   "list_id": 17,
-  "uri": "nyt://bestsellerslist/4c0921da-6217-517f-9995-be5e9563496a",
+  "uri": "nyt://bestsellerslist/8f203d97-955c-5b66-8145-d2b640c1c9de",
   "books": [
     {
       "age_group": "",
@@ -33,7 +33,7 @@
       "sunday_review_link": "",
       "title": "THEO OF GOLDEN",
       "updated_date": "2026-03-04T23:40:20.88Z",
-      "weeks_on_list": 52,
+      "weeks_on_list": 53,
       "isbns": [
         {
           "isbn10": "",
@@ -89,7 +89,7 @@
       "sunday_review_link": "",
       "title": "DUNGEON CRAWLER CARL",
       "updated_date": "2026-10-21T17:57:40.507Z",
-      "weeks_on_list": 47,
+      "weeks_on_list": 48,
       "isbns": [
         {
           "isbn10": "",
@@ -141,11 +141,11 @@
       "primary_isbn13": "9781250080400",
       "publisher": "St. Martin's Griffin",
       "rank": 3,
-      "rank_last_week": 0,
+      "rank_last_week": 3,
       "sunday_review_link": "",
       "title": "THE NIGHTINGALE",
       "updated_date": "2026-11-25T16:39:27.382Z",
-      "weeks_on_list": 147,
+      "weeks_on_list": 148,
       "isbns": [
         {
           "isbn10": "",
@@ -177,169 +177,113 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1538774232?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/B0H4MQL489?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Callie Hart",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781538774236.jpg",
+      "author": "J.T. Geissinger",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798256502072.jpg",
       "book_image_height": 400,
       "book_image_width": 312,
       "book_review_link": "",
-      "book_uri": "nyt://book/f0d3d08b-8711-56d2-a543-607ffa2d8190",
-      "contributor": "by Callie Hart",
+      "book_uri": "nyt://book/201e6deb-aa85-5672-9613-c00c81820b24",
+      "contributor": "by J.T. Geissinger",
       "contributor_note": "",
-      "created_date": "2026-11-25T17:02:31.192Z",
+      "created_date": "2026-12-02T16:25:21.879Z",
       "dagger": 0,
-      "description": "The second book in the Fae & Alchemy series. To save those close to them, Saeris and Fisher face a new set of dangers.",
+      "description": "Aiden and Kayla’s love survived death, but things are rockier than anticipated on the other side.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781538774236",
-      "publisher": "Grand Central",
+      "primary_isbn13": "9798256502072",
+      "publisher": "Bloom",
       "rank": 4,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "BRIMSTONE",
-      "updated_date": "2026-11-25T17:02:31.192Z",
+      "title": "PEN PAL: AFTERLIFE",
+      "updated_date": "2026-12-02T16:25:21.879Z",
       "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781538774236"
+          "isbn13": "9798256502072"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1538774232?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0H4MQL489?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798347010547?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798256502072?at=10lIEQ"
         },
         {
           "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538774236&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fbrimstone-callie-hart%2F1146895617%3Fean%3D9781538774236&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798256502072&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fpen-pal-jt-geissinger%2F1150473970%3Fean%3D9798256502072&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBrimstone-Special%2FCallie-Hart%2F9781538774236"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPen-Pal-Afterlife-Deluxe%2FJ-T-Geissinger%2F9798256502072"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781538774236"
+          "url": "https://bookshop.org/a/3546/9798256502072"
         }
       ]
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1464264619?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/034553980X?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Catherine Cowles",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781464264610.jpg",
+      "author": "Pierce Brown",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780345539809.jpg",
       "book_image_height": 500,
-      "book_image_width": 394,
+      "book_image_width": 332,
       "book_review_link": "",
-      "book_uri": "nyt://book/19a78539-b4a9-553d-a1db-e5b7d594d8b9",
-      "contributor": "by Catherine Cowles",
+      "book_uri": "nyt://book/56e017f1-a5bc-5e04-ac89-d638b3623579",
+      "contributor": "by Pierce Brown",
       "contributor_note": "",
-      "created_date": "2026-11-25T16:39:25.75Z",
+      "created_date": "2026-07-08T17:19:39.242Z",
       "dagger": 0,
-      "description": "The third book in the Starlight Grove series. While pressures and threats mount, Aster reconnects with an old flame.",
+      "description": "Darrow, a member of the lowest rung of a society on Mars in the future, mixes in with humanity’s overlords in the hopes of taking them down.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781464264610",
-      "publisher": "Bloom",
+      "primary_isbn13": "9780345539809",
+      "publisher": "Del Rey",
       "rank": 5,
-      "rank_last_week": 0,
+      "rank_last_week": 9,
       "sunday_review_link": "",
-      "title": "BENEATH A MIDNIGHT MOON",
-      "updated_date": "2026-11-25T16:39:25.75Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781464264610"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1464264619?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781464264610?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781464264610&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fbeneath-a-midnight-moon-catherine-cowles%2F1149256840%3Fean%3D9781464264610&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBeneath-Midnight-Moon-Deluxe%2FCatherine-Cowles%2F9781464264610"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781464264610"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/153878727X?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Callie Hart",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781538787274.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/466fcae1-4813-580e-a3db-8d65ee3a25b1",
-      "contributor": "by Callie Hart",
-      "contributor_note": "",
-      "created_date": "2026-11-25T17:06:58.113Z",
-      "dagger": 0,
-      "description": "Saeris is transported to a dangerous land of ice and snow, where she must contend with a Fae warrior who has suspect agendas.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781538787274",
-      "publisher": "Grand Central",
-      "rank": 6,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "QUICKSILVER",
-      "updated_date": "2026-11-25T17:06:58.113Z",
+      "title": "RED RISING",
+      "updated_date": "2026-07-08T17:19:39.242Z",
       "weeks_on_list": 24,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781538787274"
+          "isbn13": "9780345539809"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/153878727X?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/034553980X?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781039491922?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780345539809?at=10lIEQ"
         },
         {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538787274&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fquicksilver-callie-hart%2F1145866827%3Fean%3D9781538787274&intsrc=APIG_15890"
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780345539809&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fred-rising-pierce-brown%2F1110614785%3Fean%3D9780345539809&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FQuicksilver-Special%2FCallie-Hart%2F9781538787274"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRed-Rising%2FPierce-Brown%2F9780345539809"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781538787274"
+          "url": "https://bookshop.org/a/3546/9780345539809"
         }
       ]
     },
@@ -364,12 +308,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781635575569",
       "publisher": "Bloomsbury",
-      "rank": 7,
-      "rank_last_week": 3,
+      "rank": 6,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "A COURT OF THORNS AND ROSES",
       "updated_date": "2026-07-14T17:46:25.966Z",
-      "weeks_on_list": 97,
+      "weeks_on_list": 98,
       "isbns": [
         {
           "isbn10": "",
@@ -420,12 +364,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781464243684",
       "publisher": "Bloom",
-      "rank": 8,
-      "rank_last_week": 4,
+      "rank": 7,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "CHRISTMAS STAYCATION",
       "updated_date": "2026-11-25T17:08:24.773Z",
-      "weeks_on_list": 5,
+      "weeks_on_list": 6,
       "isbns": [
         {
           "isbn10": "",
@@ -457,118 +401,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/034553980X?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Pierce Brown",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780345539809.jpg",
-      "book_image_height": 500,
-      "book_image_width": 332,
-      "book_review_link": "",
-      "book_uri": "nyt://book/56e017f1-a5bc-5e04-ac89-d638b3623579",
-      "contributor": "by Pierce Brown",
-      "contributor_note": "",
-      "created_date": "2026-07-08T17:19:39.242Z",
-      "dagger": 0,
-      "description": "Darrow, a member of the lowest rung of a society on Mars in the future, mixes in with humanity’s overlords in the hopes of taking them down.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780345539809",
-      "publisher": "Del Rey",
-      "rank": 9,
-      "rank_last_week": 9,
-      "sunday_review_link": "",
-      "title": "RED RISING",
-      "updated_date": "2026-07-08T17:19:39.242Z",
-      "weeks_on_list": 23,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780345539809"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/034553980X?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780345539809?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780345539809&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fred-rising-pierce-brown%2F1110614785%3Fean%3D9780345539809&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRed-Rising%2FPierce-Brown%2F9780345539809"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780345539809"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593820274?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Matt Dinniman",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593820278.jpg",
-      "book_image_height": 500,
-      "book_image_width": 333,
-      "book_review_link": "",
-      "book_uri": "nyt://book/71284d84-97dc-52c6-b981-d18fb2b77de4",
-      "contributor": "by Matt Dinniman",
-      "contributor_note": "",
-      "created_date": "2026-08-12T18:23:45.637Z",
-      "dagger": 0,
-      "description": "The second book in the \"Dungeon Crawler Carl\" series. Carl and Donut confront an ancient spell and heightened dangers.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780593820278",
-      "publisher": "Ace",
-      "rank": 10,
-      "rank_last_week": 7,
-      "sunday_review_link": "",
-      "title": "CARL'S DOOMSDAY SCENARIO",
-      "updated_date": "2026-08-12T18:23:45.637Z",
-      "weeks_on_list": 16,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780593820278"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593820274?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593820278?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593820278&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcarls-doomsday-scenario-matt-dinniman%2F1145070342%3Fean%3D9780593820278&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCarls-Doomsday-Scenario%2FMatt-Dinniman%2F9780593820278"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593820278"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0593135202?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -588,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593135228",
       "publisher": "Ballantine",
-      "rank": 11,
-      "rank_last_week": 10,
+      "rank": 8,
+      "rank_last_week": 11,
       "sunday_review_link": "",
       "title": "PROJECT HAIL MARY",
       "updated_date": "2026-05-20T22:02:25.385Z",
-      "weeks_on_list": 74,
+      "weeks_on_list": 75,
       "isbns": [
         {
           "isbn10": "",
@@ -625,6 +457,118 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0593820274?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Matt Dinniman",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593820278.jpg",
+      "book_image_height": 500,
+      "book_image_width": 333,
+      "book_review_link": "",
+      "book_uri": "nyt://book/71284d84-97dc-52c6-b981-d18fb2b77de4",
+      "contributor": "by Matt Dinniman",
+      "contributor_note": "",
+      "created_date": "2026-08-12T18:23:45.637Z",
+      "dagger": 0,
+      "description": "The second book in the \"Dungeon Crawler Carl\" series. Carl and Donut confront an ancient spell and heightened dangers.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780593820278",
+      "publisher": "Ace",
+      "rank": 9,
+      "rank_last_week": 10,
+      "sunday_review_link": "",
+      "title": "CARL'S DOOMSDAY SCENARIO",
+      "updated_date": "2026-08-12T18:23:45.637Z",
+      "weeks_on_list": 17,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780593820278"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0593820274?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593820278?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593820278&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcarls-doomsday-scenario-matt-dinniman%2F1145070342%3Fean%3D9780593820278&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCarls-Doomsday-Scenario%2FMatt-Dinniman%2F9780593820278"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593820278"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/146424961X?tag=thenewyorktim-20&linkCode=osi&th=1&psc=1",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Freida McFadden",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781464249617.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/145be7c2-d6e3-54f3-8cb3-a5fd82a4af37",
+      "contributor": "by Freida McFadden",
+      "contributor_note": "",
+      "created_date": "2026-09-09T18:19:09.043Z",
+      "dagger": 0,
+      "description": "A dermatologist who took a bullet through her skull tries to piece together her memories and determine if someone close to her is a threat.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781464249617",
+      "publisher": "Poisoned Pen",
+      "rank": 10,
+      "rank_last_week": 15,
+      "sunday_review_link": "",
+      "title": "BRAIN DAMAGE",
+      "updated_date": "2026-09-09T18:19:09.043Z",
+      "weeks_on_list": 15,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781464249617"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/146424961X?tag=thenewyorktim-20&linkCode=osi&th=1&psc=1"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781039416956?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781464249617&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fbrain-damage-freida-mcfadden%2F1149563990%3Fean%3D9781464249617&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBrain-Damage%2FFreida-McFadden%2F9781464249617"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781464249617"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1464257906?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -644,12 +588,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781464257902",
       "publisher": "Poisoned Pen",
-      "rank": 12,
-      "rank_last_week": 0,
+      "rank": 11,
+      "rank_last_week": 12,
       "sunday_review_link": "",
       "title": "THE CHRISTMAS STOCKING MURDERS",
       "updated_date": "2026-11-25T16:39:26.137Z",
-      "weeks_on_list": 1,
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
@@ -681,169 +625,225 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1668209179?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0143139703?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Sylvain Johnson",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781668209172.jpg",
+      "author": "Beth Brower",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780143139706.jpg",
       "book_image_height": 500,
-      "book_image_width": 333,
+      "book_image_width": 328,
       "book_review_link": "",
-      "book_uri": "nyt://book/68e6e742-e2f4-5efc-8c9a-1783476ad914",
-      "contributor": "by Sylvain Johnson",
+      "book_uri": "nyt://book/4622ef01-7ca3-58bb-b98f-591dd2e751e6",
+      "contributor": "by Beth Brower",
       "contributor_note": "",
-      "created_date": "2026-11-18T17:05:45.222Z",
+      "created_date": "2026-12-02T15:31:53.29Z",
       "dagger": 0,
-      "description": "A reimagining of “The Nutcracker” in which a serial killer known as the Mouse King rampages Montreal.",
+      "description": "In 1883, Emma returns to her London neighborhood, where her plans are scuttled by members of her family and other denizens.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781668209172",
-      "publisher": "Gallery",
-      "rank": 13,
-      "rank_last_week": 11,
-      "sunday_review_link": "",
-      "title": "SEASON'S REAPINGS",
-      "updated_date": "2026-11-18T17:05:45.222Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781668209172"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1668209179?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781668209172?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668209172&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fseasons-reapings-sylvain-johnson%2F1149602852%3Fean%3D9781668209172&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSeasons-Reapings%2FSylvain-Johnson%2F9781668209172"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781668209172"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0063577739?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Kathryn Freeman",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063577732.jpg",
-      "book_image_height": 500,
-      "book_image_width": 344,
-      "book_review_link": "",
-      "book_uri": "nyt://book/ec2ff0b9-2373-52e3-88b6-186743fe1d34",
-      "contributor": "by Kathryn Freeman",
-      "contributor_note": "",
-      "created_date": "2026-11-25T16:39:26.278Z",
-      "dagger": 0,
-      "description": "As the holidays approach, Anna honors her brother’s dying wish, which was for her to work with his arrogant friend.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063577732",
-      "publisher": "Avon A",
-      "rank": 14,
+      "primary_isbn13": "9780143139706",
+      "publisher": "Penguin",
+      "rank": 12,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "25 DATES OF CHRISTMAS",
-      "updated_date": "2026-11-25T16:39:26.278Z",
+      "title": "THE UNSELECTED JOURNALS OF EMMA M. LION, VOL. 1",
+      "updated_date": "2026-12-02T15:31:53.29Z",
       "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780063577732"
+          "isbn13": "9780143139706"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063577739?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0143139703?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063577732?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780143139706?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063577732&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2F25-dates-of-christmas-kathryn-freeman%2F1150159599%3Fean%3D9780063577732&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780143139706&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-unselected-journals-of-emma-m-lion-beth-brower%2F1142652741%3Fean%3D9780143139706&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDates-Christmas%2FKathryn-Freeman%2F9780063577732"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FUnselected-Journals-Emma-M-Lion%2FBeth-Brower%2F9780143139706"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063577732"
+          "url": "https://bookshop.org/a/3546/9780143139706"
         }
       ]
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/146424961X?tag=thenewyorktim-20&linkCode=osi&th=1&psc=1",
+      "amazon_product_url": "https://www.amazon.com/dp/1464227330?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
       "author": "Freida McFadden",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781464249617.jpg",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781464227332.jpg",
       "book_image_height": 400,
       "book_image_width": 312,
       "book_review_link": "",
-      "book_uri": "nyt://book/145be7c2-d6e3-54f3-8cb3-a5fd82a4af37",
+      "book_uri": "nyt://book/5d68339b-f71c-5a43-a5a8-18c413acc2ac",
       "contributor": "by Freida McFadden",
       "contributor_note": "",
-      "created_date": "2026-09-09T18:19:09.043Z",
+      "created_date": "2026-12-02T16:03:42.381Z",
       "dagger": 0,
-      "description": "A dermatologist who took a bullet through her skull tries to piece together her memories and determine if someone close to her is a threat.",
+      "description": "During a rough storm, Casey puts herself in danger when she lets a girl, who is covered in blood, into her cabin.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781464249617",
+      "primary_isbn13": "9781464227332",
       "publisher": "Poisoned Pen",
-      "rank": 15,
-      "rank_last_week": 8,
+      "rank": 13,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "BRAIN DAMAGE",
-      "updated_date": "2026-09-09T18:19:09.043Z",
-      "weeks_on_list": 14,
+      "title": "THE INTRUDER",
+      "updated_date": "2026-12-02T16:03:42.381Z",
+      "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781464249617"
+          "isbn13": "9781464227332"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/146424961X?tag=thenewyorktim-20&linkCode=osi&th=1&psc=1"
+          "url": "https://www.amazon.com/dp/1464227330?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781039416956?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798349102691?at=10lIEQ"
         },
         {
           "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781464249617&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fbrain-damage-freida-mcfadden%2F1149563990%3Fean%3D9781464249617&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781464227332&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-intruder-freida-mcfadden%2F1147331363%3Fean%3D9781464227332&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBrain-Damage%2FFreida-McFadden%2F9781464249617"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FIntruder%2FFreida-McFadden%2F9781464227332"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781464249617"
+          "url": "https://bookshop.org/a/3546/9781464227332"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1635575583?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Sarah J. Maas",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781635575583.jpg",
+      "book_image_height": 500,
+      "book_image_width": 333,
+      "book_review_link": "",
+      "book_uri": "nyt://book/e2598cfd-358d-5120-ba75-8f6ff0dd5e8b",
+      "contributor": "by Sarah J. Maas",
+      "contributor_note": "",
+      "created_date": "2026-11-04T19:00:01.287Z",
+      "dagger": 0,
+      "description": "The second book in the \"Court of Thorns and Roses\" series. Feyre gains the powers of the High Fae and a greater evil emerges.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781635575583",
+      "publisher": "Bloomsbury",
+      "rank": 14,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "A COURT OF MIST AND FURY",
+      "updated_date": "2026-11-04T19:00:01.287Z",
+      "weeks_on_list": 46,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781635575583"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1635575583?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781635575583?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781635575583&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fa-court-of-mist-and-fury-sarah-j-maas%2F1123052907%3Fean%3D9781635575583&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FA%2BCOURT%2BOF%2BMIST%2BAND%2BFURY%2FSarah%2BJ.%2BMaas%2F9781635575583"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781635575583"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1250178649?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Kristin Hannah",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250178640.jpg",
+      "book_image_height": 500,
+      "book_image_width": 326,
+      "book_review_link": "",
+      "book_uri": "nyt://book/6f817224-2d77-5ac1-b6bb-5ce7734064d0",
+      "contributor": "by Kristin Hannah",
+      "contributor_note": "",
+      "created_date": "2026-09-23T18:21:02.583Z",
+      "dagger": 0,
+      "description": "A nurse follows her brother to serve during the Vietnam War and returns to a divided America.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250178640",
+      "publisher": "St. Martin's Griffin",
+      "rank": 15,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE WOMEN",
+      "updated_date": "2026-09-23T18:21:02.583Z",
+      "weeks_on_list": 6,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250178640"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250178649?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250178640?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250178640&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-women-kristin-hannah%2F1143461662%3Fean%3D9781250178640&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWomen%2FKristin-Hannah%2F9781250178640"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250178640"
         }
       ]
     }

@@ -5,8 +5,64 @@
   "normal_list_ends_at": 15,
   "updated": "MONTHLY",
   "list_id": 302,
-  "uri": "nyt://bestsellerslist/891ab4a3-4f4f-54f5-88c3-f7373847c86e",
+  "uri": "nyt://bestsellerslist/b9da54be-bdd8-532a-81c6-0c43b8629ab2",
   "books": [
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1668239566?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Sofia Franklyn",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668174517.jpg",
+      "book_image_height": 500,
+      "book_image_width": 326,
+      "book_review_link": "",
+      "book_uri": "nyt://book/19a0a8ec-ae64-599f-a495-f73fa13d4081",
+      "contributor": "by Sofia Franklyn",
+      "contributor_note": "",
+      "created_date": "2026-12-02T15:31:54.324Z",
+      "dagger": 0,
+      "description": "A co-creator of the podcast “Call Her Daddy” gives her account of the unraveling of a key relationship in her life and career. Read by the author. 6 hours, 19 minutes unabridged.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781668174517",
+      "publisher": "Simon & Schuster Audio",
+      "rank": 1,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "DADDY ISSUES",
+      "updated_date": "2026-12-02T15:31:54.324Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781668174517"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1668239566?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781668174517?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668239582&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdaddy-issues-sofia-franklyn%2F1149503529%3Fean%3D9781668239582&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDaddy-Issues%2FSofia-Franklyn%2F9781668239568"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781668239568"
+        }
+      ]
+    },
     {
       "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1538784726?tag=thenewyorktim-20",
@@ -28,12 +84,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781668659663",
       "publisher": "Hachette Audio",
-      "rank": 1,
-      "rank_last_week": 0,
+      "rank": 2,
+      "rank_last_week": 1,
       "sunday_review_link": "",
       "title": "IN THE SHADOW OF EIGHT",
       "updated_date": "2026-11-04T19:00:03.173Z",
-      "weeks_on_list": 1,
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
@@ -65,225 +121,225 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1538782227?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Michael Douglas with Shane Salerno and Michael Fleming Jr",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781668658505.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/4a768ab6-d6ba-54ed-9ce9-f515897c5492",
-      "contributor": "by Michael Douglas with Shane Salerno and Michael Fleming Jr",
-      "contributor_note": "",
-      "created_date": "2026-11-04T19:00:03.319Z",
-      "dagger": 0,
-      "description": "The Hollywood icon shares stories about his career and relationships. Read by Michael Douglas. 19 hours, 16 minutes unabridged.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781668658505",
-      "publisher": "Hachette Audio",
-      "rank": 2,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "ONE HELLUVA RIDE",
-      "updated_date": "2026-11-04T19:00:03.319Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781668658505"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1538782227?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781668658505?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538782248&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fone-helluva-ride-michael-douglas%2F1150521542%3Fean%3D9781538782248&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FOne-Helluva-Ride%2FMichael-Douglas%2F9781538782224"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781538782224"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0316603783?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Malcolm Gladwell",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798899743160.jpg",
-      "book_image_height": 500,
-      "book_image_width": 332,
-      "book_review_link": "",
-      "book_uri": "nyt://book/339e2c2a-8801-5117-81e9-983f80b32d3e",
-      "contributor": "by Malcolm Gladwell",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:18:42.361Z",
-      "dagger": 0,
-      "description": "Gladwell examines why there are so many homicides in the United States and what stops us from fixing this issue. Read by the author. 5 hours, 18 minutes unabridged.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798899743160",
-      "publisher": "Recorded Books",
-      "rank": 3,
-      "rank_last_week": 10,
-      "sunday_review_link": "",
-      "title": "THE AMERICAN WAY OF KILLING",
-      "updated_date": "2026-10-07T18:18:42.361Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798899743160"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0316603783?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798899743160?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316603829&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-american-way-of-killing-malcolm-gladwell%2F1150280851%3Fean%3D9780316603829&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAmerican-Way-Killing%2FMalcolm-Gladwell%2F9780316603782"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780316603782"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0063384531?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Jay Stratton",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063384569.jpg",
+      "author": "Rachel Maddow",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217406838.jpg",
       "book_image_height": 500,
       "book_image_width": 329,
       "book_review_link": "",
-      "book_uri": "nyt://book/c2e5047f-d62b-57d5-a70a-cac4b77beed2",
-      "contributor": "by Jay Stratton",
+      "book_uri": "nyt://book/768d40f4-357d-5b65-b67d-b96bb216046b",
+      "contributor": "by Rachel Maddow",
       "contributor_note": "",
-      "created_date": "2026-11-04T19:00:03.469Z",
+      "created_date": "2026-12-02T15:31:54.463Z",
       "dagger": 0,
-      "description": "A former senior U.S. intelligence official gives his account of investigations into unidentified anomalous phenomena and non-human intelligent life. Read by Hal Puthoff and Jay Stratton.  9 hours, 38 minutes unabridged.",
+      "description": "The MS Now host details the complicated history of the United States Department of Justice over nearly 150 years. Read by the author. 15 hours, 46 minutes unabridged.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780063384569",
-      "publisher": "Morrow",
-      "rank": 4,
+      "primary_isbn13": "9798217406838",
+      "publisher": "Random House Audio",
+      "rank": 3,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "OUT OF THE SHADOWS",
-      "updated_date": "2026-11-04T19:00:03.469Z",
+      "title": "DEPARTMENT OF FATE",
+      "updated_date": "2026-12-02T15:31:54.463Z",
       "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780063384569"
+          "isbn13": "9798217406838"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063384531?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063384569?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217406838?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063384552&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fout-of-the-shadows-jay-stratton%2F1150306489%3Fean%3D9780063384552&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593444559&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdepartment-of-fate-rachel-maddow%2F1150181908%3Fean%3D9780593444559&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FOut-Shadows%2FJay-Stratton%2F9780063384538"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDepartment-Fate%2FRachel-Maddow%2F9780593444542"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063384538"
+          "url": "https://bookshop.org/a/3546/9780593444542"
         }
       ]
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1538781174?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Sylvester Stallone",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063443891.jpg",
+      "author": "Trisha Paytas",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668659427.jpg",
       "book_image_height": 500,
       "book_image_width": 331,
       "book_review_link": "",
-      "book_uri": "nyt://book/9ca92c6c-a873-5ab4-97a0-65596e7802a7",
-      "contributor": "by Sylvester Stallone",
+      "book_uri": "nyt://book/3c4c4027-80d1-5898-ab50-b017560ae8e1",
+      "contributor": "by Trisha Paytas",
       "contributor_note": "",
-      "created_date": "2026-10-07T18:18:41.971Z",
+      "created_date": "2026-12-02T15:31:54.598Z",
       "dagger": 0,
-      "description": "The Hollywood icon describes the challenges he encountered during his childhood and the start of his career. Read by the author. 9 hours, 2 minutes unabridged.",
+      "description": "The actress and social media influencer reveals how she navigated the highs and lows of her pursuit of fame. Read by the author. 7 hours, 38 minutes unabridged.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780063443891",
-      "publisher": "Morrow",
-      "rank": 5,
-      "rank_last_week": 5,
+      "primary_isbn13": "9781668659427",
+      "publisher": "Hachette Audio",
+      "rank": 4,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "THE STEPS",
-      "updated_date": "2026-10-07T18:18:41.971Z",
-      "weeks_on_list": 2,
+      "title": "CRYING ON THE KITCHEN FLOOR",
+      "updated_date": "2026-12-02T15:31:54.598Z",
+      "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780063443891"
+          "isbn13": "9781668659427"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1538781174?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063443891?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781668659427?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063443884&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-steps-sylvester-stallone%2F1148277546%3Fean%3D9780063443884&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538781197&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcrying-on-the-kitchen-floor-trisha-paytas%2F1149747026%3Fean%3D9781538781197&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSteps%2FSylvester-Stallone%2F9780063443914"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCrying-Kitchen-Floor%2FTrisha-Paytas%2F9781538781173"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063443914"
+          "url": "https://bookshop.org/a/3546/9781538781173"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1324131659?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Michael Lewis",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781962556163.jpg",
+      "book_image_height": 500,
+      "book_image_width": 327,
+      "book_review_link": "",
+      "book_uri": "nyt://book/bf6fd2ee-23de-576f-930d-789436211f37",
+      "contributor": "by Michael Lewis",
+      "contributor_note": "",
+      "created_date": "2026-11-04T19:00:04.191Z",
+      "dagger": 0,
+      "description": "The author of “The Fifth Risk” tells the story of President Trump’s Department of Government Efficiency through the lens of six public servants. Read by the author. 7 hours, 48 minutes unabridged.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781962556163",
+      "publisher": "Pushkin Industries",
+      "rank": 5,
+      "rank_last_week": 15,
+      "sunday_review_link": "",
+      "title": "BLOCKERS",
+      "updated_date": "2026-11-04T19:00:04.191Z",
+      "weeks_on_list": 2,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781962556163"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1324131659?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781962556163?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781324131663&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fblockers-michael-lewis%2F1150303688%3Fean%3D9781324131663&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBlockers-Rebels-Deep-State%2FMichael-Lewis%2F9781324131656"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781324131656"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1668222051?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Katt Williams",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668156179.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/4572308b-d79d-5618-b4ef-0ce49851f690",
+      "contributor": "by Katt Williams",
+      "contributor_note": "",
+      "created_date": "2026-12-02T15:31:54.755Z",
+      "dagger": 0,
+      "description": "The comedian and Emmy-winning actor recounts his rise to fame. Read by the author. 10 hours, 56 minutes unabridged.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781668156179",
+      "publisher": "Simon & Schuster Audio",
+      "rank": 6,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "NINE LIVES, NO WIVES, AND 69 CONCUBINES",
+      "updated_date": "2026-12-02T15:31:54.755Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781668156179"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1668222051?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781668156179?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668222072&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fnine-lives-no-wives-and-69-concubines-katt-williams%2F1149526043%3Fean%3D9781668222072&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FNine-Lives-No-Wives-Concubines%2FKatt-Williams%2F9781668222058"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781668222058"
         }
       ]
     },
@@ -308,12 +364,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9798217080380",
       "publisher": "Penguin Audio",
-      "rank": 6,
-      "rank_last_week": 0,
+      "rank": 7,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "VIBE",
       "updated_date": "2026-11-04T19:00:03.615Z",
-      "weeks_on_list": 1,
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
@@ -345,169 +401,169 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1538787172?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1250866448?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Ben Meiselas, Brett Meiselas and Jordy Meiselas",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781668660652.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
+      "author": "Matthew Perry",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250867070.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
       "book_review_link": "",
-      "book_uri": "nyt://book/a283be46-e9f2-5ab2-b470-fa0d7a787d64",
-      "contributor": "by Ben Meiselas, Brett Meiselas and Jordy Meiselas",
+      "book_uri": "nyt://book/c43d2ced-b095-52a1-b357-d3225277a959",
+      "contributor": "by Matthew Perry",
       "contributor_note": "",
-      "created_date": "2026-11-04T19:00:03.743Z",
+      "created_date": "2026-12-02T16:15:29.85Z",
       "dagger": 0,
-      "description": "The founders of the independent news network MeidasTouch give their take on our current political and social climate. Read by the authors. 10 hours, 52 minutes unabridged.",
+      "description": "The famed “Friends” actor, who died in 2023, shares stories from his childhood and his struggles with sobriety. Read by the author. 8 hours, 49 minutes unabridged.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781668660652",
-      "publisher": "Hachette Audio",
-      "rank": 7,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "WTF AMERICA?!",
-      "updated_date": "2026-11-04T19:00:03.743Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781668660652"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1538787172?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781668660652?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538787199&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwtf-america-ben-meiselas%2F1150774464%3Fean%3D9781538787199&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWtf-America%2FBen-Meiselas%2F9781538787175"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781538787175"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Charles Spencer",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217512003.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "",
-      "book_uri": "nyt://book/09ec6c17-814c-5314-b8a2-150f780c634f",
-      "contributor": "by Charles Spencer",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:18:41.555Z",
-      "dagger": 0,
-      "description": "The ninth Earl Spencer shares personal stories about his sister, Diana, from childhood through her untimely death. Read by the author. 9 hours, 47 minutes unabridged.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217512003",
-      "publisher": "Penguin Audio",
+      "primary_isbn13": "9781250867070",
+      "publisher": "Macmillan Audio",
       "rank": 8,
-      "rank_last_week": 1,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "SWAN SONG",
-      "updated_date": "2026-10-07T18:18:41.555Z",
-      "weeks_on_list": 2,
+      "title": "FRIENDS, LOVERS, AND THE BIG TERRIBLE THING",
+      "updated_date": "2026-12-02T16:15:29.85Z",
+      "weeks_on_list": 12,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9798217512003"
+          "isbn13": "9781250867070"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1250866448?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217512003?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781250867070?at=10lIEQ"
         },
         {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217379750&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fswan-song-charles-spencer%2F1151113422%3Fean%3D9798217379750&intsrc=APIG_15890"
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250866462&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ffriends-lovers-and-the-big-terrible-thing-matthew-perry%2F1140530024%3Fean%3D9781250866462&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSwan-Song-Diana-my-sister%2FCharles-Spencer%2F9798217379743"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFriends-Lovers-Big-Terrible-Thing%2FMatthew-Perry%2F9781250866448"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217379743"
+          "url": "https://bookshop.org/a/3546/9781250866462"
         }
       ]
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0FY5WRTVC?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Annie Jacobsen",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217079940.jpg",
+      "author": "Sylvester Stallone",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063443891.jpg",
       "book_image_height": 500,
       "book_image_width": 331,
       "book_review_link": "",
-      "book_uri": "nyt://book/12872f76-5c20-50c1-96f5-649b354a64c0",
-      "contributor": "by Annie Jacobsen",
+      "book_uri": "nyt://book/9ca92c6c-a873-5ab4-97a0-65596e7802a7",
+      "contributor": "by Sylvester Stallone",
       "contributor_note": "",
-      "created_date": "2026-08-05T17:45:06.312Z",
+      "created_date": "2026-10-07T18:18:41.971Z",
       "dagger": 0,
-      "description": "The author of “Nuclear War” describes potential outcomes of biological warfare, including mass death and societal breakdown. Read by the author. 11 hours, 14 minutes unabridged.",
+      "description": "The Hollywood icon describes the challenges he encountered during his childhood and the start of his career. Read by the author. 9 hours, 2 minutes unabridged.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9798217079940",
-      "publisher": "Penguin Audio",
+      "primary_isbn13": "9780063443891",
+      "publisher": "Morrow",
       "rank": 9,
-      "rank_last_week": 0,
+      "rank_last_week": 5,
       "sunday_review_link": "",
-      "title": "BIOLOGICAL WAR",
-      "updated_date": "2026-08-05T17:45:06.312Z",
+      "title": "THE STEPS",
+      "updated_date": "2026-10-07T18:18:41.971Z",
       "weeks_on_list": 3,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9798217079940"
+          "isbn13": "9780063443891"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0FY5WRTVC?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217079940?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780063443891?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217046041&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fbiological-war-annie-jacobsen%2F1148625051%3Fean%3D9798217046041&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063443884&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-steps-sylvester-stallone%2F1148277546%3Fean%3D9780063443884&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBiological-War%2FAnnie-Jacobsen%2F9798217046034"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSteps%2FSylvester-Stallone%2F9780063443914"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217046034"
+          "url": "https://bookshop.org/a/3546/9780063443914"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0316603783?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Malcolm Gladwell",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798899743160.jpg",
+      "book_image_height": 500,
+      "book_image_width": 332,
+      "book_review_link": "",
+      "book_uri": "nyt://book/339e2c2a-8801-5117-81e9-983f80b32d3e",
+      "contributor": "by Malcolm Gladwell",
+      "contributor_note": "",
+      "created_date": "2026-10-07T18:18:42.361Z",
+      "dagger": 0,
+      "description": "Gladwell examines why there are so many homicides in the United States and what stops us from fixing this issue. Read by the author. 5 hours, 18 minutes unabridged.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798899743160",
+      "publisher": "Recorded Books",
+      "rank": 10,
+      "rank_last_week": 3,
+      "sunday_review_link": "",
+      "title": "THE AMERICAN WAY OF KILLING",
+      "updated_date": "2026-10-07T18:18:42.361Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798899743160"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0316603783?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798899743160?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316603829&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-american-way-of-killing-malcolm-gladwell%2F1150280851%3Fean%3D9780316603829&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAmerican-Way-Killing%2FMalcolm-Gladwell%2F9780316603782"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780316603782"
         }
       ]
     },
@@ -532,12 +588,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593412701",
       "publisher": "Penguin Audio",
-      "rank": 10,
-      "rank_last_week": 8,
+      "rank": 11,
+      "rank_last_week": 10,
       "sunday_review_link": "",
       "title": "THE BODY KEEPS THE SCORE",
       "updated_date": "2026-06-02T23:11:55.194Z",
-      "weeks_on_list": 72,
+      "weeks_on_list": 73,
       "isbns": [
         {
           "isbn10": "",
@@ -569,174 +625,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GH5RW948?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Ari Emanuel",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217412068.jpg",
-      "book_image_height": 500,
-      "book_image_width": 327,
-      "book_review_link": "",
-      "book_uri": "nyt://book/a181ac9b-f877-5858-9d7b-72a5ea71c918",
-      "contributor": "by Ari Emanuel",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:18:42.503Z",
-      "dagger": 0,
-      "description": "The Hollywood mogul charts his rise to power and depicts behind-the-scenes stories about the entertainment industry. Read by Bob Odenkirk. 11 hours, 48 minutes unabridged.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217412068",
-      "publisher": "Random House Audio",
-      "rank": 11,
-      "rank_last_week": 12,
-      "sunday_review_link": "",
-      "title": "ROLL THE CALLS",
-      "updated_date": "2026-10-07T18:18:42.503Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217412068"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GH5RW948?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217412068?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217209354&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Froll-the-calls-ari-emanuel%2F1149326459%3Fean%3D9798217209354&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRoll-Calls%2FAri-Emanuel%2F9798217209347"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217209347"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GBZ2MDDJ?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Kevin Roose",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250454010.jpg",
-      "book_image_height": 500,
-      "book_image_width": 326,
-      "book_review_link": "",
-      "book_uri": "nyt://book/c422f98c-27fb-54f2-95be-a640df4ec0eb",
-      "contributor": "by Kevin Roose",
-      "contributor_note": "",
-      "created_date": "2026-11-04T19:00:03.896Z",
-      "dagger": 0,
-      "description": "A co-host of the “Machine Gods” podcast describes the race to create artificial general intelligence. Read by the author. 13 hours, 3 minutes unabridged.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781250454010",
-      "publisher": "Macmillan Audio",
-      "rank": 12,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "THE AGI CHRONICLES",
-      "updated_date": "2026-11-04T19:00:03.896Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781250454010"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GBZ2MDDJ?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250454010?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780374618766&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-agi-chronicles-kevin-roose%2F1149551313%3Fean%3D9780374618766&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAgi-Chronicles%2FKevin-Roose%2F9780374618759"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780374618759"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593139151?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Matthew McConaughey",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593294185.jpg",
-      "book_image_height": 500,
-      "book_image_width": 353,
-      "book_review_link": "",
-      "book_uri": "nyt://book/cdd69a90-455d-5194-8060-86c0df2ea509",
-      "contributor": "by Matthew McConaughey",
-      "contributor_note": "",
-      "created_date": "2026-06-02T23:11:55.409Z",
-      "dagger": 0,
-      "description": "The Academy Award-winning actor shares snippets from the diaries he kept over 35 years. Read by the author. 6 hours, 42 minutes unabridged.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780593294185",
-      "publisher": "Random House Audio",
-      "rank": 13,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "GREENLIGHTS",
-      "updated_date": "2026-06-02T23:11:55.409Z",
-      "weeks_on_list": 71,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780593294185"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593139151?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593294185?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593139141&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fgreenlights-matthew-mcconaughey%2F1137412774%3Fean%3D9780593139141&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FGreenlights%2FMatthew-McConaughey%2F9780593139158"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593139134"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1668095327?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -748,20 +636,20 @@
       "book_uri": "nyt://book/fcac8df6-60d6-59e1-b399-cc56e742105e",
       "contributor": "by Matthew Cole",
       "contributor_note": "",
-      "created_date": "2026-11-04T19:00:04.043Z",
+      "created_date": "2026-12-02T15:31:55.045Z",
       "dagger": 0,
-      "description": "An account of the financial and political alliances between Jared Kushner, Erik Prince, Mohamed bin Zayed and Mohammed bin Salman. Read by Robert Petkoff. 11 hours, 18 minutes unabridged.",
+      "description": "An account of the financial and political alliances between Jared Kushner, Erik Prince, Mohammed bin Zayed and Mohammed bin Salman. Read by Robert Petkoff. 11 hours, 18 minutes unabridged.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
       "primary_isbn13": "9781668133002",
       "publisher": "Simon & Schuster Audio",
-      "rank": 14,
-      "rank_last_week": 0,
+      "rank": 12,
+      "rank_last_week": 14,
       "sunday_review_link": "",
       "title": "PRINCES AND THIEVES",
-      "updated_date": "2026-11-04T19:00:04.043Z",
-      "weeks_on_list": 1,
+      "updated_date": "2026-12-02T15:31:55.045Z",
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
@@ -793,57 +681,169 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1324131659?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0316598488?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Michael Lewis",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781962556163.jpg",
+      "author": "Joe Biden",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668656358.jpg",
       "book_image_height": 500,
-      "book_image_width": 327,
+      "book_image_width": 331,
       "book_review_link": "",
-      "book_uri": "nyt://book/bf6fd2ee-23de-576f-930d-789436211f37",
-      "contributor": "by Michael Lewis",
+      "book_uri": "nyt://book/c3b896ae-ef2c-5a5c-b900-625a0b5712de",
+      "contributor": "by Joe Biden",
       "contributor_note": "",
-      "created_date": "2026-11-04T19:00:04.191Z",
+      "created_date": "2026-12-02T15:31:55.19Z",
       "dagger": 0,
-      "description": "The author of “The Fifth Risk” tells the story of President Trump’s Department of Government Efficiency through the lens of six public servants. Read by the author. 7 hours, 48 minutes unabridged.",
+      "description": "In his presidential memoir, Biden evaluates how he dealt with difficulties he encountered while serving in the White House. Read by Will Damron. 15 hours, 34 minutes unabridged.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781962556163",
-      "publisher": "Pushkin Industries",
-      "rank": 15,
+      "primary_isbn13": "9781668656358",
+      "publisher": "Hachette Audio",
+      "rank": 13,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "BLOCKERS",
-      "updated_date": "2026-11-04T19:00:04.191Z",
+      "title": "PROMISE ME, AMERICA",
+      "updated_date": "2026-12-02T15:31:55.19Z",
       "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781962556163"
+          "isbn13": "9781668656358"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1324131659?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0316598488?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781962556163?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781668656358?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781324131663&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fblockers-michael-lewis%2F1150303688%3Fean%3D9781324131663&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316598507&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fpromise-me-america-joe-biden%2F1150781784%3Fean%3D9780316598507&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBlockers-Rebels-Deep-State%2FMichael-Lewis%2F9781324131656"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPromise-America%2FJoe-Biden%2F9780316598484"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781324131656"
+          "url": "https://bookshop.org/a/3546/9780316598484"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0593733312?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Belle Burden",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217073443.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "",
+      "book_uri": "nyt://book/95c693cb-d6e5-5f14-9d29-8e754fa572f1",
+      "contributor": "by Belle Burden",
+      "contributor_note": "",
+      "created_date": "2026-05-20T17:40:51.389Z",
+      "dagger": 0,
+      "description": "Burden retraces her marriage of 20 years in search of clues to help shape her understanding about its demise and to find a way forward. Read by the author. 7 hours, 4 minutes unabridged.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217073443",
+      "publisher": "Random House Audio",
+      "rank": 14,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "STRANGERS",
+      "updated_date": "2026-05-20T17:40:51.389Z",
+      "weeks_on_list": 10,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217073443"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0593733312?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798217073443?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593733325&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fstrangers-belle-burden%2F1147241871%3Fean%3D9780593733325&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FStrangers%2FBelle-Burden%2F9780593733318"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593733318"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Patrick Radden Keefe",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217174072.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/311ea4e6-9d0b-5c45-82e0-d67768443761",
+      "contributor": "by Patrick Radden Keefe",
+      "contributor_note": "",
+      "created_date": "2026-05-20T17:40:51.968Z",
+      "dagger": 0,
+      "description": "The author of “Say Nothing” details the efforts by the parents of a 19-year-old Londoner to uncover the truth about his mysterious death and secret life. Read by the author. 13 hours unabridged.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217174072",
+      "publisher": "Random House Audio",
+      "rank": 15,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "LONDON FALLING",
+      "updated_date": "2026-05-20T17:40:51.968Z",
+      "weeks_on_list": 6,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217174072"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798217174072?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780385548540&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Flondon-falling-patrick-radden-keefe%2F1147793831%3Fean%3D9780385548540&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLondon-Falling%2FPatrick-Radden-Keefe%2F9780385548533"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780385548533"
         }
       ]
     }

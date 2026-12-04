@@ -5,176 +5,8 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 7,
-  "uri": "nyt://bestsellerslist/b852cdbc-5484-5ebf-86be-f0fd77b5c451",
+  "uri": "nyt://bestsellerslist/60389cf1-5263-5336-a68a-08f3409e1b32",
   "books": [
-    {
-      "age_group": "Ages 4 to 8",
-      "amazon_product_url": "https://www.amazon.com/How-Catch-Turkey-Adam-Wallace/dp/1492664359?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Adam Wallace",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781492664352.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/fd5ec5c8-20bf-5036-bab5-64558daf73c3",
-      "contributor": "by Adam Wallace. Illustrated by Andy Elkerton",
-      "contributor_note": "Illustrated by Andy Elkerton",
-      "created_date": "2026-11-04T19:52:44.531Z",
-      "dagger": 0,
-      "description": "Students try to catch a runaway turkey before their Thanksgiving play. (Ages 4 to 8)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781492664352",
-      "publisher": "Sourcebooks Jabberwocky",
-      "rank": 1,
-      "rank_last_week": 4,
-      "sunday_review_link": "",
-      "title": "HOW TO CATCH A TURKEY",
-      "updated_date": "2026-11-04T19:52:44.531Z",
-      "weeks_on_list": 31,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781492664352"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/How-Catch-Turkey-Adam-Wallace/dp/1492664359?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798228128415?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781492664352&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-a-turkey-adam-wallace%2F1127456044%3Fean%3D9781492664352&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHOW%2BTO%2BCATCH%2BA%2BTURKEY%2FAdam%2BWallace.%2F9781492664352"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781492664352"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 4 to 8",
-      "amazon_product_url": "https://www.amazon.com/dp/1728276136?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Alice Walstead",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781728276137.jpg",
-      "book_image_height": 500,
-      "book_image_width": 500,
-      "book_review_link": "",
-      "book_uri": "nyt://book/6bbd5ac7-a808-5448-8c39-7896f76fb733",
-      "contributor": "by Alice Walstead. Illustrated by Andy Elkerton",
-      "contributor_note": "Illustrated by Andy Elkerton",
-      "created_date": "2026-11-18T17:05:44.33Z",
-      "dagger": 0,
-      "description": "The Catch Club Kids attempt to nab Comet the reindeer. (Ages 4 to 8)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781728276137",
-      "publisher": "Sourcebooks Wonderland",
-      "rank": 2,
-      "rank_last_week": 6,
-      "sunday_review_link": "",
-      "title": "HOW TO CATCH A REINDEER",
-      "updated_date": "2026-11-18T17:05:44.33Z",
-      "weeks_on_list": 15,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781728276137"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1728276136?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781728276137?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781728276137&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-a-reindeer-alice-walstead%2F1141493572%3Fean%3D9781728276137&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHOW%2BTO%2BCATCH%2BA%2BREINDEER%2FAlice%2BWalstead.%2F9781728276137"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781728276137"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 4 to 8",
-      "amazon_product_url": "https://www.amazon.com/dp/B0HCWBX5BV?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Tucker Budzyn",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798951035028.jpg",
-      "book_image_height": 451,
-      "book_image_width": 500,
-      "book_review_link": "",
-      "book_uri": "nyt://book/f1ba6490-5b1d-546a-919f-e80c40c26d0a",
-      "contributor": "by Tucker Budzyn. Illustrated by Keri Green",
-      "contributor_note": "Illustrated by Keri Green",
-      "created_date": "2026-11-25T16:39:24.017Z",
-      "dagger": 0,
-      "description": "Tucker's favorite sniff is family. (Ages 4 to 8)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798951035028",
-      "publisher": "Cedar & Stone",
-      "rank": 3,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "OF ALL THE SNIFFS I LOVE THE MOST",
-      "updated_date": "2026-11-25T16:39:24.017Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798951035028"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0HCWBX5BV?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798951035028?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798951035028&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fof-all-the-sniffs-i-love-the-most-tucker-budzyn%2F1151131352%3Fean%3D9798951035028&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAll-Sniffs-Love-Most%2FTucker-Budzyn%2F9798951035028"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798951035028"
-        }
-      ]
-    },
     {
       "age_group": "Ages 4 to 8",
       "amazon_product_url": "https://www.amazon.com/dp/B0GJKD21CF?tag=thenewyorktim-20",
@@ -196,12 +28,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9798217450152",
       "publisher": "Knopf",
-      "rank": 4,
-      "rank_last_week": 3,
+      "rank": 1,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "THE BAKERY DRAGON AND THE GIANT COOKIE",
       "updated_date": "2026-11-10T21:32:28.754Z",
-      "weeks_on_list": 3,
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
@@ -232,58 +64,58 @@
       ]
     },
     {
-      "age_group": "Ages 5 to 9",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GJJ3VTBJ?tag=thenewyorktim-20",
+      "age_group": "Ages 4 to 8",
+      "amazon_product_url": "https://www.amazon.com/dp/1728276136?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Alastair Heim",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217228072.jpg",
+      "author": "Alice Walstead",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781728276137.jpg",
       "book_image_height": 500,
-      "book_image_width": 366,
+      "book_image_width": 500,
       "book_review_link": "",
-      "book_uri": "nyt://book/72d6efeb-7a59-5d57-b8b8-f0db02712869",
-      "contributor": "by Alastair Heim. Illustrated by Aristides Ruiz",
-      "contributor_note": "Illustrated by Aristides Ruiz",
-      "created_date": "2026-11-10T21:23:42.577Z",
+      "book_uri": "nyt://book/6bbd5ac7-a808-5448-8c39-7896f76fb733",
+      "contributor": "by Alice Walstead. Illustrated by Andy Elkerton",
+      "contributor_note": "Illustrated by Andy Elkerton",
+      "created_date": "2026-11-18T17:05:44.33Z",
       "dagger": 0,
-      "description": "The Grinch’s dog, Max, tells his side of the story. (Ages 5 to 9)",
+      "description": "The Catch Club Kids attempt to nab Comet the reindeer. (Ages 4 to 8)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9798217228072",
-      "publisher": "Random House",
-      "rank": 5,
+      "primary_isbn13": "9781728276137",
+      "publisher": "Sourcebooks Wonderland",
+      "rank": 2,
       "rank_last_week": 2,
       "sunday_review_link": "",
-      "title": "DR. SEUSS'S HOW THE GRINCH STOLE CHRISTMAS... ACCORDING TO MAX!",
-      "updated_date": "2026-11-10T21:23:42.577Z",
-      "weeks_on_list": 3,
+      "title": "HOW TO CATCH A REINDEER",
+      "updated_date": "2026-11-18T17:05:44.33Z",
+      "weeks_on_list": 16,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9798217228072"
+          "isbn13": "9781728276137"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GJJ3VTBJ?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1728276136?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217228072?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781728276137?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217228072&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdr-seusss-how-the-grinch-stole-christmasaccording-to-max-alastair-heim%2F1149284092%3Fean%3D9798217228072&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781728276137&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-a-reindeer-alice-walstead%2F1141493572%3Fean%3D9781728276137&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDr-Seusss-How-Grinch-Stole%2FAlastair-Heim%2F9798217228072"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHOW%2BTO%2BCATCH%2BA%2BREINDEER%2FAlice%2BWalstead.%2F9781728276137"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217228072"
+          "url": "https://bookshop.org/a/3546/9781728276137"
         }
       ]
     },
@@ -308,12 +140,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781510704848",
       "publisher": "Sky Pony",
-      "rank": 6,
-      "rank_last_week": 9,
+      "rank": 3,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "SEE YOU LATER, ALLIGATOR!",
       "updated_date": "2026-05-27T22:36:37.131Z",
-      "weeks_on_list": 45,
+      "weeks_on_list": 46,
       "isbns": [
         {
           "isbn10": "",
@@ -345,6 +177,230 @@
     },
     {
       "age_group": "Ages 4 to 8",
+      "amazon_product_url": "https://www.amazon.com/dp/1250456983?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Jalen Brunson",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250456984.jpg",
+      "book_image_height": 500,
+      "book_image_width": 389,
+      "book_review_link": "",
+      "book_uri": "nyt://book/a86d61c8-db53-57ff-b2b1-3d43a092b8bb",
+      "contributor": "by Jalen Brunson. Illustrated by Neely Daggett",
+      "contributor_note": "Illustrated by Neely Daggett",
+      "created_date": "2026-12-02T15:31:50.905Z",
+      "dagger": 0,
+      "description": "Jalen tries many different sports before playing basketball. (Ages 4 to 8)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250456984",
+      "publisher": "Feiwel & Friends",
+      "rank": 4,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "JALEN PLAYS IT ALL",
+      "updated_date": "2026-12-02T15:31:50.905Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250456984"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250456983?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250456984?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250456984&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fjalen-plays-it-all-jalen-brunson%2F1150440283%3Fean%3D9781250456984&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FJalen-Plays-All%2FJalen-Brunson%2F9781250456984"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250456984"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 3 to 7",
+      "amazon_product_url": "https://www.amazon.com/dp/B0FR88W56X?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Dan Ojari and Finn Ojari",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217223138.jpg",
+      "book_image_height": 498,
+      "book_image_width": 500,
+      "book_review_link": "",
+      "book_uri": "nyt://book/cf81d92e-9c6c-5f0c-889c-0eca20e37560",
+      "contributor": "by Dan Ojari and Finn Ojari",
+      "contributor_note": "",
+      "created_date": "2026-11-25T16:39:24.316Z",
+      "dagger": 0,
+      "description": "Images aren’t quite what they seem to be. (Ages 3 to 7)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217223138",
+      "publisher": "Random House",
+      "rank": 5,
+      "rank_last_week": 10,
+      "sunday_review_link": "",
+      "title": "IS THIS A PLUM?",
+      "updated_date": "2026-11-25T16:39:24.316Z",
+      "weeks_on_list": 2,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217223138"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0FR88W56X?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798217223138?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217223138&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fis-this-a-plum-a-peek-through-picture-book-dan-ojari%2F1148300427%3Fean%3D9798217223138&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FThis-Plum-Peek-Through-Picture%2FDan-Ojari%2F9798217223138"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798217223138"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 3 to 5",
+      "amazon_product_url": "https://www.amazon.com/dp/1454952776?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Mo Willems",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781454952770.jpg",
+      "book_image_height": 500,
+      "book_image_width": 500,
+      "book_review_link": "",
+      "book_uri": "nyt://book/a1f68c4a-abb8-5a3a-a404-1fcbfbc36187",
+      "contributor": "by Mo Willems",
+      "contributor_note": "",
+      "created_date": "2026-11-10T21:23:42.739Z",
+      "dagger": 0,
+      "description": "The pigeon has his sights set on driving Santa's sleigh. (Ages 3 to 5)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781454952770",
+      "publisher": "Union Square Kids",
+      "rank": 6,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "DON'T LET THE PIGEON DRIVE THE SLEIGH!",
+      "updated_date": "2026-11-10T21:23:42.739Z",
+      "weeks_on_list": 35,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781454952770"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1454952776?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781454952770?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781454952770&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdont-let-the-pigeon-drive-the-sleigh-mo-willems%2F1143204428%3Fean%3D9781454952770&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDON%2527T%2BLET%2BTHE%2BPIGEON%2BDRIVE%2BTHE%2BSLEIGH%2521%2FMo%2BWillems%2F9781454952770"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781454952770"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 3 to 6",
+      "amazon_product_url": "https://www.amazon.com/dp/1492646318?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Adam Wallace",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781492646310.jpg",
+      "book_image_height": 500,
+      "book_image_width": 500,
+      "book_review_link": "",
+      "book_uri": "nyt://book/aa4ad7f4-f27f-54ef-897f-0da3069855d6",
+      "contributor": "by Adam Wallace. Illustrated by Andy Elkerton",
+      "contributor_note": "Illustrated by Andy Elkerton",
+      "created_date": "2026-12-02T15:31:51.099Z",
+      "dagger": 0,
+      "description": "A tiny narrator dodges traps while making the Christmas rounds. (Ages 3 to 6)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781492646310",
+      "publisher": "Sourcebooks Jabberwocky",
+      "rank": 7,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "HOW TO CATCH AN ELF",
+      "updated_date": "2026-12-02T15:31:51.099Z",
+      "weeks_on_list": 54,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781492646310"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1492646318?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781492646310?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781492646310&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-an-elf-adam-wallace%2F1123725837%3Fean%3D9781492646310&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHow-Catch-Elf%2FAdam-Wallace%2F9781492646310"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781492646310"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 4 to 8",
       "amazon_product_url": "https://www.amazon.com/Dasher-Little-Changed-Christmas-Forever/dp/1536201375?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -364,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781536201376",
       "publisher": "Candlewick",
-      "rank": 7,
-      "rank_last_week": 0,
+      "rank": 8,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "DASHER",
       "updated_date": "2026-11-25T16:39:24.17Z",
-      "weeks_on_list": 10,
+      "weeks_on_list": 11,
       "isbns": [
         {
           "isbn10": "",
@@ -400,58 +456,58 @@
       ]
     },
     {
-      "age_group": "Ages 4 to 7",
-      "amazon_product_url": "https://www.amazon.com/dp/0547199457?tag=thenewyorktim-20",
+      "age_group": "Ages 5 to 9",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GJJ3VTBJ?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Melissa Sweet",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780547199450.jpg",
-      "book_image_height": 409,
-      "book_image_width": 500,
+      "author": "Alastair Heim",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217228072.jpg",
+      "book_image_height": 500,
+      "book_image_width": 366,
       "book_review_link": "",
-      "book_uri": "nyt://book/b88ff5e8-2907-53a2-a269-7b995150d349",
-      "contributor": "by Melissa Sweet",
-      "contributor_note": "",
-      "created_date": "2026-06-08T16:03:46.653Z",
+      "book_uri": "nyt://book/72d6efeb-7a59-5d57-b8b8-f0db02712869",
+      "contributor": "by Alastair Heim. Illustrated by Aristides Ruiz",
+      "contributor_note": "Illustrated by Aristides Ruiz",
+      "created_date": "2026-11-10T21:23:42.577Z",
       "dagger": 0,
-      "description": "The story of Tony Sarg, the man who invented the first helium balloons of the Macy's Thanksgiving Day Parade. (Ages 4 to 7)",
+      "description": "The Grinch’s dog, Max, tells his side of the story. (Ages 5 to 9)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780547199450",
-      "publisher": "Clarion",
-      "rank": 8,
-      "rank_last_week": 7,
+      "primary_isbn13": "9798217228072",
+      "publisher": "Random House",
+      "rank": 9,
+      "rank_last_week": 5,
       "sunday_review_link": "",
-      "title": "BALLOONS OVER BROADWAY",
-      "updated_date": "2026-06-08T16:03:46.653Z",
-      "weeks_on_list": 5,
+      "title": "DR. SEUSS'S HOW THE GRINCH STOLE CHRISTMAS... ACCORDING TO MAX!",
+      "updated_date": "2026-11-10T21:23:42.577Z",
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780547199450"
+          "isbn13": "9798217228072"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0547199457?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0GJJ3VTBJ?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780547199450?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217228072?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780547199450&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fballoons-over-broadway-melissa-sweet%2F1100042896%3Fean%3D9780547199450&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217228072&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdr-seusss-how-the-grinch-stole-christmasaccording-to-max-alastair-heim%2F1149284092%3Fean%3D9798217228072&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBalloons-Over-Broadway%2FMelissa-Sweet%2F9780547199450"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDr-Seusss-How-Grinch-Stole%2FAlastair-Heim%2F9798217228072"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780547199450"
+          "url": "https://bookshop.org/a/3546/9798217228072"
         }
       ]
     },
@@ -476,12 +532,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063589834",
       "publisher": "HarperCollins",
-      "rank": 9,
-      "rank_last_week": 1,
+      "rank": 10,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "THE TOAST OF THE TOWN",
       "updated_date": "2026-11-18T17:05:44.19Z",
-      "weeks_on_list": 2,
+      "weeks_on_list": 3,
       "isbns": [
         {
           "isbn10": "",
@@ -508,62 +564,6 @@
         {
           "name": "Bookshop.org",
           "url": "https://bookshop.org/a/3546/9780063589834"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 3 to 7",
-      "amazon_product_url": "https://www.amazon.com/dp/B0FR88W56X?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Dan Ojari and Finn Ojari",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217223138.jpg",
-      "book_image_height": 498,
-      "book_image_width": 500,
-      "book_review_link": "",
-      "book_uri": "nyt://book/cf81d92e-9c6c-5f0c-889c-0eca20e37560",
-      "contributor": "by Dan Ojari and Finn Ojari",
-      "contributor_note": "",
-      "created_date": "2026-11-25T16:39:24.316Z",
-      "dagger": 0,
-      "description": "Images aren’t quite what they seem to be. (Ages 3 to 7)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217223138",
-      "publisher": "Random House",
-      "rank": 10,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "IS THIS A PLUM?",
-      "updated_date": "2026-11-25T16:39:24.316Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217223138"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0FR88W56X?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217223138?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217223138&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fis-this-a-plum-a-peek-through-picture-book-dan-ojari%2F1148300427%3Fean%3D9798217223138&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FThis-Plum-Peek-Through-Picture%2FDan-Ojari%2F9798217223138"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217223138"
         }
       ]
     }

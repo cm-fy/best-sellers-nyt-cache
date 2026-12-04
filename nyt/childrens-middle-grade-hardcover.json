@@ -5,7 +5,7 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 13,
-  "uri": "nyt://bestsellerslist/f1e67f7f-d064-50d3-81c6-62a3f7552191",
+  "uri": "nyt://bestsellerslist/01667d8c-8791-5490-bc1c-8d42edffb778",
   "books": [
     {
       "age_group": "Ages 8 and up",
@@ -29,11 +29,11 @@
       "primary_isbn13": "9781492670025",
       "publisher": "Sourcebooks Jabberwocky",
       "rank": 1,
-      "rank_last_week": 3,
+      "rank_last_week": 1,
       "sunday_review_link": "",
       "title": "THE COMPLETE COOKBOOK FOR YOUNG CHEFS",
       "updated_date": "2026-03-04T23:40:05.9Z",
-      "weeks_on_list": 296,
+      "weeks_on_list": 297,
       "isbns": [
         {
           "isbn10": "",
@@ -89,7 +89,7 @@
       "sunday_review_link": "",
       "title": "THE WILD ZONE",
       "updated_date": "2026-10-07T18:18:37.398Z",
-      "weeks_on_list": 8,
+      "weeks_on_list": 9,
       "isbns": [
         {
           "isbn10": "",
@@ -121,62 +121,6 @@
     },
     {
       "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/B0051ANPZQ?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "R.J. Palacio",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780375869020.jpg",
-      "book_image_height": 500,
-      "book_image_width": 339,
-      "book_review_link": "",
-      "book_uri": "nyt://book/ae6bd2cf-a5d7-535a-99dd-ca8e283c2b01",
-      "contributor": "by R.J. Palacio",
-      "contributor_note": "",
-      "created_date": "2026-11-25T16:39:24.727Z",
-      "dagger": 0,
-      "description": "A boy with a facial deformity starts school. (Ages 8 to 12)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780375869020",
-      "publisher": "Knopf",
-      "rank": 3,
-      "rank_last_week": 9,
-      "sunday_review_link": "",
-      "title": "WONDER",
-      "updated_date": "2026-11-25T16:39:24.727Z",
-      "weeks_on_list": 570,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780375869020"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0051ANPZQ?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780375869020?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780375869020&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwonder-r-j-palacio%2F1101863157%3Fean%3D9780375869020&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWonder%2FR-J-Palacio%2F9780375869020"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780375869020"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 8 to 12",
       "amazon_product_url": "https://www.amazon.com/Complete-Baking-Book-Young-Chefs/dp/1492677698?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -196,12 +140,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781492677697",
       "publisher": "Sourcebooks Explore",
-      "rank": 4,
-      "rank_last_week": 0,
+      "rank": 3,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "THE COMPLETE BAKING BOOK FOR YOUNG CHEFS",
       "updated_date": "2026-03-25T22:37:42.847Z",
-      "weeks_on_list": 85,
+      "weeks_on_list": 86,
       "isbns": [
         {
           "isbn10": "",
@@ -252,12 +196,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063515109",
       "publisher": "Clarion",
-      "rank": 5,
-      "rank_last_week": 4,
+      "rank": 4,
+      "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "BUILDING 903",
       "updated_date": "2026-10-07T18:18:37.525Z",
-      "weeks_on_list": 8,
+      "weeks_on_list": 9,
       "isbns": [
         {
           "isbn10": "",
@@ -289,57 +233,57 @@
     },
     {
       "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/1546185941?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1524874809?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Kara LaReau",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781546185949.jpg",
+      "author": "Fiona Cook",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781524874803.jpg",
       "book_image_height": 500,
-      "book_image_width": 351,
-      "book_review_link": "https://www.nytimes.com/2026/10/16/books/review/rebecca-daphne-dumaurier-kids-novel-licorice-kara-lareau.html",
-      "book_uri": "nyt://book/d27f0683-9a1c-539f-829d-875cc8571c38",
-      "contributor": "by Kara LaReau. Illustrated by Kelly Murphy",
-      "contributor_note": "Illustrated by Kelly Murphy",
-      "created_date": "2026-10-28T17:47:49.26Z",
+      "book_image_width": 400,
+      "book_review_link": "",
+      "book_uri": "nyt://book/a6f70762-0a94-5d94-b01a-2c62ccc860de",
+      "contributor": "by Fiona Cook. Illustrated by Jessica Roux",
+      "contributor_note": "Illustrated by Jessica Roux",
+      "created_date": "2026-12-02T15:31:51.539Z",
       "dagger": 0,
-      "description": "Kitty feels like she's living in the shadow of Max's former cat, Licorice. (Ages 8 to 12)",
+      "description": "An interactive guide to ancient, nature-based holidays and customs. (Ages 8 to 12)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781546185949",
-      "publisher": "Scholastic",
-      "rank": 6,
-      "rank_last_week": 6,
+      "primary_isbn13": "9781524874803",
+      "publisher": "Andrews McMeel",
+      "rank": 5,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "LICORICE",
-      "updated_date": "2026-10-28T17:47:49.26Z",
-      "weeks_on_list": 5,
+      "title": "THE WHEEL OF THE YEAR",
+      "updated_date": "2026-12-02T15:31:51.539Z",
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781546185949"
+          "isbn13": "9781524874803"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1546185941?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1524874809?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781546185949?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781524874803?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781546185949&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Flicorice-kara-lareau%2F1148764998%3Fean%3D9781546185949&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781524874803&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-wheel-of-the-year-fiona-cook%2F1141651725%3Fean%3D9781524874803&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLicorice%2FKara-Lareau%2F9781546185949"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BWHEEL%2BOF%2BTHE%2BYEAR%2FFiona%2BCook.%2F9781524874803"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781546185949"
+          "url": "https://bookshop.org/a/3546/9781524874803"
         }
       ]
     },
@@ -364,12 +308,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781250424990",
       "publisher": "Odd Dot",
-      "rank": 7,
-      "rank_last_week": 5,
+      "rank": 6,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "GAME OF PETS: THE BOY WHO KNEW TOO MUCH",
       "updated_date": "2026-10-07T22:08:31.992Z",
-      "weeks_on_list": 8,
+      "weeks_on_list": 9,
       "isbns": [
         {
           "isbn10": "",
@@ -401,57 +345,113 @@
     },
     {
       "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/1665986808?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1546185941?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Stuart Gibbs",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781665986809.jpg",
+      "author": "Kara LaReau",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781546185949.jpg",
       "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "",
-      "book_uri": "nyt://book/a2b4c2ae-1d6f-51ae-bb9c-5efa356f3464",
-      "contributor": "by Stuart Gibbs. Illustrated by Ward Jenkins",
-      "contributor_note": "Illustrated by Ward Jenkins",
-      "created_date": "2026-11-18T17:05:44.466Z",
+      "book_image_width": 351,
+      "book_review_link": "https://www.nytimes.com/2026/10/16/books/review/rebecca-daphne-dumaurier-kids-novel-licorice-kara-lareau.html",
+      "book_uri": "nyt://book/d27f0683-9a1c-539f-829d-875cc8571c38",
+      "contributor": "by Kara LaReau. Illustrated by Kelly Murphy",
+      "contributor_note": "Illustrated by Kelly Murphy",
+      "created_date": "2026-10-28T17:47:49.26Z",
       "dagger": 0,
-      "description": "Benjamin Ripley shares the true stories behind some of World War II’s most courageous spies. (Ages 8 to 12)",
+      "description": "Kitty feels like she's living in the shadow of Max's former cat, Licorice. (Ages 8 to 12)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781665986809",
-      "publisher": "Simon & Schuster",
-      "rank": 8,
-      "rank_last_week": 1,
+      "primary_isbn13": "9781546185949",
+      "publisher": "Scholastic",
+      "rank": 7,
+      "rank_last_week": 6,
       "sunday_review_link": "",
-      "title": "TOTALLY TRUE TALES FROM WORLD WAR II",
-      "updated_date": "2026-11-18T17:05:44.466Z",
-      "weeks_on_list": 2,
+      "title": "LICORICE",
+      "updated_date": "2026-10-28T17:47:49.26Z",
+      "weeks_on_list": 6,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781665986809"
+          "isbn13": "9781546185949"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1665986808?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1546185941?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781665986809?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781546185949?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781665986809&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ftotally-true-tales-from-world-war-ii-stuart-gibbs%2F1149526077%3Fean%3D9781665986809&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781546185949&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Flicorice-kara-lareau%2F1148764998%3Fean%3D9781546185949&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTotally-True-Tales-from-World%2FStuart-Gibbs%2F9781665986809"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLicorice%2FKara-Lareau%2F9781546185949"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781665986809"
+          "url": "https://bookshop.org/a/3546/9781546185949"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 8 to 12",
+      "amazon_product_url": "https://www.amazon.com/dp/1338893076?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Joanna Farrow",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781338893076.jpg",
+      "book_image_height": 500,
+      "book_image_width": 403,
+      "book_review_link": "",
+      "book_uri": "nyt://book/735df79e-ba4a-5296-8ffb-bba1487a6674",
+      "contributor": "by Joanna Farrow",
+      "contributor_note": "",
+      "created_date": "2026-12-02T15:31:51.673Z",
+      "dagger": 0,
+      "description": "Forty plus recipes inspired by the films. (Ages 8 to 12)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781338893076",
+      "publisher": "Scholastic",
+      "rank": 8,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE OFFICIAL HARRY POTTER COOKBOOK",
+      "updated_date": "2026-12-02T15:31:51.673Z",
+      "weeks_on_list": 19,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781338893076"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1338893076?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781338893076?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781338893076&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fofficial-harry-potter-cookbook-joanna-farrow%2F1146284276%3Fean%3D9781338893076&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BOFFICIAL%2BHARRY%2BPOTTER%2BCOOKBOOK%2FJoanna%2BFarrow%2F9781338893076"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781338893076"
         }
       ]
     },
@@ -477,11 +477,11 @@
       "primary_isbn13": "9780063221178",
       "publisher": "Storytide",
       "rank": 9,
-      "rank_last_week": 8,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "WOMBAT WAITING",
       "updated_date": "2026-05-13T17:27:20.403Z",
-      "weeks_on_list": 28,
+      "weeks_on_list": 29,
       "isbns": [
         {
           "isbn10": "",
@@ -513,57 +513,57 @@
     },
     {
       "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/1464246025?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/B0G432W2KC?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Daniel Nayeri",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781464246029.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
+      "author": "Eiko Kadono",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217236558.jpg",
+      "book_image_height": 500,
+      "book_image_width": 317,
       "book_review_link": "",
-      "book_uri": "nyt://book/5601bcdc-25b8-566e-9c23-372ce5a2b348",
-      "contributor": "by Daniel Nayeri",
-      "contributor_note": "",
-      "created_date": "2026-11-04T19:53:51.735Z",
+      "book_uri": "nyt://book/49e68640-575e-5956-9944-5c694e2e217b",
+      "contributor": "by Eiko Kadono. Illustrated by Yuta Onoda",
+      "contributor_note": "Illustrated by Yuta Onoda",
+      "created_date": "2026-12-02T15:31:51.815Z",
       "dagger": 0,
-      "description": "A boy named Nothing the Younger and his friends accompany the Wander Prince on an adventure to defeat the Giantess. (Ages 8 to 12)",
+      "description": "When Kiki turns 13, she follows the witches’ tradition of living in another town for a year, the seaside village of Koriko; translated by Emily Balistrieri. (Ages 8 to 12)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781464246029",
-      "publisher": "Stonefruit Studio",
+      "primary_isbn13": "9798217236558",
+      "publisher": "Delacorte",
       "rank": 10,
-      "rank_last_week": 10,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "THIS IS A DOOR",
-      "updated_date": "2026-11-04T19:53:51.735Z",
-      "weeks_on_list": 4,
+      "title": "KIKI'S DELIVERY SERVICE",
+      "updated_date": "2026-12-02T15:31:51.815Z",
+      "weeks_on_list": 13,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781464246029"
+          "isbn13": "9798217236558"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1464246025?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0G432W2KC?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781464246036?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217236558?at=10lIEQ"
         },
         {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781464246029&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthis-is-a-door-daniel-nayeri%2F1149389014%3Fean%3D9781464246029&intsrc=APIG_15890"
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217236558&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fkikis-delivery-service-eiko-kadono%2F1102380864%3Fean%3D9798217236558&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FThis-Door%2FDaniel-Nayeri%2F9781464246029"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FKikis-Delivery-Service-Deluxe%2FEiko-Kadono%2F9798217236558"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781464246029"
+          "url": "https://bookshop.org/a/3546/9798217236558"
         }
       ]
     }

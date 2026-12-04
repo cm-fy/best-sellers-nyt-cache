@@ -5,7 +5,7 @@
   "normal_list_ends_at": 10,
   "updated": "MONTHLY",
   "list_id": 532,
-  "uri": "nyt://bestsellerslist/6ed3d10e-80e2-53cd-b468-55ce5cce5de3",
+  "uri": "nyt://bestsellerslist/e8904c84-0df7-54b4-bcea-650b08b9a65f",
   "books": [
     {
       "age_group": "",
@@ -33,7 +33,7 @@
       "sunday_review_link": "",
       "title": "THE LET THEM THEORY",
       "updated_date": "2026-10-22T19:42:06.651Z",
-      "weeks_on_list": 23,
+      "weeks_on_list": 24,
       "isbns": [
         {
           "isbn10": "",
@@ -89,7 +89,7 @@
       "sunday_review_link": "",
       "title": "ATOMIC HABITS",
       "updated_date": "2026-10-21T18:00:43.614Z",
-      "weeks_on_list": 97,
+      "weeks_on_list": 98,
       "isbns": [
         {
           "isbn10": "",
@@ -121,62 +121,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GFCWM3CY?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Ben Meer",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217046799.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/eda302aa-1d4f-5f10-970e-a2c602d37d5a",
-      "contributor": "by Ben Meer",
-      "contributor_note": "",
-      "created_date": "2026-10-14T17:13:57.269Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217046799",
-      "publisher": "Avery",
-      "rank": 3,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "HOW TO BE GOOD AT LIFE",
-      "updated_date": "2026-10-14T17:13:57.269Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217046799"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GFCWM3CY?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217046799?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217046799&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-be-good-at-life-ben-meer%2F1149136792%3Fean%3D9798217046799&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHow-Be-Good-Life%2FBen-Meer%2F9798217046799"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217046799"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0593418573?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -196,12 +140,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593418574",
       "publisher": "Optimism",
-      "rank": 4,
-      "rank_last_week": 3,
+      "rank": 3,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "UNREASONABLE HOSPITALITY",
       "updated_date": "2026-08-12T19:01:59.045Z",
-      "weeks_on_list": 29,
+      "weeks_on_list": 30,
       "isbns": [
         {
           "isbn10": "",
@@ -233,230 +177,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GS7YCNG9?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Vanessa Van Edwards",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217048298.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/5c0b3069-f885-5ddc-8e6e-308b6bb2915c",
-      "contributor": "by Vanessa Van Edwards",
-      "contributor_note": "",
-      "created_date": "2026-10-14T17:13:57.702Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217048298",
-      "publisher": "Portfolio",
-      "rank": 5,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "CONVERSATION",
-      "updated_date": "2026-10-14T17:13:57.702Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217048298"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GS7YCNG9?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217048298?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217048298&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fconversation-vanessa-van-edwards%2F1150521543%3Fean%3D9798217048298&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FConversation%2FVanessa-Van-Edwards%2F9798217048298"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217048298"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GH5RW948?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Ari Emanuel",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217209347.jpg",
-      "book_image_height": 500,
-      "book_image_width": 327,
-      "book_review_link": "https://www.nytimes.com/2026/09/20/books/review/ari-emanuel-roll-the-calls.html",
-      "book_uri": "nyt://book/6f8497cf-f6ee-51aa-9c49-627202468227",
-      "contributor": "by Ari Emanuel",
-      "contributor_note": "",
-      "created_date": "2026-11-04T19:00:05.894Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217209347",
-      "publisher": "Knopf",
-      "rank": 6,
-      "rank_last_week": 5,
-      "sunday_review_link": "",
-      "title": "ROLL THE CALLS",
-      "updated_date": "2026-11-04T19:00:05.894Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217209347"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GH5RW948?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217209347?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217209347&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Froll-the-calls-ari-emanuel%2F1149326459%3Fean%3D9798217209347&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRoll-Calls%2FAri-Emanuel%2F9798217209347"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217209347"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0H2GJJVDW?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Ethan Mollick",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217181391.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/6b3788b5-0328-5560-859c-ef60624ac1fe",
-      "contributor": "by Ethan Mollick",
-      "contributor_note": "",
-      "created_date": "2026-10-28T17:27:56.101Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217181391",
-      "publisher": "Portfolio",
-      "rank": 7,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "CO-EXISTENCE",
-      "updated_date": "2026-10-28T17:27:56.101Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217181391"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0H2GJJVDW?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217181391?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217181391&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fco-existence-ethan-mollick%2F1150229796%3Fean%3D9798217181391&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCo-Existence%2FEthan-Mollick%2F9798217181391"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217181391"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "http://www.amazon.com/Extreme-Ownership-U-S-Navy-SEALs-ebook/dp/B00VE4Y0Z2?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Jocko Willink and Leif Babin",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250183866.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/b0cec2f9-300f-5850-8c43-8a67152a96a5",
-      "contributor": "by Jocko Willink and Leif Babin",
-      "contributor_note": "",
-      "created_date": "2026-11-04T20:50:55.132Z",
-      "dagger": 1,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781250183866",
-      "publisher": "St. Martin's",
-      "rank": 8,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "EXTREME OWNERSHIP",
-      "updated_date": "2026-11-04T20:50:55.132Z",
-      "weeks_on_list": 81,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781250183866"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "http://www.amazon.com/Extreme-Ownership-U-S-Navy-SEALs-ebook/dp/B00VE4Y0Z2?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781427264305?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250183866&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fextreme-ownership-jocko-willink%2F1121081209%3Fean%3D9781250183866&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FExtreme-Ownership%2FJocko-Willink%2F9781250183866"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250183866"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0593652886?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -476,12 +196,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593652886",
       "publisher": "Penguin Press",
-      "rank": 9,
+      "rank": 4,
       "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "THE CREATIVE ACT",
       "updated_date": "2026-03-04T23:40:20.231Z",
-      "weeks_on_list": 41,
+      "weeks_on_list": 42,
       "isbns": [
         {
           "isbn10": "",
@@ -513,6 +233,286 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0062407805?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Chris Voss with Tahl Raz",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780062407801.jpg",
+      "book_image_height": 500,
+      "book_image_width": 330,
+      "book_review_link": "",
+      "book_uri": "nyt://book/7c5d04ae-b121-5d4d-9909-0dedab06872e",
+      "contributor": "by Chris Voss with Tahl Raz",
+      "contributor_note": "",
+      "created_date": "2026-03-04T23:40:20.383Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780062407801",
+      "publisher": "Harper Business",
+      "rank": 5,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "NEVER SPLIT THE DIFFERENCE",
+      "updated_date": "2026-03-04T23:40:20.383Z",
+      "weeks_on_list": 12,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780062407801"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0062407805?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780062407801?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780062407801&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fnever-split-the-difference-chris-voss%2F1122714695%3Fean%3D9780062407801&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FNever-Split-Difference%2FChris-Voss%2F9780062407801"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780062407801"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0F42TZ2FY?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Morgan Housel",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593716632.jpg",
+      "book_image_height": 500,
+      "book_image_width": 321,
+      "book_review_link": "",
+      "book_uri": "nyt://book/d05449b4-5578-582e-8574-39e062546cf9",
+      "contributor": "by Morgan Housel",
+      "contributor_note": "",
+      "created_date": "2026-12-02T15:31:55.885Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780593716632",
+      "publisher": "Portfolio",
+      "rank": 6,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE ART OF SPENDING MONEY",
+      "updated_date": "2026-12-02T15:31:55.885Z",
+      "weeks_on_list": 2,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780593716632"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0F42TZ2FY?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593716632?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593716632&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-art-of-spending-money-morgan-housel%2F1147246204%3Fean%3D9780593716632&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FArt-Spending-Money%2FMorgan-Housel%2F9780593716625"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593716632"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/140025759X?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Kenneth I. Chenault",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781400257591.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "",
+      "book_uri": "nyt://book/6d48d266-0198-53fa-9aa7-dad586d9ca7d",
+      "contributor": "by Kenneth I. Chenault",
+      "contributor_note": "",
+      "created_date": "2026-12-02T15:31:56.019Z",
+      "dagger": 1,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781400257591",
+      "publisher": "HarperCollins Leadership",
+      "rank": 7,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "EQUAL TO THE TASK",
+      "updated_date": "2026-12-02T15:31:56.019Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781400257591"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/140025759X?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781400257591?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781400257591&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fequal-to-the-task-kenneth-chenault%2F1150711826%3Fean%3D9781400257591&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FEqual-Task%2FKenneth-Chenault%2F9781400257591"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781400257591"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GPWTZP6J?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Jeremy Utley",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798318604539.jpg",
+      "book_image_height": 500,
+      "book_image_width": 333,
+      "book_review_link": "",
+      "book_uri": "nyt://book/cf57dcca-d3db-5a9b-94ca-91e34cd92c99",
+      "contributor": "by Jeremy Utley",
+      "contributor_note": "",
+      "created_date": "2026-12-02T15:31:56.164Z",
+      "dagger": 1,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798318604539",
+      "publisher": "Hay House Business",
+      "rank": 8,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE HUMAN ADVANTAGE",
+      "updated_date": "2026-12-02T15:31:56.164Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798318604539"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0GPWTZP6J?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798318604539?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798318604539&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-human-advantage-jeremy-utley%2F1150783894%3Fean%3D9798318604539&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fsearch%3Fquery%3DTHE%2520HUMAN%2520ADVANTAGE%2520by%2520Jeremy%2520Utley"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798318604539"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0358567092?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Bill Perkins",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780358567097.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/67515a63-29b7-5bb8-8476-c86cd25b48ae",
+      "contributor": "by Bill Perkins",
+      "contributor_note": "",
+      "created_date": "2026-12-02T16:21:42.613Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780358567097",
+      "publisher": "Mariner",
+      "rank": 9,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "DIE WITH ZERO",
+      "updated_date": "2026-12-02T16:21:42.613Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780358567097"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0358567092?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780358100515?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780358567097&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdie-with-zero-bill-perkins%2F1132050958%3Fean%3D9780358567097&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDie-Zero%2FBill-Perkins%2F9780358567097"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780358567097"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/Bad-Blood-Secrets-Silicon-Startup-ebook/dp/B078VW3VM7?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -524,20 +524,20 @@
       "book_uri": "nyt://book/8e0812eb-d9a5-51e1-9e69-d95388750eaf",
       "contributor": "by John Carreyrou",
       "contributor_note": "",
-      "created_date": "2026-11-04T19:00:07.36Z",
+      "created_date": "2026-12-02T15:31:56.312Z",
       "dagger": 0,
-      "description": "The rise and fall of Theranos, the biotech startup that failed to deliver on its promise to make blood testing more efficient.",
+      "description": "",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
       "primary_isbn13": "9780525431992",
       "publisher": "Vintage",
       "rank": 10,
-      "rank_last_week": 0,
+      "rank_last_week": 10,
       "sunday_review_link": "",
       "title": "BAD BLOOD",
-      "updated_date": "2026-11-04T19:00:07.36Z",
-      "weeks_on_list": 20,
+      "updated_date": "2026-12-02T15:31:56.312Z",
+      "weeks_on_list": 21,
       "isbns": [
         {
           "isbn10": "",

@@ -5,7 +5,7 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 14,
-  "uri": "nyt://bestsellerslist/dd464b60-1071-593e-8fb6-354e203a7935",
+  "uri": "nyt://bestsellerslist/99c0f6e0-6d83-5064-aacf-dd978cf77db4",
   "books": [
     {
       "age_group": "Ages 14 and up",
@@ -20,7 +20,7 @@
       "book_uri": "nyt://book/1ebf0f35-08bc-59cd-a97b-3728cb21f80d",
       "contributor": "by Lynn Painter",
       "contributor_note": "",
-      "created_date": "2026-11-25T16:39:24.864Z",
+      "created_date": "2026-12-02T15:31:52.012Z",
       "dagger": 0,
       "description": "As a condition of a surprise inheritance, a small-town Nebraskan girl and her family move to New York City. (Ages 14 and up)",
       "first_chapter_link": "",
@@ -32,8 +32,8 @@
       "rank_last_week": 1,
       "sunday_review_link": "",
       "title": "TRUST FALL",
-      "updated_date": "2026-11-25T16:39:24.864Z",
-      "weeks_on_list": 8,
+      "updated_date": "2026-12-02T15:31:52.012Z",
+      "weeks_on_list": 9,
       "isbns": [
         {
           "isbn10": "",
@@ -89,7 +89,7 @@
       "sunday_review_link": "",
       "title": "THE SIXTH FACTION",
       "updated_date": "2026-10-14T17:13:56.25Z",
-      "weeks_on_list": 7,
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -120,58 +120,58 @@
       ]
     },
     {
-      "age_group": "Ages 14 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/0593903471?tag=thenewyorktim-20",
+      "age_group": "Ages 12 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GTNKQHBH?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Cassandra Clare",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593903476.jpg",
+      "author": "Half-Asleep Chris",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217308156.jpg",
       "book_image_height": 500,
-      "book_image_width": 298,
+      "book_image_width": 397,
       "book_review_link": "",
-      "book_uri": "nyt://book/bec6de77-2834-5f76-88b8-e69a7b581b7b",
-      "contributor": "by Cassandra Clare",
+      "book_uri": "nyt://book/ffd6be53-84b9-5cd1-bf37-f45431e3aad9",
+      "contributor": "by Half-Asleep Chris",
       "contributor_note": "",
-      "created_date": "2026-11-10T21:23:43.648Z",
+      "created_date": "2026-12-02T15:31:52.152Z",
       "dagger": 0,
-      "description": "When Drusilla Blackthorn is kidnapped by Prince Ash Morgenstern and taken to the land of Faerie, she uncovers a dangerous plot. (Ages 14 and up)",
+      "description": "Fifty-plus arts and crafts projects that can be made from everyday materials. (Ages 12 and up)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780593903476",
-      "publisher": "Knopf",
+      "primary_isbn13": "9798217308156",
+      "publisher": "DK Children",
       "rank": 3,
-      "rank_last_week": 3,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "THE LAST KING OF FAERIE",
-      "updated_date": "2026-11-10T21:23:43.648Z",
-      "weeks_on_list": 3,
+      "title": "THE UNORDINARY BOOK OF IDEAS",
+      "updated_date": "2026-12-02T15:31:52.152Z",
+      "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780593903476"
+          "isbn13": "9798217308156"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593903471?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0GTNKQHBH?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593903476?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217308156?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593903476&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-last-king-of-faerie-cassandra-clare%2F1149384870%3Fean%3D9780593903476&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217308156&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-unordinary-book-of-ideas-half-asleep-chris%2F1152084113%3Fean%3D9798217308156&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLast-King-Faerie%2FCassandra-Clare%2F9780593903476"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FUnordinary-Book-Ideas%2FHalf-Asleep-Chris%2F9798217308156"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593903476"
+          "url": "https://bookshop.org/a/3546/9798217308156"
         }
       ]
     },
@@ -197,11 +197,11 @@
       "primary_isbn13": "9780544824386",
       "publisher": "Clarion",
       "rank": 4,
-      "rank_last_week": 5,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "THE WAY THINGS WORK: NEWLY REVISED EDITION",
       "updated_date": "2026-07-01T20:45:18.253Z",
-      "weeks_on_list": 20,
+      "weeks_on_list": 21,
       "isbns": [
         {
           "isbn10": "",
@@ -232,58 +232,114 @@
       ]
     },
     {
-      "age_group": "Ages 13 to 18",
-      "amazon_product_url": "https://www.amazon.com/dp/1250450896?tag=thenewyorktim-20",
+      "age_group": "Ages 14 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/0593903471?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Kristen Ciccarelli",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250450890.jpg",
+      "author": "Cassandra Clare",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593903476.jpg",
       "book_image_height": 500,
-      "book_image_width": 329,
+      "book_image_width": 298,
       "book_review_link": "",
-      "book_uri": "nyt://book/d0bf8a2e-b16e-5756-99a9-8d2523b687e2",
-      "contributor": "by Kristen Ciccarelli",
+      "book_uri": "nyt://book/bec6de77-2834-5f76-88b8-e69a7b581b7b",
+      "contributor": "by Cassandra Clare",
       "contributor_note": "",
-      "created_date": "2026-11-25T16:39:25.022Z",
+      "created_date": "2026-11-10T21:23:43.648Z",
       "dagger": 0,
-      "description": "Rune, a witch, and Gideon, a witch-hunter, fall in love. (Ages 13 to 18)",
+      "description": "When Drusilla Blackthorn is kidnapped by Prince Ash Morgenstern and taken to the land of Faerie, she uncovers a dangerous plot. (Ages 14 and up)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781250450890",
-      "publisher": "Wednesday",
+      "primary_isbn13": "9780593903476",
+      "publisher": "Knopf",
       "rank": 5,
-      "rank_last_week": 0,
+      "rank_last_week": 3,
       "sunday_review_link": "",
-      "title": "HEARTLESS HUNTER",
-      "updated_date": "2026-11-25T16:39:25.022Z",
-      "weeks_on_list": 58,
+      "title": "THE LAST KING OF FAERIE",
+      "updated_date": "2026-11-10T21:23:43.648Z",
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781250450890"
+          "isbn13": "9780593903476"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250450896?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0593903471?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250450890?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780593903476?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250450890&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fheartless-hunter-kristen-ciccarelli%2F1149688716%3Fean%3D9781250450890&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593903476&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-last-king-of-faerie-cassandra-clare%2F1149384870%3Fean%3D9780593903476&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHeartless-Hunter-Collectors-Crimson-Moth%2FKristen-Ciccarelli%2F9781250450890"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLast-King-Faerie%2FCassandra-Clare%2F9780593903476"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250450890"
+          "url": "https://bookshop.org/a/3546/9780593903476"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 12 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/0736447369?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Anna Bright",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217453269.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/b8b6e03b-be39-552d-b2e4-15cc763d5a88",
+      "contributor": "by Anna Bright",
+      "contributor_note": "",
+      "created_date": "2026-12-02T16:28:46.152Z",
+      "dagger": 0,
+      "description": "Periwinkle and Weaver embark on a quest to find the magic tools to save the Pixie Dust Tree. (Ages 12 and up)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217453269",
+      "publisher": "Random House/Disney",
+      "rank": 6,
+      "rank_last_week": 10,
+      "sunday_review_link": "",
+      "title": "WINGS OF REVERIE",
+      "updated_date": "2026-12-02T16:28:46.152Z",
+      "weeks_on_list": 17,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217453269"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0736447369?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780736447362?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217453269&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwings-of-reverie-anna-bright%2F1149150097%3Fean%3D9798217453269&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWings-Reverie%2FAnna-Bright%2F9780736447362"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780736447362"
         }
       ]
     },
@@ -308,12 +364,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781250376312",
       "publisher": "Feiwel & Friends",
-      "rank": 6,
-      "rank_last_week": 7,
+      "rank": 7,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "SCORPION DEEP",
       "updated_date": "2026-11-25T16:39:25.163Z",
-      "weeks_on_list": 4,
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
@@ -344,6 +400,62 @@
       ]
     },
     {
+      "age_group": "Ages 12 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GJ3M4C4P?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Erin A. Craig",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217124183.jpg",
+      "book_image_height": 500,
+      "book_image_width": 309,
+      "book_review_link": "",
+      "book_uri": "nyt://book/4ccb17b0-6cc0-55d6-9ada-83aec0579311",
+      "contributor": "by Erin A. Craig",
+      "contributor_note": "",
+      "created_date": "2026-09-09T18:10:32.228Z",
+      "dagger": 0,
+      "description": "Christine Daaé is visited by the Opera Ghost. Inspired by “The Phantom of the Opera.” (Ages 12 and up)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217124183",
+      "publisher": "Delacorte",
+      "rank": 8,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "OUR STRANGE DUET",
+      "updated_date": "2026-09-09T18:10:32.228Z",
+      "weeks_on_list": 12,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217124183"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0GJ3M4C4P?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798217124183?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217124183&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Four-strange-duet-erin-a-craig%2F1149680621%3Fean%3D9798217124183&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FOur-Strange-Duet%2FErin-A-Craig%2F9798217124183"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798217124183"
+        }
+      ]
+    },
+    {
       "age_group": "Ages 14 and up",
       "amazon_product_url": "https://www.amazon.com/dp/0063516489?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -364,12 +476,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063516489",
       "publisher": "Storytide",
-      "rank": 7,
-      "rank_last_week": 6,
+      "rank": 9,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "SHARPEST COURT",
       "updated_date": "2026-11-10T21:23:43.943Z",
-      "weeks_on_list": 3,
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
@@ -406,13 +518,13 @@
       "asterisk": 0,
       "author": "Marissa Meyer",
       "book_image": "https://static01.nyt.com/bestsellers/images/9781250438843.jpg",
-      "book_image_height": 500,
-      "book_image_width": 422,
+      "book_image_height": 400,
+      "book_image_width": 312,
       "book_review_link": "",
       "book_uri": "nyt://book/07b382a9-717d-513e-a611-73ebbd50a609",
       "contributor": "by Marissa Meyer",
       "contributor_note": "",
-      "created_date": "2026-11-10T21:23:44.143Z",
+      "created_date": "2026-12-02T16:30:18.98Z",
       "dagger": 0,
       "description": "Cath is a baker who becomes Wonderland’s hectoring Queen of Hearts. (Ages 12 to 18)",
       "first_chapter_link": "",
@@ -420,12 +532,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781250438843",
       "publisher": "Feiwel & Friends",
-      "rank": 8,
-      "rank_last_week": 9,
+      "rank": 10,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "HEARTLESS",
-      "updated_date": "2026-11-10T21:23:44.143Z",
-      "weeks_on_list": 25,
+      "updated_date": "2026-12-02T16:30:18.98Z",
+      "weeks_on_list": 26,
       "isbns": [
         {
           "isbn10": "",
@@ -439,10 +551,10 @@
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250438843?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781250044655?at=10lIEQ"
         },
         {
-          "name": "Barnes & Noble",
+          "name": "Barnes and Noble",
           "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250438843&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fheartless-deluxe-edition-marissa-meyer%2F1151733202%3Fean%3D9781250438843&intsrc=APIG_15890"
         },
         {
@@ -452,118 +564,6 @@
         {
           "name": "Bookshop.org",
           "url": "https://bookshop.org/a/3546/9781250438843"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 14 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/1665960167?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Chloe Gong",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781665960168.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/166bf97b-bf95-56dc-877e-5e975e959128",
-      "contributor": "by Chloe Gong",
-      "contributor_note": "",
-      "created_date": "2026-11-25T16:39:25.325Z",
-      "dagger": 0,
-      "description": "In this sequel to “Coldwire,” the Coalition continues its battle to take down NileCorp. (Ages 14 and up)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781665960168",
-      "publisher": "Margaret K. McElderry",
-      "rank": 9,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "DEADLOCK",
-      "updated_date": "2026-11-25T16:39:25.325Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781665960168"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1665960167?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781665960168?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781665960168&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdeadlock-chloe-gong%2F1149526012%3Fean%3D9781665960168&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDeadlock%2FChloe-Gong%2F9781665960168"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781665960168"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 12 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/0736447369?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Anna Bright",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780736447362.jpg",
-      "book_image_height": 500,
-      "book_image_width": 353,
-      "book_review_link": "",
-      "book_uri": "nyt://book/1a98bc13-924f-57e2-9f5d-8f0cf5435702",
-      "contributor": "by Anna Bright",
-      "contributor_note": "",
-      "created_date": "2026-09-16T18:02:43.834Z",
-      "dagger": 0,
-      "description": "Periwinkle and Weaver embark on a quest to find the magic tools to save the Pixie Dust Tree. (Ages 12 and up)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780736447362",
-      "publisher": "Random House/Disney",
-      "rank": 10,
-      "rank_last_week": 8,
-      "sunday_review_link": "",
-      "title": "WINGS OF REVERIE",
-      "updated_date": "2026-09-16T18:02:43.834Z",
-      "weeks_on_list": 16,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780736447362"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0736447369?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780736447362?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780736447362&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwings-of-reverie-anna-bright%2F1149150097%3Fean%3D9780736447362&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWings-Reverie%2FAnna-Bright%2F9780736447362"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780736447362"
         }
       ]
     }

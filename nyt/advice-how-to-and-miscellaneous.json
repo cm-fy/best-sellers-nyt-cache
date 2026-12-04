@@ -5,61 +5,61 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 24,
-  "uri": "nyt://bestsellerslist/49a420a7-caa5-514e-aa04-b37386e14824",
+  "uri": "nyt://bestsellerslist/b2160a11-274a-5c89-a1d8-5f005293b5c8",
   "books": [
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Marc Siegel",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063587243.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
+      "author": "Tini Younger",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217035410.jpg",
+      "book_image_height": 500,
+      "book_image_width": 423,
       "book_review_link": "",
-      "book_uri": "nyt://book/8923ec60-75cd-5bb4-9e90-6e2b9e9c0ad5",
-      "contributor": "by Marc Siegel",
+      "book_uri": "nyt://book/d0e3e9ce-cce6-5143-b9ab-63e5e08e4d6d",
+      "contributor": "by Tini Younger",
       "contributor_note": "",
-      "created_date": "2026-11-25T16:54:51.588Z",
+      "created_date": "2026-11-10T21:23:44.707Z",
       "dagger": 0,
       "description": "",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780063587243",
-      "publisher": "Fox News",
+      "primary_isbn13": "9798217035410",
+      "publisher": "Clarkson Potter",
       "rank": 1,
-      "rank_last_week": 0,
+      "rank_last_week": 4,
       "sunday_review_link": "",
-      "title": "THE ANGELS AMONG US",
-      "updated_date": "2026-11-25T16:54:51.588Z",
-      "weeks_on_list": 1,
+      "title": "TODAY WE ARE COOKING...",
+      "updated_date": "2026-11-10T21:23:44.707Z",
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780063587243"
+          "isbn13": "9798217035410"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063587250?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217035410?at=10lIEQ"
         },
         {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063587243&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-angels-among-us-dr-marc-siegel%2F1151361198%3Fean%3D9780063587243&intsrc=APIG_15890"
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217035410&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ftoday-we-are-cooking-tini-younger%2F1149321465%3Fean%3D9798217035410&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAngels-Among-Us%2FMarc-Siegel%2F9780063587243"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FToday-We-Cooking%2FTini-Younger%2F9798217035410"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063587243"
+          "url": "https://bookshop.org/a/3546/9798217035410"
         }
       ]
     },
@@ -85,11 +85,11 @@
       "primary_isbn13": "9780593234174",
       "publisher": "Clarkson Potter",
       "rank": 2,
-      "rank_last_week": 4,
+      "rank_last_week": 2,
       "sunday_review_link": "",
       "title": "SIMPLY INA",
       "updated_date": "2026-10-28T17:27:55.954Z",
-      "weeks_on_list": 5,
+      "weeks_on_list": 6,
       "isbns": [
         {
           "isbn10": "",
@@ -141,11 +141,11 @@
       "primary_isbn13": "9781400356829",
       "publisher": "Thomas Nelson",
       "rank": 3,
-      "rank_last_week": 2,
+      "rank_last_week": 3,
       "sunday_review_link": "",
       "title": "CONTEND",
       "updated_date": "2026-11-04T20:08:31.959Z",
-      "weeks_on_list": 6,
+      "weeks_on_list": 7,
       "isbns": [
         {
           "isbn10": "",
@@ -177,62 +177,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Tini Younger",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217035410.jpg",
-      "book_image_height": 500,
-      "book_image_width": 423,
-      "book_review_link": "",
-      "book_uri": "nyt://book/d0e3e9ce-cce6-5143-b9ab-63e5e08e4d6d",
-      "contributor": "by Tini Younger",
-      "contributor_note": "",
-      "created_date": "2026-11-10T21:23:44.707Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217035410",
-      "publisher": "Clarkson Potter",
-      "rank": 4,
-      "rank_last_week": 3,
-      "sunday_review_link": "",
-      "title": "TODAY WE ARE COOKING...",
-      "updated_date": "2026-11-10T21:23:44.707Z",
-      "weeks_on_list": 3,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217035410"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217035410?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217035410&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ftoday-we-are-cooking-tini-younger%2F1149321465%3Fean%3D9798217035410&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FToday-We-Cooking%2FTini-Younger%2F9798217035410"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217035410"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1401971369?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -252,12 +196,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781401971366",
       "publisher": "Hay House",
-      "rank": 5,
-      "rank_last_week": 6,
+      "rank": 4,
+      "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "THE LET THEM THEORY",
       "updated_date": "2026-10-22T19:42:06.651Z",
-      "weeks_on_list": 100,
+      "weeks_on_list": 101,
       "isbns": [
         {
           "isbn10": "",
@@ -308,12 +252,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780735211292",
       "publisher": "Avery",
-      "rank": 6,
-      "rank_last_week": 7,
+      "rank": 5,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "ATOMIC HABITS",
       "updated_date": "2026-10-21T18:00:43.614Z",
-      "weeks_on_list": 364,
+      "weeks_on_list": 365,
       "isbns": [
         {
           "isbn10": "",
@@ -364,12 +308,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781668032145",
       "publisher": "Simon Element",
-      "rank": 7,
-      "rank_last_week": 0,
+      "rank": 6,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "PROTOCOLS",
       "updated_date": "2026-09-23T18:21:02.85Z",
-      "weeks_on_list": 9,
+      "weeks_on_list": 10,
       "isbns": [
         {
           "isbn10": "",
@@ -401,169 +345,225 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593580362?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Melissa Clark",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593580363.jpg",
-      "book_image_height": 500,
-      "book_image_width": 408,
+      "author": "Marc Siegel",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063587243.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
       "book_review_link": "",
-      "book_uri": "nyt://book/c4f1239f-97a1-571a-a574-6a4e9c91d763",
-      "contributor": "by Melissa Clark",
+      "book_uri": "nyt://book/8923ec60-75cd-5bb4-9e90-6e2b9e9c0ad5",
+      "contributor": "by Marc Siegel",
       "contributor_note": "",
-      "created_date": "2026-11-25T16:39:26.539Z",
+      "created_date": "2026-11-25T16:54:51.588Z",
       "dagger": 0,
       "description": "",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780593580363",
-      "publisher": "Clarkson Potter",
-      "rank": 8,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "THE BIG BOOK OF DINNER",
-      "updated_date": "2026-11-25T16:39:26.539Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780593580363"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593580362?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593580363?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593580363&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-big-book-of-dinner-melissa-clark%2F1149826323%3Fean%3D9780593580363&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBig-Book-Dinner%2FMelissa-Clark%2F9780593580363"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593580363"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0316600903?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Corre Larkin",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780316600903.jpg",
-      "book_image_height": 500,
-      "book_image_width": 402,
-      "book_review_link": "",
-      "book_uri": "nyt://book/df235fbe-e9cc-5eca-ab34-cd330799fe8a",
-      "contributor": "by Corre Larkin",
-      "contributor_note": "",
-      "created_date": "2026-11-18T17:05:45.635Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780316600903",
-      "publisher": "Voracious",
-      "rank": 9,
+      "primary_isbn13": "9780063587243",
+      "publisher": "Fox News",
+      "rank": 7,
       "rank_last_week": 1,
       "sunday_review_link": "",
-      "title": "SEASON TO TASTE",
-      "updated_date": "2026-11-18T17:05:45.635Z",
+      "title": "THE ANGELS AMONG US",
+      "updated_date": "2026-11-25T16:54:51.588Z",
       "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780316600903"
+          "isbn13": "9780063587243"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0316600903?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780316600903?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780063587250?at=10lIEQ"
         },
         {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316600903&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fseason-to-taste-corre-larkin%2F1149629496%3Fean%3D9780316600903&intsrc=APIG_15890"
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063587243&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-angels-among-us-dr-marc-siegel%2F1151361198%3Fean%3D9780063587243&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSeason-Taste%2FCorre-Larkin%2F9780316600903"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAngels-Among-Us%2FMarc-Siegel%2F9780063587243"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780316600903"
+          "url": "https://bookshop.org/a/3546/9780063587243"
         }
       ]
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593418573?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0593138414?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Will Guidara",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593418574.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
+      "author": "Maurizio Leo",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593138410.jpg",
+      "book_image_height": 500,
+      "book_image_width": 415,
       "book_review_link": "",
-      "book_uri": "nyt://book/bc1ec950-e54a-57a5-a404-c9007374b508",
-      "contributor": "by Will Guidara",
+      "book_uri": "nyt://book/0d32271f-5645-5e90-b05a-6f334a0ae1e7",
+      "contributor": "by Maurizio Leo",
       "contributor_note": "",
-      "created_date": "2026-08-12T19:01:59.045Z",
+      "created_date": "2026-12-02T15:31:53.601Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780593138410",
+      "publisher": "Clarkson Potter",
+      "rank": 8,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE PERFECT LOAF",
+      "updated_date": "2026-12-02T15:31:53.601Z",
+      "weeks_on_list": 2,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780593138410"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0593138414?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593138410?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593138410&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-perfect-loaf-maurizio-leo%2F1141230883%3Fean%3D9780593138410&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BPERFECT%2BLOAF%2FMaurizio%2BLeo%2F9780593138410"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593138410"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1452179611?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Snoop Dogg with Ryan Ford",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781452179612.jpg",
+      "book_image_height": 500,
+      "book_image_width": 419,
+      "book_review_link": "",
+      "book_uri": "nyt://book/91d29452-7250-57fd-9efd-7fbbb139f4e0",
+      "contributor": "by Snoop Dogg with Ryan Ford",
+      "contributor_note": "",
+      "created_date": "2026-12-02T15:31:53.749Z",
       "dagger": 1,
       "description": "",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780593418574",
-      "publisher": "Optimism",
-      "rank": 10,
+      "primary_isbn13": "9781452179612",
+      "publisher": "Chronicle",
+      "rank": 9,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "UNREASONABLE HOSPITALITY",
-      "updated_date": "2026-08-12T19:01:59.045Z",
-      "weeks_on_list": 52,
+      "title": "FROM CROOK TO COOK",
+      "updated_date": "2026-12-02T15:31:53.749Z",
+      "weeks_on_list": 13,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780593418574"
+          "isbn13": "9781452179612"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593418573?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1452179611?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593418574?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781452179612?at=10lIEQ"
         },
         {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593418574&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Funreasonable-hospitality-will-guidara%2F1140825098%3Fean%3D9780593418574&intsrc=APIG_15890"
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781452179612&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ffrom-crook-to-cook-snoop-dogg%2F1129403681%3Fean%3D9781452179612&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FUNREASONABLE%2BHOSPITALITY%2FWill%2BGuidara%2F9780593418574"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFROM%2BCROOK%2BTO%2BCOOK%2FSnoop%2BDogg%2Bwith%2BRyan%2BFord%2F9781452179612"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593418574"
+          "url": "https://bookshop.org/a/3546/9781452179612"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0593652886?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Rick Rubin with Neil Strauss",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593652886.jpg",
+      "book_image_height": 0,
+      "book_image_width": 0,
+      "book_review_link": "",
+      "book_uri": "nyt://book/da28ca16-1ebd-55aa-aba3-fde278604a82",
+      "contributor": "by Rick Rubin with Neil Strauss",
+      "contributor_note": "",
+      "created_date": "2026-03-04T23:40:20.231Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780593652886",
+      "publisher": "Penguin Press",
+      "rank": 10,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE CREATIVE ACT",
+      "updated_date": "2026-03-04T23:40:20.231Z",
+      "weeks_on_list": 93,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780593652886"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0593652886?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593652886?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593652886&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-creative-act-rick-rubin%2F1141404747%3Fean%3D9780593652886&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BCREATIVE%2BACT%2FRick%2BRubin%2Bwith%2BNeil%2BStrauss%2F9780593652886"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593652886"
         }
       ]
     }

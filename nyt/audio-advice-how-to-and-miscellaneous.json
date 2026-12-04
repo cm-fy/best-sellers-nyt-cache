@@ -5,7 +5,7 @@
   "normal_list_ends_at": 10,
   "updated": "MONTHLY",
   "list_id": 304,
-  "uri": "nyt://bestsellerslist/1fb0d165-3ef8-588b-9fc5-9a78fce0ec6b",
+  "uri": "nyt://bestsellerslist/8acb7ea7-49e9-5d1a-ae08-b6b44e050216",
   "books": [
     {
       "age_group": "",
@@ -29,11 +29,11 @@
       "primary_isbn13": "9781400356850",
       "publisher": "Thomas Nelson",
       "rank": 1,
-      "rank_last_week": 0,
+      "rank_last_week": 1,
       "sunday_review_link": "",
       "title": "CONTEND",
       "updated_date": "2026-11-04T19:00:05.186Z",
-      "weeks_on_list": 1,
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
@@ -89,7 +89,7 @@
       "sunday_review_link": "",
       "title": "THE LET THEM THEORY",
       "updated_date": "2026-10-22T19:17:03.494Z",
-      "weeks_on_list": 8,
+      "weeks_on_list": 9,
       "isbns": [
         {
           "isbn10": "",
@@ -121,57 +121,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1668032147?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1984881043?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Andrew D. Huberman with Jessica Wapner",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781797182919.jpg",
+      "author": "Robert Greene",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217356133.jpg",
       "book_image_height": 500,
       "book_image_width": 329,
       "book_review_link": "",
-      "book_uri": "nyt://book/45929cd0-1832-559b-8b3b-b7ba7e32b5a5",
-      "contributor": "by Andrew D. Huberman with Jessica Wapner",
+      "book_uri": "nyt://book/da2649d4-9779-5827-80d9-44bb54b882e0",
+      "contributor": "by Robert Greene",
       "contributor_note": "",
-      "created_date": "2026-10-07T18:18:43.48Z",
+      "created_date": "2026-12-02T15:31:55.593Z",
       "dagger": 0,
-      "description": "Read by Andrew D. Huberman. 18 hours, 5 minutes unabridged.",
+      "description": "Read by the author. 27 hours, 14 minutes unabridged.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781797182919",
-      "publisher": "Simon & Schuster Audio",
+      "primary_isbn13": "9798217356133",
+      "publisher": "Penguin Audio",
       "rank": 3,
-      "rank_last_week": 1,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "PROTOCOLS",
-      "updated_date": "2026-10-07T18:18:43.48Z",
-      "weeks_on_list": 2,
+      "title": "THE LAW OF THE SUBLIME",
+      "updated_date": "2026-12-02T15:31:55.593Z",
+      "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781797182919"
+          "isbn13": "9798217356133"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1668032147?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1984881043?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781797182919?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217356133?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668032152&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fprotocols-andrew-d-huberman-phd%2F1145846225%3Fean%3D9781668032152&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781984881052&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-law-of-the-sublime-robert-greene%2F1149340839%3Fean%3D9781984881052&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FProtocols%2FAndrew-D-Huberman%2F9781668032145"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLaw-Sublime%2FRobert-Greene%2F9781984881045"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781668032145"
+          "url": "https://bookshop.org/a/3546/9781984881045"
         }
       ]
     },
@@ -197,11 +197,11 @@
       "primary_isbn13": "9781524779269",
       "publisher": "Penguin Audio",
       "rank": 4,
-      "rank_last_week": 3,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "ATOMIC HABITS",
       "updated_date": "2026-06-10T20:13:58.945Z",
-      "weeks_on_list": 8,
+      "weeks_on_list": 9,
       "isbns": [
         {
           "isbn10": "",
@@ -233,57 +233,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GS7YCNG9?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1668032147?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Vanessa Van Edwards",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217157570.jpg",
+      "author": "Andrew D. Huberman with Jessica Wapner",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781797182919.jpg",
       "book_image_height": 500,
-      "book_image_width": 331,
+      "book_image_width": 329,
       "book_review_link": "",
-      "book_uri": "nyt://book/a968f194-a971-5383-b2d7-abc7d8ab4b56",
-      "contributor": "by Vanessa Van Edwards",
+      "book_uri": "nyt://book/45929cd0-1832-559b-8b3b-b7ba7e32b5a5",
+      "contributor": "by Andrew D. Huberman with Jessica Wapner",
       "contributor_note": "",
-      "created_date": "2026-11-04T19:00:05.343Z",
+      "created_date": "2026-10-07T18:18:43.48Z",
       "dagger": 0,
-      "description": "Read by the author. 7 hours, 51 minutes unabridged.",
+      "description": "Read by Andrew D. Huberman. 18 hours, 5 minutes unabridged.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9798217157570",
-      "publisher": "Penguin Audio",
+      "primary_isbn13": "9781797182919",
+      "publisher": "Simon & Schuster Audio",
       "rank": 5,
-      "rank_last_week": 0,
+      "rank_last_week": 3,
       "sunday_review_link": "",
-      "title": "CONVERSATION",
-      "updated_date": "2026-11-04T19:00:05.343Z",
-      "weeks_on_list": 1,
+      "title": "PROTOCOLS",
+      "updated_date": "2026-10-07T18:18:43.48Z",
+      "weeks_on_list": 3,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9798217157570"
+          "isbn13": "9781797182919"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GS7YCNG9?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1668032147?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217157570?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781797182919?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217048304&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fconversation-vanessa-van-edwards%2F1150521543%3Fean%3D9798217048304&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668032152&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fprotocols-andrew-d-huberman-phd%2F1145846225%3Fean%3D9781668032152&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FConversation%2FVanessa-Van-Edwards%2F9798217048298"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FProtocols%2FAndrew-D-Huberman%2F9781668032145"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217048298"
+          "url": "https://bookshop.org/a/3546/9781668032145"
         }
       ]
     },
@@ -309,11 +309,11 @@
       "primary_isbn13": "9781622318643",
       "publisher": "HighBridge",
       "rank": 6,
-      "rank_last_week": 5,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "THE 48 LAWS OF POWER",
       "updated_date": "2026-11-04T20:47:45.147Z",
-      "weeks_on_list": 8,
+      "weeks_on_list": 9,
       "isbns": [
         {
           "isbn10": "",
@@ -345,6 +345,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0H1V33PFJ?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Vinh Giang",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798318603211.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "",
+      "book_uri": "nyt://book/dbc89ccb-71df-5ed2-9f35-7b87ed5fedd4",
+      "contributor": "by Vinh Giang",
+      "contributor_note": "",
+      "created_date": "2026-12-02T15:31:55.727Z",
+      "dagger": 0,
+      "description": "Read by the author. 5 hours, 41 minutes unabridged.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798318603211",
+      "publisher": "Hay House",
+      "rank": 7,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "BEFORE WE FORGET HOW TO CONNECT",
+      "updated_date": "2026-12-02T15:31:55.727Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798318603211"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0H1V33PFJ?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798318603211?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798318603204&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fbefore-we-forget-how-to-connect-vinh-giang%2F1150175527%3Fean%3D9798318603204&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBefore-We-Forget-How-Connect%2FVinh-Giang%2F9798318603198"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798318603198"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0062407805?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -364,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780062471253",
       "publisher": "Harper Business",
-      "rank": 7,
-      "rank_last_week": 6,
+      "rank": 8,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "NEVER SPLIT THE DIFFERENCE",
       "updated_date": "2026-11-04T20:48:15.873Z",
-      "weeks_on_list": 8,
+      "weeks_on_list": 9,
       "isbns": [
         {
           "isbn10": "",
@@ -420,12 +476,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781508258476",
       "publisher": "Simon & Schuster Audio",
-      "rank": 8,
-      "rank_last_week": 7,
+      "rank": 9,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "THE COURAGE TO BE DISLIKED",
       "updated_date": "2026-08-05T17:45:07.012Z",
-      "weeks_on_list": 4,
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
@@ -457,113 +513,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593994841?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1400230721?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Sabrina Zohar",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217354054.jpg",
+      "author": "Lysa TerKeurst",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781400230730.jpg",
       "book_image_height": 500,
-      "book_image_width": 331,
+      "book_image_width": 324,
       "book_review_link": "",
-      "book_uri": "nyt://book/e8835ee4-abec-5705-b490-5d37c16d70d9",
-      "contributor": "by Sabrina Zohar",
+      "book_uri": "nyt://book/24bd6091-e0f5-5d40-8afb-55353dc47c14",
+      "contributor": "by Lysa TerKeurst",
       "contributor_note": "",
-      "created_date": "2026-11-04T19:00:05.506Z",
+      "created_date": "2026-10-07T18:18:43.862Z",
       "dagger": 0,
-      "description": "Read by Sabrina Zohar and Ramani Durvasula. 7 hours 34 minutes unabridged.",
+      "description": "Read by the author. 6 hours, 9 minutes unabridged.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9798217354054",
-      "publisher": "Penguin Audio",
-      "rank": 9,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "WHY AM I LIKE THIS?",
-      "updated_date": "2026-11-04T19:00:05.506Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217354054"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593994841?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217354054?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593994856&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwhy-am-i-like-this-sabrina-zohar%2F1149731647%3Fean%3D9780593994856&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAm-Like-This%2FSabrina-Zohar%2F9780593994849"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593994849"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1400344417?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Dana K. White",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781400344444.jpg",
-      "book_image_height": 500,
-      "book_image_width": 343,
-      "book_review_link": "",
-      "book_uri": "nyt://book/8ec481af-b65c-5b7e-ad9d-c89f945c363e",
-      "contributor": "by Dana K. White",
-      "contributor_note": "",
-      "created_date": "2026-11-04T19:00:05.731Z",
-      "dagger": 0,
-      "description": "Read by the author. 6 hours, 45 minutes unabridged.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781400344444",
+      "primary_isbn13": "9781400230730",
       "publisher": "Thomas Nelson",
       "rank": 10,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "PROCRASTINATORS GET STUFF DONE",
-      "updated_date": "2026-11-04T19:00:05.731Z",
-      "weeks_on_list": 1,
+      "title": "MAKING PEACE WITH WHAT I CAN'T CONTROL",
+      "updated_date": "2026-10-07T18:18:43.862Z",
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781400344444"
+          "isbn13": "9781400230730"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1400344417?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1400230721?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781400344444?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781400230730?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781400344437&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fprocrastinators-get-stuff-done-dana-k-white%2F1149621373%3Fean%3D9781400344437&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781400230747&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fmaking-peace-with-what-i-cant-control-lysa-terkeurst%2F1148674723%3Fean%3D9781400230747&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FProcrastinators-Get-Stuff-Done%2FDana-K-White%2F9781400344413"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FMaking-Peace-What-Cant-Control%2FLysa-TerKeurst%2F9781400230723"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781400344413"
+          "url": "https://bookshop.org/a/3546/9781400230723"
         }
       ]
     }

@@ -5,344 +5,8 @@
   "normal_list_ends_at": 10,
   "updated": "MONTHLY",
   "list_id": 10016,
-  "uri": "nyt://bestsellerslist/e8458d25-0fd0-55c3-9b6e-f7cfcf16f4cc",
+  "uri": "nyt://bestsellerslist/a9964362-0942-511b-8006-d98997607c4d",
   "books": [
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0G5ZDLMRN?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Hervé Commère",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798347119615.jpg",
-      "book_image_height": 500,
-      "book_image_width": 360,
-      "book_review_link": "",
-      "book_uri": "nyt://book/8672d3aa-333f-58ab-b13d-2aa6c9b55ba2",
-      "contributor": "by Hervé Commère",
-      "contributor_note": "",
-      "created_date": "2026-09-02T18:40:13.419Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798347119615",
-      "publisher": "Simon & Schuster",
-      "rank": 1,
-      "rank_last_week": 1,
-      "sunday_review_link": "",
-      "title": "21 DAYS OF FEAR",
-      "updated_date": "2026-09-02T18:40:13.419Z",
-      "weeks_on_list": 3,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798347119615"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0G5ZDLMRN?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798347119615?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798347119615&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2F21-days-of-fear-herve-commere%2F1149160617%3Fean%3D9798347119615&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDays-Fear%2FHerv-Commre%2F9798347119615"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798347119615"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1665975199?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Misty Wilson",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798347121151.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/b23583fc-cfb6-52c1-9ab6-16ca6f0bedd3",
-      "contributor": "by Misty Wilson",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:25:21.679Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798347121151",
-      "publisher": "Margaret K. McElderry",
-      "rank": 2,
-      "rank_last_week": 2,
-      "sunday_review_link": "",
-      "title": "FALLING LIKE LEAVES",
-      "updated_date": "2026-10-07T18:25:21.679Z",
-      "weeks_on_list": 4,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798347121151"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1665975199?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781665975193?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798347121151&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ffalling-like-leaves-misty-wilson%2F1146889511%3Fean%3D9798347121151&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFalling-Like-Leaves%2FMisty-Wilson%2F9781665975193"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781665975193"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0H8PH61N8?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Britney S. Lewis",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798890036988.jpg",
-      "book_image_height": 500,
-      "book_image_width": 333,
-      "book_review_link": "",
-      "book_uri": "nyt://book/bcd83687-6e05-52c5-8355-aec67c423478",
-      "contributor": "by Britney S. Lewis",
-      "contributor_note": "",
-      "created_date": "2026-11-04T19:00:00.573Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798890036988",
-      "publisher": "Page Street",
-      "rank": 3,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "BLOOD MOON",
-      "updated_date": "2026-11-04T19:00:00.573Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798890036988"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0H8PH61N8?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798890036988?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798890036988&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fblood-moon-britney-s-lewis%2F1126752012%3Fean%3D9798890036988&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBlood-Moon%2FBritney-S-Lewis%2F9798890036988"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798890036988"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1665921277?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Lynn Painter",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781665921275.jpg",
-      "book_image_height": 500,
-      "book_image_width": 336,
-      "book_review_link": "",
-      "book_uri": "nyt://book/294ff52a-4b65-5e22-9ed2-44273e0ad721",
-      "contributor": "by Lynn Painter",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:18:39.64Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781665921275",
-      "publisher": "Simon & Schuster",
-      "rank": 4,
-      "rank_last_week": 3,
-      "sunday_review_link": "",
-      "title": "FAKE SKATING",
-      "updated_date": "2026-10-07T18:18:39.64Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781665921275"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1665921277?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781665921275?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781665921275&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ffake-skating-lynn-painter%2F1146890400%3Fean%3D9781665921275&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFake-Skating%2FLynn-Painter%2F9781665921275"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781665921275"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1728205484?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Laura Nowlin",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781728205489.jpg",
-      "book_image_height": 500,
-      "book_image_width": 333,
-      "book_review_link": "",
-      "book_uri": "nyt://book/06b8daaf-e835-5d8a-b7fc-fc6ad002bef2",
-      "contributor": "by Laura Nowlin",
-      "contributor_note": "",
-      "created_date": "2026-07-01T17:54:36.2Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781728205489",
-      "publisher": "Sourcebooks Fire",
-      "rank": 5,
-      "rank_last_week": 5,
-      "sunday_review_link": "",
-      "title": "IF HE HAD BEEN WITH ME",
-      "updated_date": "2026-07-01T17:54:36.2Z",
-      "weeks_on_list": 47,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781728205489"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1728205484?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781728205489?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781728205489&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fif-he-had-been-with-me-laura-nowlin%2F1112689781%3Fean%3D9781728205489&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FIf-He-Had-Been%2FLaura-Nowlin%2F9781728205489"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781728205489"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1665990309?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Lynn Painter",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781534467637.jpg",
-      "book_image_height": 0,
-      "book_image_width": 0,
-      "book_review_link": "",
-      "book_uri": "nyt://book/1bf449fc-40e6-556e-8e7a-f4dc8ea61c3a",
-      "contributor": "by Lynn Painter",
-      "contributor_note": "",
-      "created_date": "2026-03-04T23:40:09.053Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781534467637",
-      "publisher": "Simon & Schuster",
-      "rank": 6,
-      "rank_last_week": 6,
-      "sunday_review_link": "",
-      "title": "BETTER THAN THE MOVIES",
-      "updated_date": "2026-03-04T23:40:09.053Z",
-      "weeks_on_list": 48,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781534467637"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1665990309?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781665990301?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781534467637&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fbetter-than-the-movies-lynn-painter%2F1137941902%3Fean%3D9781534467637&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBetter-Than-Movies-Collectors%2FLynn-Painter%2F9781665990301"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781665990301"
-        }
-      ]
-    },
     {
       "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/B0G5ZP6QPV?tag=thenewyorktim-20",
@@ -364,12 +28,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9798347118960",
       "publisher": "Simon & Schuster",
-      "rank": 7,
-      "rank_last_week": 0,
+      "rank": 1,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "IT'S CHRISTMAS CRIME!",
       "updated_date": "2026-11-04T19:00:00.712Z",
-      "weeks_on_list": 1,
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
@@ -420,12 +84,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781665989824",
       "publisher": "Margaret K. McElderry",
-      "rank": 8,
-      "rank_last_week": 0,
+      "rank": 2,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "FALLING LIKE SNOW",
       "updated_date": "2026-11-04T19:00:00.847Z",
-      "weeks_on_list": 1,
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
@@ -457,6 +121,286 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1665990309?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Lynn Painter",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781534467637.jpg",
+      "book_image_height": 0,
+      "book_image_width": 0,
+      "book_review_link": "",
+      "book_uri": "nyt://book/1bf449fc-40e6-556e-8e7a-f4dc8ea61c3a",
+      "contributor": "by Lynn Painter",
+      "contributor_note": "",
+      "created_date": "2026-03-04T23:40:09.053Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781534467637",
+      "publisher": "Simon & Schuster",
+      "rank": 3,
+      "rank_last_week": 6,
+      "sunday_review_link": "",
+      "title": "BETTER THAN THE MOVIES",
+      "updated_date": "2026-03-04T23:40:09.053Z",
+      "weeks_on_list": 49,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781534467637"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1665990309?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781665990301?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781534467637&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fbetter-than-the-movies-lynn-painter%2F1137941902%3Fean%3D9781534467637&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBetter-Than-Movies-Collectors%2FLynn-Painter%2F9781665990301"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781665990301"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1728205484?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Laura Nowlin",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781728205489.jpg",
+      "book_image_height": 500,
+      "book_image_width": 333,
+      "book_review_link": "",
+      "book_uri": "nyt://book/06b8daaf-e835-5d8a-b7fc-fc6ad002bef2",
+      "contributor": "by Laura Nowlin",
+      "contributor_note": "",
+      "created_date": "2026-07-01T17:54:36.2Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781728205489",
+      "publisher": "Sourcebooks Fire",
+      "rank": 4,
+      "rank_last_week": 5,
+      "sunday_review_link": "",
+      "title": "IF HE HAD BEEN WITH ME",
+      "updated_date": "2026-07-01T17:54:36.2Z",
+      "weeks_on_list": 48,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781728205489"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1728205484?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781728205489?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781728205489&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fif-he-had-been-with-me-laura-nowlin%2F1112689781%3Fean%3D9781728205489&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FIf-He-Had-Been%2FLaura-Nowlin%2F9781728205489"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781728205489"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1665921277?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Lynn Painter",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781665921275.jpg",
+      "book_image_height": 500,
+      "book_image_width": 336,
+      "book_review_link": "",
+      "book_uri": "nyt://book/294ff52a-4b65-5e22-9ed2-44273e0ad721",
+      "contributor": "by Lynn Painter",
+      "contributor_note": "",
+      "created_date": "2026-10-07T18:18:39.64Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781665921275",
+      "publisher": "Simon & Schuster",
+      "rank": 5,
+      "rank_last_week": 4,
+      "sunday_review_link": "",
+      "title": "FAKE SKATING",
+      "updated_date": "2026-10-07T18:18:39.64Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781665921275"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1665921277?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781665921275?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781665921275&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ffake-skating-lynn-painter%2F1146890400%3Fean%3D9781665921275&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFake-Skating%2FLynn-Painter%2F9781665921275"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781665921275"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/006357330X?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Sarah Hutt",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063573307.jpg",
+      "book_image_height": 500,
+      "book_image_width": 333,
+      "book_review_link": "",
+      "book_uri": "nyt://book/e1644147-2c30-53d4-a724-8b8eecea9d72",
+      "contributor": "by Sarah Hutt",
+      "contributor_note": "",
+      "created_date": "2026-12-02T15:31:53.013Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780063573307",
+      "publisher": "Clarion",
+      "rank": 6,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE SECRET SANTA SETUP",
+      "updated_date": "2026-12-02T15:31:53.013Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780063573307"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/006357330X?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780063573307?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063573307&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-secret-santa-setup-sarah-hutt%2F1149615799%3Fean%3D9780063573307&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSecret-Santa-Setup%2FSarah-Hutt%2F9780063573307"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780063573307"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0G5ZDLMRN?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Hervé Commère",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798347119615.jpg",
+      "book_image_height": 500,
+      "book_image_width": 360,
+      "book_review_link": "",
+      "book_uri": "nyt://book/8672d3aa-333f-58ab-b13d-2aa6c9b55ba2",
+      "contributor": "by Hervé Commère",
+      "contributor_note": "",
+      "created_date": "2026-09-02T18:40:13.419Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798347119615",
+      "publisher": "Simon & Schuster",
+      "rank": 7,
+      "rank_last_week": 1,
+      "sunday_review_link": "",
+      "title": "21 DAYS OF FEAR",
+      "updated_date": "2026-09-02T18:40:13.419Z",
+      "weeks_on_list": 4,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798347119615"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0G5ZDLMRN?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798347119615?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798347119615&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2F21-days-of-fear-herve-commere%2F1149160617%3Fean%3D9798347119615&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDays-Fear%2FHerv-Commre%2F9798347119615"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798347119615"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1464254524?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -476,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781728276229",
       "publisher": "Sourcebooks Fire",
-      "rank": 9,
+      "rank": 8,
       "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "IF ONLY I HAD TOLD HER",
       "updated_date": "2026-11-04T21:18:47.263Z",
-      "weeks_on_list": 33,
+      "weeks_on_list": 34,
       "isbns": [
         {
           "isbn10": "",
@@ -532,12 +476,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781101934746",
       "publisher": "Ember",
-      "rank": 10,
-      "rank_last_week": 8,
+      "rank": 9,
+      "rank_last_week": 10,
       "sunday_review_link": "",
       "title": "GIRL IN PIECES",
       "updated_date": "2026-03-04T23:40:09.335Z",
-      "weeks_on_list": 59,
+      "weeks_on_list": 60,
       "isbns": [
         {
           "isbn10": "",
@@ -564,6 +508,62 @@
         {
           "name": "Bookshop.org",
           "url": "https://bookshop.org/a/3546/9781101934746"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1665975199?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Misty Wilson",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798347121151.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/b23583fc-cfb6-52c1-9ab6-16ca6f0bedd3",
+      "contributor": "by Misty Wilson",
+      "contributor_note": "",
+      "created_date": "2026-10-07T18:25:21.679Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798347121151",
+      "publisher": "Margaret K. McElderry",
+      "rank": 10,
+      "rank_last_week": 2,
+      "sunday_review_link": "",
+      "title": "FALLING LIKE LEAVES",
+      "updated_date": "2026-10-07T18:25:21.679Z",
+      "weeks_on_list": 5,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798347121151"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1665975199?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781665975193?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798347121151&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ffalling-like-leaves-misty-wilson%2F1146889511%3Fean%3D9798347121151&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFalling-Like-Leaves%2FMisty-Wilson%2F9781665975193"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781665975193"
         }
       ]
     }

@@ -5,397 +5,61 @@
   "normal_list_ends_at": 15,
   "updated": "WEEKLY",
   "list_id": 708,
-  "uri": "nyt://bestsellerslist/255d3e4a-0190-5d07-90e5-e8086f3c7949",
+  "uri": "nyt://bestsellerslist/331bc4c8-9cb1-5196-99af-1aed07dc570c",
   "books": [
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0316598488?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1668008238?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Joe Biden",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780316598484.jpg",
+      "author": "Bob Woodward with Claire McMullen",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668008232.jpg",
       "book_image_height": 500,
       "book_image_width": 331,
-      "book_review_link": "https://www.nytimes.com/2026/11/13/books/review/promise-me-america-joe-biden.html",
-      "book_uri": "nyt://book/fe59a986-71a0-5a3f-9294-860357b3e972",
-      "contributor": "by Joe Biden",
+      "book_review_link": "https://www.nytimes.com/2026/11/09/books/review/secrets-bob-woodward.html",
+      "book_uri": "nyt://book/7698b1b6-0239-5c6b-abf5-5cdb2967c2a9",
+      "contributor": "by Bob Woodward with Claire McMullen",
       "contributor_note": "",
-      "created_date": "2026-11-25T16:39:27.548Z",
+      "created_date": "2026-12-02T15:31:56.88Z",
       "dagger": 0,
-      "description": "In his presidential memoir, Biden evaluates how he dealt with difficulties he encountered while serving in the White House.",
+      "description": "A revealing memoir by the two-time Pulitzer Prize-winning journalist, who is an associate editor at The Washington Post.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780316598484",
-      "publisher": "Little, Brown",
+      "primary_isbn13": "9781668008232",
+      "publisher": "Simon & Schuster",
       "rank": 1,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "PROMISE ME, AMERICA",
-      "updated_date": "2026-11-25T16:39:27.548Z",
+      "title": "SECRETS",
+      "updated_date": "2026-12-02T15:31:56.88Z",
       "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780316598484"
+          "isbn13": "9781668008232"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0316598488?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1668008238?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780316598484?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781668008232?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316598484&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fpromise-me-america-joe-biden%2F1150781784%3Fean%3D9780316598484&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668008232&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsecrets-bob-woodward%2F1149767323%3Fean%3D9781668008232&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPromise-America%2FJoe-Biden%2F9780316598484"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSecrets-Reporting-Memoir%2FBob-Woodward%2F9781668008232"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780316598484"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Rachel Maddow",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593444542.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "https://www.nytimes.com/2026/11/09/books/review/department-of-fate-rachel-maddow.html",
-      "book_uri": "nyt://book/45a6f8e0-d250-5f15-9ae4-d17d82cf4508",
-      "contributor": "by Rachel Maddow",
-      "contributor_note": "",
-      "created_date": "2026-11-18T17:05:47.127Z",
-      "dagger": 0,
-      "description": "The MS Now host details the complicated history of the United States Department of Justice over nearly 150 years.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780593444542",
-      "publisher": "Crown",
-      "rank": 2,
-      "rank_last_week": 2,
-      "sunday_review_link": "",
-      "title": "DEPARTMENT OF FATE",
-      "updated_date": "2026-11-18T17:05:47.127Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780593444542"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593444542?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593444542&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdepartment-of-fate-rachel-maddow%2F1150181908%3Fean%3D9780593444542&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDepartment-Fate%2FRachel-Maddow%2F9780593444542"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593444542"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1668239566?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Sofia Franklyn",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781668239568.jpg",
-      "book_image_height": 500,
-      "book_image_width": 326,
-      "book_review_link": "",
-      "book_uri": "nyt://book/e09facb0-7620-528d-bce2-232ad9f16450",
-      "contributor": "by Sofia Franklyn",
-      "contributor_note": "",
-      "created_date": "2026-11-18T17:05:42.81Z",
-      "dagger": 0,
-      "description": "A co-creator of the podcast “Call Her Daddy” gives her account of the unraveling of a key relationship in her life and career.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781668239568",
-      "publisher": "Simon & Schuster",
-      "rank": 3,
-      "rank_last_week": 1,
-      "sunday_review_link": "",
-      "title": "DADDY ISSUES",
-      "updated_date": "2026-11-18T17:05:42.81Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781668239568"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1668239566?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781668239568?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668239568&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdaddy-issues-sofia-franklyn%2F1149503529%3Fean%3D9781668239568&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDaddy-Issues%2FSofia-Franklyn%2F9781668239568"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781668239568"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1538781174?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Trisha Paytas",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781538781173.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/50764d0c-b4de-5e43-9832-85a50a17ee00",
-      "contributor": "by Trisha Paytas",
-      "contributor_note": "",
-      "created_date": "2026-11-18T17:05:47.261Z",
-      "dagger": 0,
-      "description": "The actress and social media influencer reveals how she navigated the highs and lows of her pursuit of fame.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781538781173",
-      "publisher": "Grand Central",
-      "rank": 4,
-      "rank_last_week": 3,
-      "sunday_review_link": "",
-      "title": "CRYING ON THE KITCHEN FLOOR",
-      "updated_date": "2026-11-18T17:05:47.261Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781538781173"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1538781174?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781538781173?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538781173&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcrying-on-the-kitchen-floor-trisha-paytas%2F1149747026%3Fean%3D9781538781173&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCrying-Kitchen-Floor%2FTrisha-Paytas%2F9781538781173"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781538781173"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1538784726?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Collin Gosselin with Allie Kingsley Baker",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781538784723.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/9e029a5d-9f7e-590c-ac0e-fcafb2d06a86",
-      "contributor": "by Collin Gosselin with Allie Kingsley Baker",
-      "contributor_note": "",
-      "created_date": "2026-10-21T17:29:30.849Z",
-      "dagger": 0,
-      "description": "A dark tell-all by one of the sextuplets from the reality TV series “Jon & Kate Plus 8.”",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781538784723",
-      "publisher": "Grand Central",
-      "rank": 5,
-      "rank_last_week": 7,
-      "sunday_review_link": "",
-      "title": "IN THE SHADOW OF EIGHT",
-      "updated_date": "2026-10-21T17:29:30.849Z",
-      "weeks_on_list": 6,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781538784723"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1538784726?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781538784723?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538784723&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fin-the-shadow-of-eight-collin-gosselin%2F1150382503%3Fean%3D9781538784723&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FShadow-Eight%2FCollin-Gosselin%2F9781538784723"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781538784723"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1324147431?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "John U. Bacon",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781324147435.jpg",
-      "book_image_height": 500,
-      "book_image_width": 333,
-      "book_review_link": "",
-      "book_uri": "nyt://book/4ba83ed0-c36e-5d92-8bc9-e4f037766f43",
-      "contributor": "by John U. Bacon",
-      "contributor_note": "",
-      "created_date": "2026-11-10T21:23:45.758Z",
-      "dagger": 0,
-      "description": "An account of the sinking of the Edmund Fitzgerald, an American Great Lakes freighter, 50 years ago.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781324147435",
-      "publisher": "Liveright",
-      "rank": 6,
-      "rank_last_week": 6,
-      "sunday_review_link": "",
-      "title": "THE GALES OF NOVEMBER",
-      "updated_date": "2026-11-10T21:23:45.758Z",
-      "weeks_on_list": 14,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781324147435"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1324147431?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781324147435?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781324147435&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-gales-of-november-john-u-bacon%2F1146855333%3Fean%3D9781324147435&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FGales-November%2FJohn-U-Bacon%2F9781324147435"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781324147435"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0063574195?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Martha MacCallum",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063574199.jpg",
-      "book_image_height": 500,
-      "book_image_width": 381,
-      "book_review_link": "",
-      "book_uri": "nyt://book/9dc8b76d-e1e8-595c-a3eb-2dbb9aeae239",
-      "contributor": "by Martha MacCallum",
-      "contributor_note": "",
-      "created_date": "2026-11-18T17:05:47.529Z",
-      "dagger": 0,
-      "description": "The Fox News anchor and author of “Unknown Valor” portrays a selection of arduous moments in American history.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063574199",
-      "publisher": "Harper",
-      "rank": 7,
-      "rank_last_week": 5,
-      "sunday_review_link": "",
-      "title": "THE BOOK OF VALOR",
-      "updated_date": "2026-11-18T17:05:47.529Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780063574199"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063574195?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063574199?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063574199&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-book-of-valor-martha-maccallum%2F1151113491%3Fean%3D9780063574199&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBook-Valor%2FMartha-MacCallum%2F9780063574199"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063574199"
+          "url": "https://bookshop.org/a/3546/9781668008232"
         }
       ]
     },
@@ -420,12 +84,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063443914",
       "publisher": "Morrow",
-      "rank": 8,
-      "rank_last_week": 9,
+      "rank": 2,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "THE STEPS",
       "updated_date": "2026-10-07T18:18:45.124Z",
-      "weeks_on_list": 8,
+      "weeks_on_list": 9,
       "isbns": [
         {
           "isbn10": "",
@@ -457,57 +121,393 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0063481278?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/B0HLT5Z8HJ?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Dean Norris with Joe Layden",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063481275.jpg",
+      "author": "Pope Francis",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217492480.jpg",
       "book_image_height": 500,
-      "book_image_width": 331,
+      "book_image_width": 333,
       "book_review_link": "",
-      "book_uri": "nyt://book/146ac8ec-a675-5600-96f2-c8e30d9f46d0",
-      "contributor": "by Dean Norris with Joe Layden",
+      "book_uri": "nyt://book/bdc18330-262d-5f5c-b31e-ed27dda6a9fe",
+      "contributor": "by Pope Francis",
       "contributor_note": "",
-      "created_date": "2026-11-25T16:39:27.713Z",
+      "created_date": "2026-12-02T15:31:57.022Z",
       "dagger": 0,
-      "description": "An oral history of the TV series “Breaking Bad,” by the actor who played the role of Hank Schrader on it.",
+      "description": "Entries by the pontiff, who died in 2025, written during his time at the Vatican; compiled and annotated by Víctor Manuel Fernández and translated by Sister Bernadette Reis.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780063481275",
-      "publisher": "Morrow",
-      "rank": 9,
+      "primary_isbn13": "9798217492480",
+      "publisher": "Image",
+      "rank": 3,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "DO WHAT YOU'RE GONNA DO",
-      "updated_date": "2026-11-25T16:39:27.713Z",
+      "title": "THE PRIVATE DIARY OF POPE FRANCIS",
+      "updated_date": "2026-12-02T15:31:57.022Z",
       "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780063481275"
+          "isbn13": "9798217492480"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063481278?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0HLT5Z8HJ?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063481275?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217492480?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063481275&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdo-what-youre-gonna-do-dean-norris%2F1149690196%3Fean%3D9780063481275&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217492480&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-private-diary-of-pope-francis-pope-francis%2F1151569641%3Fean%3D9798217492480&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWhat-Youre-Gonna%2FDean-Norris%2F9780063481275"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPrivate-Diary-Pope-Francis%2FPope-Francis%2F9798217492480"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063481275"
+          "url": "https://bookshop.org/a/3546/9798217492480"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Rachel Maddow",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593444542.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "https://www.nytimes.com/2026/11/09/books/review/department-of-fate-rachel-maddow.html",
+      "book_uri": "nyt://book/45a6f8e0-d250-5f15-9ae4-d17d82cf4508",
+      "contributor": "by Rachel Maddow",
+      "contributor_note": "",
+      "created_date": "2026-11-18T17:05:47.127Z",
+      "dagger": 0,
+      "description": "The MS Now host details the complicated history of the United States Department of Justice over nearly 150 years.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780593444542",
+      "publisher": "Crown",
+      "rank": 4,
+      "rank_last_week": 2,
+      "sunday_review_link": "",
+      "title": "DEPARTMENT OF FATE",
+      "updated_date": "2026-11-18T17:05:47.127Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780593444542"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593444542?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593444542&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdepartment-of-fate-rachel-maddow%2F1150181908%3Fean%3D9780593444542&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDepartment-Fate%2FRachel-Maddow%2F9780593444542"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593444542"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1324147431?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "John U. Bacon",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781324147435.jpg",
+      "book_image_height": 500,
+      "book_image_width": 333,
+      "book_review_link": "",
+      "book_uri": "nyt://book/4ba83ed0-c36e-5d92-8bc9-e4f037766f43",
+      "contributor": "by John U. Bacon",
+      "contributor_note": "",
+      "created_date": "2026-11-10T21:23:45.758Z",
+      "dagger": 0,
+      "description": "An account of the sinking of the Edmund Fitzgerald, an American Great Lakes freighter, 50 years ago.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781324147435",
+      "publisher": "Liveright",
+      "rank": 5,
+      "rank_last_week": 6,
+      "sunday_review_link": "",
+      "title": "THE GALES OF NOVEMBER",
+      "updated_date": "2026-11-10T21:23:45.758Z",
+      "weeks_on_list": 15,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781324147435"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1324147431?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781324147435?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781324147435&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-gales-of-november-john-u-bacon%2F1146855333%3Fean%3D9781324147435&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FGales-November%2FJohn-U-Bacon%2F9781324147435"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781324147435"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "David Hume Kennerly",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780847877133.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/27aca559-e83d-536a-b581-ce0ae7d780e5",
+      "contributor": "by David Hume Kennerly",
+      "contributor_note": "",
+      "created_date": "2026-12-02T16:16:10.849Z",
+      "dagger": 0,
+      "description": "A collection of the Pulitzer Prize–winning photographer’s work over six decades.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780847877133",
+      "publisher": "Rizzoli",
+      "rank": 6,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "IN THE ROOM",
+      "updated_date": "2026-12-02T16:16:10.849Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780847877133"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780847877133?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780847877133&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fin-the-room-david-hume-kennerly%2F1149753269%3Fean%3D9780847877133&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRoom%2FDavid-Hume-Kennerly%2F9780847877133"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780847877133"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1538784726?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Collin Gosselin with Allie Kingsley Baker",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781538784723.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/9e029a5d-9f7e-590c-ac0e-fcafb2d06a86",
+      "contributor": "by Collin Gosselin with Allie Kingsley Baker",
+      "contributor_note": "",
+      "created_date": "2026-12-02T16:17:13.053Z",
+      "dagger": 0,
+      "description": "A dark tell-all by one of the sextuplets from the reality TV series “Jon & Kate Plus 8.”",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781538784723",
+      "publisher": "Grand Central",
+      "rank": 7,
+      "rank_last_week": 5,
+      "sunday_review_link": "",
+      "title": "IN THE SHADOW OF EIGHT",
+      "updated_date": "2026-12-02T16:17:13.053Z",
+      "weeks_on_list": 7,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781538784723"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1538784726?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781538784723?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538784723&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fin-the-shadow-of-eight-collin-gosselin%2F1150382503%3Fean%3D9781538784723&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FShadow-Eight%2FCollin-Gosselin%2F9781538784723"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781538784723"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0316598488?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Joe Biden",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780316598484.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "https://www.nytimes.com/2026/11/13/books/review/promise-me-america-joe-biden.html",
+      "book_uri": "nyt://book/fe59a986-71a0-5a3f-9294-860357b3e972",
+      "contributor": "by Joe Biden",
+      "contributor_note": "",
+      "created_date": "2026-11-25T16:39:27.548Z",
+      "dagger": 0,
+      "description": "In his presidential memoir, Biden evaluates how he dealt with difficulties he encountered while serving in the White House.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780316598484",
+      "publisher": "Little, Brown",
+      "rank": 8,
+      "rank_last_week": 1,
+      "sunday_review_link": "",
+      "title": "PROMISE ME, AMERICA",
+      "updated_date": "2026-11-25T16:39:27.548Z",
+      "weeks_on_list": 2,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780316598484"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0316598488?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780316598484?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316598484&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fpromise-me-america-joe-biden%2F1150781784%3Fean%3D9780316598484&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPromise-America%2FJoe-Biden%2F9780316598484"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780316598484"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1668239566?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Sofia Franklyn",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668239568.jpg",
+      "book_image_height": 500,
+      "book_image_width": 326,
+      "book_review_link": "",
+      "book_uri": "nyt://book/e09facb0-7620-528d-bce2-232ad9f16450",
+      "contributor": "by Sofia Franklyn",
+      "contributor_note": "",
+      "created_date": "2026-11-18T17:05:42.81Z",
+      "dagger": 0,
+      "description": "A co-creator of the podcast “Call Her Daddy” gives her account of the unraveling of a key relationship in her life and career.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781668239568",
+      "publisher": "Simon & Schuster",
+      "rank": 9,
+      "rank_last_week": 3,
+      "sunday_review_link": "",
+      "title": "DADDY ISSUES",
+      "updated_date": "2026-11-18T17:05:42.81Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781668239568"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1668239566?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781668239568?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668239568&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdaddy-issues-sofia-franklyn%2F1149503529%3Fean%3D9781668239568&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDaddy-Issues%2FSofia-Franklyn%2F9781668239568"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781668239568"
         }
       ]
     },
@@ -537,7 +537,7 @@
       "sunday_review_link": "",
       "title": "BLOCKERS",
       "updated_date": "2026-10-14T17:13:59.02Z",
-      "weeks_on_list": 7,
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -569,57 +569,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0143127748?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1538781174?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Bessel van der Kolk",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780143127741.jpg",
+      "author": "Trisha Paytas",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781538781173.jpg",
       "book_image_height": 500,
-      "book_image_width": 325,
+      "book_image_width": 331,
       "book_review_link": "",
-      "book_uri": "nyt://book/e3e33e9d-0e67-5fec-b0d2-2ecddc38ce0e",
-      "contributor": "by Bessel van der Kolk",
+      "book_uri": "nyt://book/50764d0c-b4de-5e43-9832-85a50a17ee00",
+      "contributor": "by Trisha Paytas",
       "contributor_note": "",
-      "created_date": "2026-07-08T18:31:31.813Z",
+      "created_date": "2026-11-18T17:05:47.261Z",
       "dagger": 0,
-      "description": "How trauma affects the body and mind, and innovative treatments for recovery.",
+      "description": "The actress and social media influencer reveals how she navigated the highs and lows of her pursuit of fame.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780143127741",
-      "publisher": "Penguin",
+      "primary_isbn13": "9781538781173",
+      "publisher": "Grand Central",
       "rank": 11,
-      "rank_last_week": 15,
+      "rank_last_week": 4,
       "sunday_review_link": "",
-      "title": "THE BODY KEEPS THE SCORE",
-      "updated_date": "2026-07-08T18:31:31.813Z",
-      "weeks_on_list": 322,
+      "title": "CRYING ON THE KITCHEN FLOOR",
+      "updated_date": "2026-11-18T17:05:47.261Z",
+      "weeks_on_list": 3,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780143127741"
+          "isbn13": "9781538781173"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0143127748?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1538781174?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780143127741?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781538781173?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780143127741&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-body-keeps-the-score-bessel-van-der-kolk-md%2F1117229987%3Fean%3D9780143127741&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538781173&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcrying-on-the-kitchen-floor-trisha-paytas%2F1149747026%3Fean%3D9781538781173&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBody-Keeps-Score%2FBessel-Van-Der-Kolk%2F9780143127741"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCrying-Kitchen-Floor%2FTrisha-Paytas%2F9781538781173"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780143127741"
+          "url": "https://bookshop.org/a/3546/9781538781173"
         }
       ]
     },
@@ -645,11 +645,11 @@
       "primary_isbn13": "9781982174248",
       "publisher": "Avid Reader",
       "rank": 12,
-      "rank_last_week": 0,
+      "rank_last_week": 12,
       "sunday_review_link": "",
       "title": "THIS VAST ENTERPRISE",
       "updated_date": "2026-04-29T16:56:34.247Z",
-      "weeks_on_list": 5,
+      "weeks_on_list": 6,
       "isbns": [
         {
           "isbn10": "",
@@ -681,169 +681,169 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1400208157?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0143127748?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Gary Sinise with Marcus Brotherton",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781400208159.jpg",
+      "author": "Bessel van der Kolk",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780143127741.jpg",
       "book_image_height": 500,
-      "book_image_width": 333,
+      "book_image_width": 325,
       "book_review_link": "",
-      "book_uri": "nyt://book/75e80f72-4437-5abf-af73-737c1c1f2ca8",
-      "contributor": "by Gary Sinise with Marcus Brotherton",
+      "book_uri": "nyt://book/e3e33e9d-0e67-5fec-b0d2-2ecddc38ce0e",
+      "contributor": "by Bessel van der Kolk",
       "contributor_note": "",
-      "created_date": "2026-11-18T17:05:47.392Z",
+      "created_date": "2026-07-08T18:31:31.813Z",
       "dagger": 0,
-      "description": "The Academy Award-nominated actor reflects on his son Mac’s battle with bone cancer.",
+      "description": "How trauma affects the body and mind, and innovative treatments for recovery.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781400208159",
-      "publisher": "Thomas Nelson",
+      "primary_isbn13": "9780143127741",
+      "publisher": "Penguin",
       "rank": 13,
-      "rank_last_week": 4,
+      "rank_last_week": 11,
       "sunday_review_link": "",
-      "title": "GRACEFUL WARRIOR",
-      "updated_date": "2026-11-18T17:05:47.392Z",
-      "weeks_on_list": 2,
+      "title": "THE BODY KEEPS THE SCORE",
+      "updated_date": "2026-07-08T18:31:31.813Z",
+      "weeks_on_list": 323,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781400208159"
+          "isbn13": "9780143127741"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1400208157?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0143127748?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781400208159?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780143127741?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781400208159&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fgraceful-warrior-gary-sinise%2F1149631901%3Fean%3D9781400208159&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780143127741&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-body-keeps-the-score-bessel-van-der-kolk-md%2F1117229987%3Fean%3D9780143127741&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FGraceful-Warrior%2FGary-Sinise%2F9781400208159"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBody-Keeps-Score%2FBessel-Van-Der-Kolk%2F9780143127741"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781400208159"
+          "url": "https://bookshop.org/a/3546/9780143127741"
         }
       ]
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1250866448?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0063574195?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Matthew Perry",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250866455.jpg",
+      "author": "Martha MacCallum",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063574199.jpg",
+      "book_image_height": 500,
+      "book_image_width": 381,
+      "book_review_link": "",
+      "book_uri": "nyt://book/9dc8b76d-e1e8-595c-a3eb-2dbb9aeae239",
+      "contributor": "by Martha MacCallum",
+      "contributor_note": "",
+      "created_date": "2026-11-18T17:05:47.529Z",
+      "dagger": 0,
+      "description": "The Fox News anchor and author of “Unknown Valor” portrays a selection of arduous moments in American history.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780063574199",
+      "publisher": "Harper",
+      "rank": 14,
+      "rank_last_week": 7,
+      "sunday_review_link": "",
+      "title": "THE BOOK OF VALOR",
+      "updated_date": "2026-11-18T17:05:47.529Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780063574199"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0063574195?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780063574199?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063574199&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-book-of-valor-martha-maccallum%2F1151113491%3Fean%3D9780063574199&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBook-Valor%2FMartha-MacCallum%2F9780063574199"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780063574199"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Charles Spencer",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217379743.jpg",
       "book_image_height": 500,
       "book_image_width": 329,
       "book_review_link": "",
-      "book_uri": "nyt://book/a183ef03-0d49-54bd-b4d0-7575f4407a6d",
-      "contributor": "by Matthew Perry",
+      "book_uri": "nyt://book/c262d874-79c3-5cad-bc05-39a2c97051b5",
+      "contributor": "by Charles Spencer",
       "contributor_note": "",
-      "created_date": "2026-11-18T17:05:48.092Z",
+      "created_date": "2026-09-30T18:09:31.679Z",
       "dagger": 0,
-      "description": "The famed “Friends” actor, who died in 2023, shares stories from his childhood and his struggles with sobriety.",
+      "description": "The ninth Earl Spencer shares personal stories about his sister, Diana, from childhood through her untimely death.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781250866455",
-      "publisher": "Flatiron",
-      "rank": 14,
-      "rank_last_week": 13,
-      "sunday_review_link": "",
-      "title": "FRIENDS, LOVERS, AND THE BIG TERRIBLE THING",
-      "updated_date": "2026-11-18T17:05:48.092Z",
-      "weeks_on_list": 36,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781250866455"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250866448?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250866455?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250866455&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ffriends-lovers-and-the-big-terrible-thing-matthew-perry%2F1140530024%3Fean%3D9781250866455&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFRIENDS%252C%2BLOVERS%252C%2BAND%2BTHE%2BBIG%2BTERRIBLE%2BTHING%2FMatthew%2BPerry%2F9781250866455"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250866455"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Patrick Radden Keefe",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780385548533.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "https://www.nytimes.com/2026/04/08/books/review/london-falling-patrick-radden-keefe.html",
-      "book_uri": "nyt://book/0f065502-f228-525f-89c1-19b511d49a2e",
-      "contributor": "by Patrick Radden Keefe",
-      "contributor_note": "",
-      "created_date": "2026-04-15T21:36:09.161Z",
-      "dagger": 0,
-      "description": "The author of “Say Nothing” details the efforts by the parents of a 19-year-old Londoner to uncover the truth about his mysterious death and secret life.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780385548533",
-      "publisher": "Doubleday",
+      "primary_isbn13": "9798217379743",
+      "publisher": "Penguin Press",
       "rank": 15,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "LONDON FALLING",
-      "updated_date": "2026-04-15T21:36:09.161Z",
-      "weeks_on_list": 24,
+      "title": "SWAN SONG",
+      "updated_date": "2026-09-30T18:09:31.679Z",
+      "weeks_on_list": 7,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780385548533"
+          "isbn13": "9798217379743"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780385548533?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217379743?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780385548533&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Flondon-falling-patrick-radden-keefe%2F1147793831%3Fean%3D9780385548533&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217379743&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fswan-song-charles-spencer%2F1151113422%3Fean%3D9798217379743&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLondon-Falling%2FPatrick-Radden-Keefe%2F9780385548533"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSwan-Song-Diana-my-sister%2FCharles-Spencer%2F9798217379743"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780385548533"
+          "url": "https://bookshop.org/a/3546/9798217379743"
         }
       ]
     }
