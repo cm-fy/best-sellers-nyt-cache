@@ -5,7 +5,7 @@
   "normal_list_ends_at": 15,
   "updated": "WEEKLY",
   "list_id": 708,
-  "uri": "nyt://bestsellerslist/331bc4c8-9cb1-5196-99af-1aed07dc570c",
+  "uri": "nyt://bestsellerslist/030b5dbe-d7b5-5836-ac25-791393eadf0f",
   "books": [
     {
       "age_group": "",
@@ -29,11 +29,11 @@
       "primary_isbn13": "9781668008232",
       "publisher": "Simon & Schuster",
       "rank": 1,
-      "rank_last_week": 0,
+      "rank_last_week": 1,
       "sunday_review_link": "",
       "title": "SECRETS",
       "updated_date": "2026-12-02T15:31:56.88Z",
-      "weeks_on_list": 1,
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
@@ -85,11 +85,11 @@
       "primary_isbn13": "9780063443914",
       "publisher": "Morrow",
       "rank": 2,
-      "rank_last_week": 8,
+      "rank_last_week": 2,
       "sunday_review_link": "",
       "title": "THE STEPS",
       "updated_date": "2026-10-07T18:18:45.124Z",
-      "weeks_on_list": 9,
+      "weeks_on_list": 10,
       "isbns": [
         {
           "isbn10": "",
@@ -121,62 +121,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0HLT5Z8HJ?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Pope Francis",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217492480.jpg",
-      "book_image_height": 500,
-      "book_image_width": 333,
-      "book_review_link": "",
-      "book_uri": "nyt://book/bdc18330-262d-5f5c-b31e-ed27dda6a9fe",
-      "contributor": "by Pope Francis",
-      "contributor_note": "",
-      "created_date": "2026-12-02T15:31:57.022Z",
-      "dagger": 0,
-      "description": "Entries by the pontiff, who died in 2025, written during his time at the Vatican; compiled and annotated by Víctor Manuel Fernández and translated by Sister Bernadette Reis.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217492480",
-      "publisher": "Image",
-      "rank": 3,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "THE PRIVATE DIARY OF POPE FRANCIS",
-      "updated_date": "2026-12-02T15:31:57.022Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217492480"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0HLT5Z8HJ?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217492480?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217492480&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-private-diary-of-pope-francis-pope-francis%2F1151569641%3Fean%3D9798217492480&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPrivate-Diary-Pope-Francis%2FPope-Francis%2F9798217492480"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217492480"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -196,12 +140,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593444542",
       "publisher": "Crown",
-      "rank": 4,
-      "rank_last_week": 2,
+      "rank": 3,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "DEPARTMENT OF FATE",
       "updated_date": "2026-11-18T17:05:47.127Z",
-      "weeks_on_list": 3,
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
@@ -233,118 +177,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1324147431?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "John U. Bacon",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781324147435.jpg",
-      "book_image_height": 500,
-      "book_image_width": 333,
-      "book_review_link": "",
-      "book_uri": "nyt://book/4ba83ed0-c36e-5d92-8bc9-e4f037766f43",
-      "contributor": "by John U. Bacon",
-      "contributor_note": "",
-      "created_date": "2026-11-10T21:23:45.758Z",
-      "dagger": 0,
-      "description": "An account of the sinking of the Edmund Fitzgerald, an American Great Lakes freighter, 50 years ago.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781324147435",
-      "publisher": "Liveright",
-      "rank": 5,
-      "rank_last_week": 6,
-      "sunday_review_link": "",
-      "title": "THE GALES OF NOVEMBER",
-      "updated_date": "2026-11-10T21:23:45.758Z",
-      "weeks_on_list": 15,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781324147435"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1324147431?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781324147435?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781324147435&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-gales-of-november-john-u-bacon%2F1146855333%3Fean%3D9781324147435&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FGales-November%2FJohn-U-Bacon%2F9781324147435"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781324147435"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "David Hume Kennerly",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780847877133.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/27aca559-e83d-536a-b581-ce0ae7d780e5",
-      "contributor": "by David Hume Kennerly",
-      "contributor_note": "",
-      "created_date": "2026-12-02T16:16:10.849Z",
-      "dagger": 0,
-      "description": "A collection of the Pulitzer Prize–winning photographer’s work over six decades.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780847877133",
-      "publisher": "Rizzoli",
-      "rank": 6,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "IN THE ROOM",
-      "updated_date": "2026-12-02T16:16:10.849Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780847877133"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780847877133?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780847877133&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fin-the-room-david-hume-kennerly%2F1149753269%3Fean%3D9780847877133&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRoom%2FDavid-Hume-Kennerly%2F9780847877133"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780847877133"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1538784726?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -364,12 +196,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781538784723",
       "publisher": "Grand Central",
-      "rank": 7,
-      "rank_last_week": 5,
+      "rank": 4,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "IN THE SHADOW OF EIGHT",
       "updated_date": "2026-12-02T16:17:13.053Z",
-      "weeks_on_list": 7,
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -401,6 +233,118 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1324147431?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "John U. Bacon",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781324147435.jpg",
+      "book_image_height": 500,
+      "book_image_width": 333,
+      "book_review_link": "",
+      "book_uri": "nyt://book/4ba83ed0-c36e-5d92-8bc9-e4f037766f43",
+      "contributor": "by John U. Bacon",
+      "contributor_note": "",
+      "created_date": "2026-11-10T21:23:45.758Z",
+      "dagger": 0,
+      "description": "An account of the sinking of the Edmund Fitzgerald, an American Great Lakes freighter, 50 years ago.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781324147435",
+      "publisher": "Liveright",
+      "rank": 5,
+      "rank_last_week": 5,
+      "sunday_review_link": "",
+      "title": "THE GALES OF NOVEMBER",
+      "updated_date": "2026-11-10T21:23:45.758Z",
+      "weeks_on_list": 16,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781324147435"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1324147431?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781324147435?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781324147435&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-gales-of-november-john-u-bacon%2F1146855333%3Fean%3D9781324147435&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FGales-November%2FJohn-U-Bacon%2F9781324147435"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781324147435"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0593852222?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Chris Wallace with Mitch Weiss",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593852224.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "",
+      "book_uri": "nyt://book/7e18e40c-da33-57ab-806f-411f2d7b25bf",
+      "contributor": "by Chris Wallace with Mitch Weiss",
+      "contributor_note": "",
+      "created_date": "2026-12-09T15:10:25.099Z",
+      "dagger": 0,
+      "description": "A portrayal of Germany’s major offensive against Allied forces on the Western Front over 40 days during World War II.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780593852224",
+      "publisher": "Dutton",
+      "rank": 6,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "COUNTDOWN BATTLE OF THE BULGE",
+      "updated_date": "2026-12-09T15:10:25.099Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780593852224"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0593852222?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593852224?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593852224&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcountdown-battle-of-the-bulge-chris-wallace%2F1149667470%3Fean%3D9780593852224&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCountdown-Battle-Bulge%2FChris-Wallace%2F9780593852224"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593852224"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0316598488?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -420,12 +364,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780316598484",
       "publisher": "Little, Brown",
-      "rank": 8,
-      "rank_last_week": 1,
+      "rank": 7,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "PROMISE ME, AMERICA",
       "updated_date": "2026-11-25T16:39:27.548Z",
-      "weeks_on_list": 2,
+      "weeks_on_list": 3,
       "isbns": [
         {
           "isbn10": "",
@@ -457,169 +401,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1668239566?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Sofia Franklyn",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781668239568.jpg",
+      "author": "Patrick Radden Keefe",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780385548533.jpg",
       "book_image_height": 500,
-      "book_image_width": 326,
-      "book_review_link": "",
-      "book_uri": "nyt://book/e09facb0-7620-528d-bce2-232ad9f16450",
-      "contributor": "by Sofia Franklyn",
+      "book_image_width": 329,
+      "book_review_link": "https://www.nytimes.com/2026/04/08/books/review/london-falling-patrick-radden-keefe.html",
+      "book_uri": "nyt://book/0f065502-f228-525f-89c1-19b511d49a2e",
+      "contributor": "by Patrick Radden Keefe",
       "contributor_note": "",
-      "created_date": "2026-11-18T17:05:42.81Z",
+      "created_date": "2026-04-15T21:36:09.161Z",
       "dagger": 0,
-      "description": "A co-creator of the podcast “Call Her Daddy” gives her account of the unraveling of a key relationship in her life and career.",
+      "description": "The author of “Say Nothing” details the efforts by the parents of a 19-year-old Londoner to uncover the truth about his mysterious death and secret life.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781668239568",
-      "publisher": "Simon & Schuster",
-      "rank": 9,
-      "rank_last_week": 3,
+      "primary_isbn13": "9780385548533",
+      "publisher": "Doubleday",
+      "rank": 8,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "DADDY ISSUES",
-      "updated_date": "2026-11-18T17:05:42.81Z",
-      "weeks_on_list": 3,
+      "title": "LONDON FALLING",
+      "updated_date": "2026-04-15T21:36:09.161Z",
+      "weeks_on_list": 25,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781668239568"
+          "isbn13": "9780385548533"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1668239566?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781668239568?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780385548533?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668239568&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdaddy-issues-sofia-franklyn%2F1149503529%3Fean%3D9781668239568&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780385548533&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Flondon-falling-patrick-radden-keefe%2F1147793831%3Fean%3D9780385548533&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDaddy-Issues%2FSofia-Franklyn%2F9781668239568"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLondon-Falling%2FPatrick-Radden-Keefe%2F9780385548533"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781668239568"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1324131659?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Michael Lewis",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781324131656.jpg",
-      "book_image_height": 500,
-      "book_image_width": 327,
-      "book_review_link": "https://www.nytimes.com/2026/10/05/books/review/blockers-michael-lewis.html",
-      "book_uri": "nyt://book/7726beec-f187-5ebc-8cf9-cf5a50a3fb22",
-      "contributor": "by Michael Lewis",
-      "contributor_note": "",
-      "created_date": "2026-10-14T17:13:59.02Z",
-      "dagger": 0,
-      "description": "The author of “The Fifth Risk” tells the story of President Trump’s Department of Government Efficiency through the lens of six public servants.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781324131656",
-      "publisher": "Norton",
-      "rank": 10,
-      "rank_last_week": 10,
-      "sunday_review_link": "",
-      "title": "BLOCKERS",
-      "updated_date": "2026-10-14T17:13:59.02Z",
-      "weeks_on_list": 8,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781324131656"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1324131659?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781324131656?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781324131656&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fblockers-michael-lewis%2F1150303688%3Fean%3D9781324131656&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBlockers-Rebels-Deep-State%2FMichael-Lewis%2F9781324131656"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781324131656"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1538781174?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Trisha Paytas",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781538781173.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/50764d0c-b4de-5e43-9832-85a50a17ee00",
-      "contributor": "by Trisha Paytas",
-      "contributor_note": "",
-      "created_date": "2026-11-18T17:05:47.261Z",
-      "dagger": 0,
-      "description": "The actress and social media influencer reveals how she navigated the highs and lows of her pursuit of fame.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781538781173",
-      "publisher": "Grand Central",
-      "rank": 11,
-      "rank_last_week": 4,
-      "sunday_review_link": "",
-      "title": "CRYING ON THE KITCHEN FLOOR",
-      "updated_date": "2026-11-18T17:05:47.261Z",
-      "weeks_on_list": 3,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781538781173"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1538781174?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781538781173?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538781173&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcrying-on-the-kitchen-floor-trisha-paytas%2F1149747026%3Fean%3D9781538781173&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCrying-Kitchen-Floor%2FTrisha-Paytas%2F9781538781173"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781538781173"
+          "url": "https://bookshop.org/a/3546/9780385548533"
         }
       ]
     },
@@ -644,12 +476,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781982174248",
       "publisher": "Avid Reader",
-      "rank": 12,
+      "rank": 9,
       "rank_last_week": 12,
       "sunday_review_link": "",
       "title": "THIS VAST ENTERPRISE",
       "updated_date": "2026-04-29T16:56:34.247Z",
-      "weeks_on_list": 6,
+      "weeks_on_list": 7,
       "isbns": [
         {
           "isbn10": "",
@@ -681,6 +513,118 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "David Hume Kennerly",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780847877133.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/27aca559-e83d-536a-b581-ce0ae7d780e5",
+      "contributor": "by David Hume Kennerly",
+      "contributor_note": "",
+      "created_date": "2026-12-02T16:16:10.849Z",
+      "dagger": 0,
+      "description": "A collection of the Pulitzer Prize–winning photographer’s work over six decades.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780847877133",
+      "publisher": "Rizzoli",
+      "rank": 10,
+      "rank_last_week": 6,
+      "sunday_review_link": "",
+      "title": "IN THE ROOM",
+      "updated_date": "2026-12-02T16:16:10.849Z",
+      "weeks_on_list": 2,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780847877133"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780847877133?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780847877133&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fin-the-room-david-hume-kennerly%2F1149753269%3Fean%3D9780847877133&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRoom%2FDavid-Hume-Kennerly%2F9780847877133"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780847877133"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GPHPNZ14?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Adam Grant",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217059706.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/03dd7c47-d4a5-552a-8b70-23d241bfbd77",
+      "contributor": "by Adam Grant",
+      "contributor_note": "",
+      "created_date": "2026-10-21T17:53:19.896Z",
+      "dagger": 0,
+      "description": "The author of “Think Again” delves into what might reinforce the strengths or exacerbate the weaknesses of bonds within relationships.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217059706",
+      "publisher": "Viking",
+      "rank": 11,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "VIBE",
+      "updated_date": "2026-10-21T17:53:19.896Z",
+      "weeks_on_list": 6,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217059706"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0GPHPNZ14?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798217059713?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217059706&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fvibe-adam-grant%2F1149158802%3Fean%3D9798217059706&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FVibe%2FAdam-Grant%2F9798217059706"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798217059706"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0143127748?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -700,12 +644,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780143127741",
       "publisher": "Penguin",
-      "rank": 13,
-      "rank_last_week": 11,
+      "rank": 12,
+      "rank_last_week": 13,
       "sunday_review_link": "",
       "title": "THE BODY KEEPS THE SCORE",
       "updated_date": "2026-07-08T18:31:31.813Z",
-      "weeks_on_list": 323,
+      "weeks_on_list": 324,
       "isbns": [
         {
           "isbn10": "",
@@ -737,6 +681,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0385534264?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "David Grann",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780307742490.jpg",
+      "book_image_height": 0,
+      "book_image_width": 0,
+      "book_review_link": "",
+      "book_uri": "nyt://book/423213d6-9fa7-5fb1-8543-79dcd840c76e",
+      "contributor": "by David Grann",
+      "contributor_note": "",
+      "created_date": "2026-05-06T17:38:05.093Z",
+      "dagger": 0,
+      "description": "The survivors of a shipwrecked British vessel on a secret mission during an imperial war with Spain have different accounts of events.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780307742490",
+      "publisher": "Vintage",
+      "rank": 13,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE WAGER",
+      "updated_date": "2026-05-06T17:38:05.093Z",
+      "weeks_on_list": 77,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780307742490"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0385534264?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780307742490?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780307742490&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-wager-david-grann%2F1141813906%3Fean%3D9780307742490&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BWAGER%2FDavid%2BGrann%2F9780307742490"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780307742490"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0063574195?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -757,11 +757,11 @@
       "primary_isbn13": "9780063574199",
       "publisher": "Harper",
       "rank": 14,
-      "rank_last_week": 7,
+      "rank_last_week": 14,
       "sunday_review_link": "",
       "title": "THE BOOK OF VALOR",
       "updated_date": "2026-11-18T17:05:47.529Z",
-      "weeks_on_list": 3,
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
@@ -793,57 +793,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/B0HLT5Z8HJ?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Charles Spencer",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217379743.jpg",
+      "author": "Pope Francis",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217492480.jpg",
       "book_image_height": 500,
-      "book_image_width": 329,
+      "book_image_width": 333,
       "book_review_link": "",
-      "book_uri": "nyt://book/c262d874-79c3-5cad-bc05-39a2c97051b5",
-      "contributor": "by Charles Spencer",
+      "book_uri": "nyt://book/bdc18330-262d-5f5c-b31e-ed27dda6a9fe",
+      "contributor": "by Pope Francis",
       "contributor_note": "",
-      "created_date": "2026-09-30T18:09:31.679Z",
+      "created_date": "2026-12-02T15:31:57.022Z",
       "dagger": 0,
-      "description": "The ninth Earl Spencer shares personal stories about his sister, Diana, from childhood through her untimely death.",
+      "description": "Entries by the pontiff, who died in 2025, written during his time at the Vatican; compiled and annotated by Víctor Manuel Fernández and translated by Sister Bernadette Reis.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9798217379743",
-      "publisher": "Penguin Press",
+      "primary_isbn13": "9798217492480",
+      "publisher": "Image",
       "rank": 15,
-      "rank_last_week": 0,
+      "rank_last_week": 3,
       "sunday_review_link": "",
-      "title": "SWAN SONG",
-      "updated_date": "2026-09-30T18:09:31.679Z",
-      "weeks_on_list": 7,
+      "title": "THE PRIVATE DIARY OF POPE FRANCIS",
+      "updated_date": "2026-12-02T15:31:57.022Z",
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9798217379743"
+          "isbn13": "9798217492480"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0HLT5Z8HJ?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217379743?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217492480?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217379743&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fswan-song-charles-spencer%2F1151113422%3Fean%3D9798217379743&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217492480&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-private-diary-of-pope-francis-pope-francis%2F1151569641%3Fean%3D9798217492480&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSwan-Song-Diana-my-sister%2FCharles-Spencer%2F9798217379743"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPrivate-Diary-Pope-Francis%2FPope-Francis%2F9798217492480"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217379743"
+          "url": "https://bookshop.org/a/3546/9798217492480"
         }
       ]
     }

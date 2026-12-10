@@ -5,7 +5,7 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 10,
-  "uri": "nyt://bestsellerslist/4e9bd2c7-2c55-54b5-9900-716d0e772706",
+  "uri": "nyt://bestsellerslist/a7e8f1af-1228-5625-a963-bbdabf8ae846",
   "books": [
     {
       "age_group": "Ages 12 and up",
@@ -33,7 +33,7 @@
       "sunday_review_link": "",
       "title": "THE HUNGER GAMES",
       "updated_date": "2026-08-19T17:21:43.094Z",
-      "weeks_on_list": 451,
+      "weeks_on_list": 452,
       "isbns": [
         {
           "isbn10": "",
@@ -89,7 +89,7 @@
       "sunday_review_link": "",
       "title": "DIARY OF A WIMPY KID",
       "updated_date": "2026-10-28T17:27:54.723Z",
-      "weeks_on_list": 924,
+      "weeks_on_list": 925,
       "isbns": [
         {
           "isbn10": "",
@@ -145,7 +145,7 @@
       "sunday_review_link": "",
       "title": "HARRY POTTER",
       "updated_date": "2026-12-02T16:28:56.915Z",
-      "weeks_on_list": 923,
+      "weeks_on_list": 924,
       "isbns": [
         {
           "isbn10": "",
@@ -197,11 +197,11 @@
       "primary_isbn13": "9781368051477",
       "publisher": "Disney-Hyperion",
       "rank": 4,
-      "rank_last_week": 5,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "PERCY JACKSON & THE OLYMPIANS",
       "updated_date": "2026-05-20T18:34:32.452Z",
-      "weeks_on_list": 854,
+      "weeks_on_list": 855,
       "isbns": [
         {
           "isbn10": "",
@@ -232,286 +232,6 @@
       ]
     },
     {
-      "age_group": "Ages 12 to 17",
-      "amazon_product_url": "https://www.amazon.com/dp/0316606170?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Jennifer Lynn Barnes",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780316606172.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/fbcff3a7-31b0-5615-97aa-1bb5f1c2cb9b",
-      "contributor": "by Jennifer Lynn Barnes",
-      "contributor_note": "",
-      "created_date": "2026-12-02T16:32:21.787Z",
-      "dagger": 0,
-      "description": "Cassie Hobbes joins the Naturals, an F.B.I. program for teens with intrinsic crime-solving abilities. (Ages 12 to 17)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780316606172",
-      "publisher": "Little, Brown",
-      "rank": 5,
-      "rank_last_week": 7,
-      "sunday_review_link": "",
-      "title": "THE NATURALS",
-      "updated_date": "2026-12-02T16:32:21.787Z",
-      "weeks_on_list": 8,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780316606172"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0316606170?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781484719589?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316606172&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdangerous-impulses-jennifer-lynn-barnes%2F1149594960%3Fean%3D9780316606172&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDangerous-Impulses-Deluxe-Limited%2FJennifer-Lynn-Barnes%2F9780316606172"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780316606172"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 12 and up",
-      "amazon_product_url": "http://www.amazon.com/Eclipse-Twilight-Stephenie-Meyer/dp/0316160202?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Stephenie Meyer",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780316629454.jpg",
-      "book_image_height": 330,
-      "book_image_width": 330,
-      "book_review_link": "",
-      "book_uri": "nyt://book/663f8add-e972-5f96-90d6-8d85f497d59f",
-      "contributor": "by Stephenie Meyer",
-      "contributor_note": "",
-      "created_date": "2026-12-02T15:31:51.238Z",
-      "dagger": 0,
-      "description": "Vampires and werewolves and their intrigues in high school. (Ages 12 and up)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780316629454",
-      "publisher": "Little, Brown",
-      "rank": 6,
-      "rank_last_week": 8,
-      "sunday_review_link": "",
-      "title": "THE TWILIGHT SAGA",
-      "updated_date": "2026-12-02T15:31:51.238Z",
-      "weeks_on_list": 298,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780316629454"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "http://www.amazon.com/Eclipse-Twilight-Stephenie-Meyer/dp/0316160202?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780316629454?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316629454&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fmidnight-sun-stephenie-meyer%2F1136935675%3Fean%3D9780316629454&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BTWILIGHT%2BSAGA%2FStephenie%2BMeyer%2F9780316629454"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780316629454"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 14 to 17",
-      "amazon_product_url": "https://www.amazon.com/dp/0316592641?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Holly Black",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780316592642.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/bf3a1ab4-c0ca-59da-b693-63cadc8ef94a",
-      "contributor": "by Holly Black",
-      "contributor_note": "",
-      "created_date": "2026-11-10T21:23:43.022Z",
-      "dagger": 0,
-      "description": "Jude’s quest to become the first mortal queen of the High Court of Faerie. (Ages 14 to 17)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780316592642",
-      "publisher": "Little, Brown",
-      "rank": 7,
-      "rank_last_week": 4,
-      "sunday_review_link": "",
-      "title": "FOLK OF THE AIR",
-      "updated_date": "2026-11-10T21:23:43.022Z",
-      "weeks_on_list": 53,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780316592642"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0316592641?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780316592642?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316592642&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fa-conspiracy-of-charming-monsters-holly-black%2F1149664178%3Fean%3D9780316592642&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FConspiracy-Charming-Monsters-Illustrated-Tales%2FHolly-Black%2F9780316592642"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780316592642"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 12 to 18",
-      "amazon_product_url": "https://www.amazon.com/dp/0759555400?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Jennifer Lynn Barnes",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780759555402.jpg",
-      "book_image_height": 500,
-      "book_image_width": 333,
-      "book_review_link": "",
-      "book_uri": "nyt://book/e2abd326-9377-54d9-bf9c-5125478dd1c1",
-      "contributor": "by Jennifer Lynn Barnes",
-      "contributor_note": "",
-      "created_date": "2026-12-02T15:31:51.401Z",
-      "dagger": 0,
-      "description": "Avery Grambs tries to figure out why an inheritance from a stranger was bestowed upon her. (Ages 12 to 18)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780759555402",
-      "publisher": "Little, Brown",
-      "rank": 8,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "THE INHERITANCE GAMES",
-      "updated_date": "2026-12-02T15:31:51.401Z",
-      "weeks_on_list": 108,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780759555402"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0759555400?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780759555402?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780759555402&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-inheritance-games-jennifer-lynn-barnes%2F1136584326%3Fean%3D9780759555402&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FInheritance-Games%2FJennifer-Lynn-Barnes%2F9780759555402"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780759555402"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 13 to 18",
-      "amazon_product_url": "https://www.amazon.com/dp/1250462037?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Stephanie Garber",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250462039.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "",
-      "book_uri": "nyt://book/67618d15-8760-52d6-857d-c428e02147a0",
-      "contributor": "by Stephanie Garber",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:18:36.792Z",
-      "dagger": 0,
-      "description": "The story of Evangeline Fox, Jacks, the Prince of Hearts and the pursuit of true love. (Ages 13 to 18)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781250462039",
-      "publisher": "Flatiron",
-      "rank": 9,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "ONCE UPON A BROKEN HEART",
-      "updated_date": "2026-10-07T18:18:36.792Z",
-      "weeks_on_list": 35,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781250462039"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250462037?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250462039?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250462039&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-mirror-of-infinite-endings-stephanie-garber%2F1149447811%3Fean%3D9781250462039&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FMirror-Infinite-Endings%2FStephanie-Garber%2F9781250462039"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250462039"
-        }
-      ]
-    },
-    {
       "age_group": "Ages 7 to 12",
       "amazon_product_url": "https://www.amazon.com/dp/0316382000?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -532,12 +252,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780316382007",
       "publisher": "Little, Brown",
-      "rank": 10,
-      "rank_last_week": 6,
+      "rank": 5,
+      "rank_last_week": 10,
       "sunday_review_link": "",
       "title": "THE WILD ROBOT",
       "updated_date": "2026-11-04T19:58:19.871Z",
-      "weeks_on_list": 145,
+      "weeks_on_list": 146,
       "isbns": [
         {
           "isbn10": "",
@@ -564,6 +284,286 @@
         {
           "name": "Bookshop.org",
           "url": "https://bookshop.org/a/3546/9780316382007"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 9 to 11",
+      "amazon_product_url": "https://www.amazon.com/dp/1338565850?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Lauren Tarshis",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781338565850.jpg",
+      "book_image_height": 500,
+      "book_image_width": 349,
+      "book_review_link": "",
+      "book_uri": "nyt://book/f8b3017f-b7de-5f4c-9141-7257f7220947",
+      "contributor": "by Lauren Tarshis",
+      "contributor_note": "",
+      "created_date": "2026-12-09T15:10:23.421Z",
+      "dagger": 0,
+      "description": "Youngsters' tales of living through dangerous historical events. (Ages 9 to 11)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781338565850",
+      "publisher": "Scholastic",
+      "rank": 6,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "I SURVIVED",
+      "updated_date": "2026-12-09T15:10:23.421Z",
+      "weeks_on_list": 85,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781338565850"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1338565850?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781338565850?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781338565850&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fi-survived-lauren-tarshis%2F1138459273%3Fean%3D9781338565850&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSurvived%2FLauren-Tarshis%2F9781338565850"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781338565850"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 12 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/0316587265?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Stephenie Meyer",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780316587266.jpg",
+      "book_image_height": 500,
+      "book_image_width": 500,
+      "book_review_link": "",
+      "book_uri": "nyt://book/6247f9eb-8f0f-5ebd-9ad7-b81c552b4b57",
+      "contributor": "by Stephenie Meyer",
+      "contributor_note": "",
+      "created_date": "2026-12-09T15:10:23.546Z",
+      "dagger": 0,
+      "description": "Vampires and werewolves and their intrigues in high school. (Ages 12 and up)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780316587266",
+      "publisher": "Little, Brown",
+      "rank": 7,
+      "rank_last_week": 6,
+      "sunday_review_link": "",
+      "title": "THE TWILIGHT SAGA",
+      "updated_date": "2026-12-09T15:10:23.546Z",
+      "weeks_on_list": 299,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780316587266"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0316587265?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780316587266?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316587266&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-twilight-saga-deluxe-hardcover-collection-stephenie-meyer%2F1146969116%3Fean%3D9780316587266&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTwilight-Saga-Deluxe-Hardcover-Collection%2FStephenie-Meyer%2F9780316587266"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780316587266"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 12 to 17",
+      "amazon_product_url": "https://www.amazon.com/dp/0316556610?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Jennifer Lynn Barnes",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780316556613.jpg",
+      "book_image_height": 500,
+      "book_image_width": 411,
+      "book_review_link": "",
+      "book_uri": "nyt://book/74237fab-3047-5c84-bd39-ffc2d19a9695",
+      "contributor": "by Jennifer Lynn Barnes",
+      "contributor_note": "",
+      "created_date": "2026-12-09T15:10:23.679Z",
+      "dagger": 0,
+      "description": "Cassie Hobbes joins the Naturals, an F.B.I. program for teens with intrinsic crime-solving abilities. (Ages 12 to 17)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780316556613",
+      "publisher": "Little, Brown",
+      "rank": 8,
+      "rank_last_week": 5,
+      "sunday_review_link": "",
+      "title": "THE NATURALS",
+      "updated_date": "2026-12-09T15:10:23.679Z",
+      "weeks_on_list": 9,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780316556613"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0316556610?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780316556613?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316556613&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-naturals-paperback-boxed-set-jennifer-lynn-barnes%2F1143031750%3Fean%3D9780316556613&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FNaturals-Paperback-Boxed-Set%2FJennifer-Lynn-Barnes%2F9780316556613"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780316556613"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 12 to 18",
+      "amazon_product_url": "https://www.amazon.com/dp/0316581712?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Jennifer Lynn Barnes",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780316581714.jpg",
+      "book_image_height": 500,
+      "book_image_width": 394,
+      "book_review_link": "",
+      "book_uri": "nyt://book/3abbb75c-c1c0-5daf-9423-785b7c6adaa5",
+      "contributor": "by Jennifer Lynn Barnes",
+      "contributor_note": "",
+      "created_date": "2026-12-09T15:10:23.808Z",
+      "dagger": 0,
+      "description": "Avery Grambs tries to figure out why an inheritance from a stranger was bestowed upon her. (Ages 12 to 18)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780316581714",
+      "publisher": "Little, Brown",
+      "rank": 9,
+      "rank_last_week": 8,
+      "sunday_review_link": "",
+      "title": "THE INHERITANCE GAMES",
+      "updated_date": "2026-12-09T15:10:23.808Z",
+      "weeks_on_list": 109,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780316581714"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0316581712?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780316581714?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316581714&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-inheritance-games-paperback-collection-jennifer-lynn-barnes%2F1144963627%3Fean%3D9780316581714&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FInheritance-Games-Paperback-Collection%2FJennifer-Lynn-Barnes%2F9780316581714"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780316581714"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 9 to 13",
+      "amazon_product_url": "https://www.amazon.com/dp/166598838X?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Rachel Renée Russell",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781665988384.jpg",
+      "book_image_height": 500,
+      "book_image_width": 344,
+      "book_review_link": "",
+      "book_uri": "nyt://book/51f2afec-5fe5-540a-a2cb-aa623c9842d9",
+      "contributor": "by Rachel Renée Russell",
+      "contributor_note": "",
+      "created_date": "2026-03-25T22:37:42.719Z",
+      "dagger": 0,
+      "description": "Nikki Maxwell navigates the halls of middle school. (Ages 9 to 13)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781665988384",
+      "publisher": "Simon & Schuster",
+      "rank": 10,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "DORK DIARIES",
+      "updated_date": "2026-03-25T22:37:42.719Z",
+      "weeks_on_list": 339,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781665988384"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/166598838X?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781665988384?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781665988384&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdork-diaries-1-full-color-edition-rachel-renee-russell%2F1147444787%3Fean%3D9781665988384&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDork-Diaries-Full-Color%2FRachel-Renee-Russell%2F9781665988384"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781665988384"
         }
       ]
     }

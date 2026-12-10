@@ -5,61 +5,61 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 24,
-  "uri": "nyt://bestsellerslist/b2160a11-274a-5c89-a1d8-5f005293b5c8",
+  "uri": "nyt://bestsellerslist/e6963e1a-d29d-5d63-831f-cb6c94bcfb32",
   "books": [
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1324124415?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Tini Younger",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217035410.jpg",
+      "author": "Tyler Gardner",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781324124412.jpg",
       "book_image_height": 500,
-      "book_image_width": 423,
+      "book_image_width": 329,
       "book_review_link": "",
-      "book_uri": "nyt://book/d0e3e9ce-cce6-5143-b9ab-63e5e08e4d6d",
-      "contributor": "by Tini Younger",
+      "book_uri": "nyt://book/5336f679-0f99-51c5-b299-ed28780bb7c7",
+      "contributor": "by Tyler Gardner",
       "contributor_note": "",
-      "created_date": "2026-11-10T21:23:44.707Z",
+      "created_date": "2026-12-09T15:10:24.421Z",
       "dagger": 0,
       "description": "",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9798217035410",
-      "publisher": "Clarkson Potter",
+      "primary_isbn13": "9781324124412",
+      "publisher": "Norton",
       "rank": 1,
-      "rank_last_week": 4,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "TODAY WE ARE COOKING...",
-      "updated_date": "2026-11-10T21:23:44.707Z",
-      "weeks_on_list": 4,
+      "title": "REAL WEALTH",
+      "updated_date": "2026-12-09T15:10:24.421Z",
+      "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9798217035410"
+          "isbn13": "9781324124412"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1324124415?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217035410?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781324124412?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217035410&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ftoday-we-are-cooking-tini-younger%2F1149321465%3Fean%3D9798217035410&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781324124412&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Freal-wealth-tyler-gardner%2F1149229793%3Fean%3D9781324124412&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FToday-We-Cooking%2FTini-Younger%2F9798217035410"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FReal-Wealth%2FTyler-Gardner%2F9781324124412"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217035410"
+          "url": "https://bookshop.org/a/3546/9781324124412"
         }
       ]
     },
@@ -89,7 +89,7 @@
       "sunday_review_link": "",
       "title": "SIMPLY INA",
       "updated_date": "2026-10-28T17:27:55.954Z",
-      "weeks_on_list": 6,
+      "weeks_on_list": 7,
       "isbns": [
         {
           "isbn10": "",
@@ -121,62 +121,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1400356822?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Philip Anthony Mitchell",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781400356829.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/a9febde8-094b-5f49-b850-8fca759d615c",
-      "contributor": "by Philip Anthony Mitchell",
-      "contributor_note": "",
-      "created_date": "2026-11-04T20:08:31.959Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781400356829",
-      "publisher": "Thomas Nelson",
-      "rank": 3,
-      "rank_last_week": 3,
-      "sunday_review_link": "",
-      "title": "CONTEND",
-      "updated_date": "2026-11-04T20:08:31.959Z",
-      "weeks_on_list": 7,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781400356829"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1400356822?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781400356843?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781400356829&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcontend-philip-anthony-mitchell%2F1149894242%3Fean%3D9781400356829&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FContend%2FPhilip-Anthony-Mitchell%2F9781400356829"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781400356829"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1401971369?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -196,12 +140,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781401971366",
       "publisher": "Hay House",
-      "rank": 4,
-      "rank_last_week": 5,
+      "rank": 3,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "THE LET THEM THEORY",
       "updated_date": "2026-10-22T19:42:06.651Z",
-      "weeks_on_list": 101,
+      "weeks_on_list": 102,
       "isbns": [
         {
           "isbn10": "",
@@ -233,225 +177,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1400356822?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "James Clear",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780735211292.jpg",
+      "author": "Philip Anthony Mitchell",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781400356829.jpg",
       "book_image_height": 400,
       "book_image_width": 312,
       "book_review_link": "",
-      "book_uri": "nyt://book/0398a355-c032-534e-a0af-647b06f0840d",
-      "contributor": "by James Clear",
+      "book_uri": "nyt://book/a9febde8-094b-5f49-b850-8fca759d615c",
+      "contributor": "by Philip Anthony Mitchell",
       "contributor_note": "",
-      "created_date": "2026-10-21T18:00:43.614Z",
-      "dagger": 1,
+      "created_date": "2026-11-04T20:08:31.959Z",
+      "dagger": 0,
       "description": "",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780735211292",
-      "publisher": "Avery",
-      "rank": 5,
-      "rank_last_week": 6,
+      "primary_isbn13": "9781400356829",
+      "publisher": "Thomas Nelson",
+      "rank": 4,
+      "rank_last_week": 3,
       "sunday_review_link": "",
-      "title": "ATOMIC HABITS",
-      "updated_date": "2026-10-21T18:00:43.614Z",
-      "weeks_on_list": 365,
+      "title": "CONTEND",
+      "updated_date": "2026-11-04T20:08:31.959Z",
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780735211292"
+          "isbn13": "9781400356829"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1400356822?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781847941831?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781400356843?at=10lIEQ"
         },
         {
           "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780735211292&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fatomic-habits-james-clear%2F1129201155%3Fean%3D9780735211292&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781400356829&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcontend-philip-anthony-mitchell%2F1149894242%3Fean%3D9781400356829&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FATOMIC%2BHABITS%2FJames%2BClear%2F9780735211292"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FContend%2FPhilip-Anthony-Mitchell%2F9781400356829"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780735211292"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1668032147?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Andrew D. Huberman with Jessica Wapner",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781668032145.jpg",
-      "book_image_height": 500,
-      "book_image_width": 318,
-      "book_review_link": "",
-      "book_uri": "nyt://book/3a986f8b-484f-58ec-a583-4d4b64c04d45",
-      "contributor": "by Andrew D. Huberman with Jessica Wapner",
-      "contributor_note": "",
-      "created_date": "2026-09-23T18:21:02.85Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781668032145",
-      "publisher": "Simon Element",
-      "rank": 6,
-      "rank_last_week": 7,
-      "sunday_review_link": "",
-      "title": "PROTOCOLS",
-      "updated_date": "2026-09-23T18:21:02.85Z",
-      "weeks_on_list": 10,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781668032145"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1668032147?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781668032145?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668032145&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fprotocols-andrew-d-huberman-phd%2F1145846225%3Fean%3D9781668032145&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FProtocols%2FAndrew-D-Huberman%2F9781668032145"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781668032145"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Marc Siegel",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063587243.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/8923ec60-75cd-5bb4-9e90-6e2b9e9c0ad5",
-      "contributor": "by Marc Siegel",
-      "contributor_note": "",
-      "created_date": "2026-11-25T16:54:51.588Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063587243",
-      "publisher": "Fox News",
-      "rank": 7,
-      "rank_last_week": 1,
-      "sunday_review_link": "",
-      "title": "THE ANGELS AMONG US",
-      "updated_date": "2026-11-25T16:54:51.588Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780063587243"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063587250?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063587243&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-angels-among-us-dr-marc-siegel%2F1151361198%3Fean%3D9780063587243&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAngels-Among-Us%2FMarc-Siegel%2F9780063587243"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063587243"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593138414?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Maurizio Leo",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593138410.jpg",
-      "book_image_height": 500,
-      "book_image_width": 415,
-      "book_review_link": "",
-      "book_uri": "nyt://book/0d32271f-5645-5e90-b05a-6f334a0ae1e7",
-      "contributor": "by Maurizio Leo",
-      "contributor_note": "",
-      "created_date": "2026-12-02T15:31:53.601Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780593138410",
-      "publisher": "Clarkson Potter",
-      "rank": 8,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "THE PERFECT LOAF",
-      "updated_date": "2026-12-02T15:31:53.601Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780593138410"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593138414?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593138410?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593138410&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-perfect-loaf-maurizio-leo%2F1141230883%3Fean%3D9780593138410&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BPERFECT%2BLOAF%2FMaurizio%2BLeo%2F9780593138410"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593138410"
+          "url": "https://bookshop.org/a/3546/9781400356829"
         }
       ]
     },
@@ -476,12 +252,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781452179612",
       "publisher": "Chronicle",
-      "rank": 9,
-      "rank_last_week": 0,
+      "rank": 5,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "FROM CROOK TO COOK",
       "updated_date": "2026-12-02T15:31:53.749Z",
-      "weeks_on_list": 13,
+      "weeks_on_list": 14,
       "isbns": [
         {
           "isbn10": "",
@@ -513,57 +289,281 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593652886?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Rick Rubin with Neil Strauss",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593652886.jpg",
-      "book_image_height": 0,
-      "book_image_width": 0,
+      "author": "Tini Younger",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217035410.jpg",
+      "book_image_height": 500,
+      "book_image_width": 423,
       "book_review_link": "",
-      "book_uri": "nyt://book/da28ca16-1ebd-55aa-aba3-fde278604a82",
-      "contributor": "by Rick Rubin with Neil Strauss",
+      "book_uri": "nyt://book/d0e3e9ce-cce6-5143-b9ab-63e5e08e4d6d",
+      "contributor": "by Tini Younger",
       "contributor_note": "",
-      "created_date": "2026-03-04T23:40:20.231Z",
+      "created_date": "2026-11-10T21:23:44.707Z",
       "dagger": 0,
       "description": "",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780593652886",
-      "publisher": "Penguin Press",
-      "rank": 10,
-      "rank_last_week": 0,
+      "primary_isbn13": "9798217035410",
+      "publisher": "Clarkson Potter",
+      "rank": 6,
+      "rank_last_week": 1,
       "sunday_review_link": "",
-      "title": "THE CREATIVE ACT",
-      "updated_date": "2026-03-04T23:40:20.231Z",
-      "weeks_on_list": 93,
+      "title": "TODAY WE ARE COOKING...",
+      "updated_date": "2026-11-10T21:23:44.707Z",
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780593652886"
+          "isbn13": "9798217035410"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593652886?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593652886?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217035410?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593652886&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-creative-act-rick-rubin%2F1141404747%3Fean%3D9780593652886&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217035410&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ftoday-we-are-cooking-tini-younger%2F1149321465%3Fean%3D9798217035410&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BCREATIVE%2BACT%2FRick%2BRubin%2Bwith%2BNeil%2BStrauss%2F9780593652886"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FToday-We-Cooking%2FTini-Younger%2F9798217035410"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593652886"
+          "url": "https://bookshop.org/a/3546/9798217035410"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "James Clear",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780735211292.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/0398a355-c032-534e-a0af-647b06f0840d",
+      "contributor": "by James Clear",
+      "contributor_note": "",
+      "created_date": "2026-10-21T18:00:43.614Z",
+      "dagger": 1,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780735211292",
+      "publisher": "Avery",
+      "rank": 7,
+      "rank_last_week": 5,
+      "sunday_review_link": "",
+      "title": "ATOMIC HABITS",
+      "updated_date": "2026-10-21T18:00:43.614Z",
+      "weeks_on_list": 366,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780735211292"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781847941831?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780735211292&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fatomic-habits-james-clear%2F1129201155%3Fean%3D9780735211292&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FATOMIC%2BHABITS%2FJames%2BClear%2F9780735211292"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780735211292"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Marc Siegel",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063587243.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/8923ec60-75cd-5bb4-9e90-6e2b9e9c0ad5",
+      "contributor": "by Marc Siegel",
+      "contributor_note": "",
+      "created_date": "2026-11-25T16:54:51.588Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780063587243",
+      "publisher": "Fox News",
+      "rank": 8,
+      "rank_last_week": 7,
+      "sunday_review_link": "",
+      "title": "THE ANGELS AMONG US",
+      "updated_date": "2026-11-25T16:54:51.588Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780063587243"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780063587250?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063587243&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-angels-among-us-dr-marc-siegel%2F1151361198%3Fean%3D9780063587243&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAngels-Among-Us%2FMarc-Siegel%2F9780063587243"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780063587243"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1668032147?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Andrew D. Huberman with Jessica Wapner",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668032145.jpg",
+      "book_image_height": 500,
+      "book_image_width": 318,
+      "book_review_link": "",
+      "book_uri": "nyt://book/3a986f8b-484f-58ec-a583-4d4b64c04d45",
+      "contributor": "by Andrew D. Huberman with Jessica Wapner",
+      "contributor_note": "",
+      "created_date": "2026-09-23T18:21:02.85Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781668032145",
+      "publisher": "Simon Element",
+      "rank": 9,
+      "rank_last_week": 6,
+      "sunday_review_link": "",
+      "title": "PROTOCOLS",
+      "updated_date": "2026-09-23T18:21:02.85Z",
+      "weeks_on_list": 11,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781668032145"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1668032147?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781668032145?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668032145&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fprotocols-andrew-d-huberman-phd%2F1145846225%3Fean%3D9781668032145&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FProtocols%2FAndrew-D-Huberman%2F9781668032145"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781668032145"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0D47VYQMY?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Joseph Nguyen",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798893310153.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/a1d80bc4-fa6e-5a17-958a-cc1e236ff4e5",
+      "contributor": "by Joseph Nguyen",
+      "contributor_note": "",
+      "created_date": "2026-12-09T16:26:47.21Z",
+      "dagger": 1,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798893310153",
+      "publisher": "Authors Equity",
+      "rank": 10,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "DON'T BELIEVE EVERYTHING YOU THINK, EXPANDED EDITION",
+      "updated_date": "2026-12-09T16:26:47.21Z",
+      "weeks_on_list": 66,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798893310153"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0D47VYQMY?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781797187266?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798893310153&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdont-believe-everything-you-think-joseph-nguyen%2F1141623542%3Fean%3D9798893310153&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDont-Believe-Everything-Think-Expanded%2FJoseph-Nguyen%2F9798893310153"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798893310153"
         }
       ]
     }

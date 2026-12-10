@@ -5,8 +5,64 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 14,
-  "uri": "nyt://bestsellerslist/99c0f6e0-6d83-5064-aacf-dd978cf77db4",
+  "uri": "nyt://bestsellerslist/e380e9b9-544a-5936-984e-f94ae21a6319",
   "books": [
+    {
+      "age_group": "Ages 12 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/1665972084?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Neal Shusterman",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781665972086.jpg",
+      "book_image_height": 500,
+      "book_image_width": 330,
+      "book_review_link": "",
+      "book_uri": "nyt://book/07229d06-2f4d-5ab3-83c5-ce8d791a01cc",
+      "contributor": "by Neal Shusterman",
+      "contributor_note": "",
+      "created_date": "2026-12-09T15:10:23.946Z",
+      "dagger": 0,
+      "description": "In this prequel to \"Scythe,\" the complicated origins of the Thunderhead are revealed. (Ages 12 and up)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781665972086",
+      "publisher": "Simon & Schuster",
+      "rank": 1,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "RISING THUNDER",
+      "updated_date": "2026-12-09T15:10:23.946Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781665972086"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1665972084?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781665972086?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781665972086&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Frising-thunder-neal-shusterman%2F1149525793%3Fean%3D9781665972086&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRising-Thunder%2FNeal-Shusterman%2F9781665972086"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781665972086"
+        }
+      ]
+    },
     {
       "age_group": "Ages 14 and up",
       "amazon_product_url": "https://www.amazon.com/dp/B0GPNMBRHV?tag=thenewyorktim-20",
@@ -20,7 +76,7 @@
       "book_uri": "nyt://book/1ebf0f35-08bc-59cd-a97b-3728cb21f80d",
       "contributor": "by Lynn Painter",
       "contributor_note": "",
-      "created_date": "2026-12-02T15:31:52.012Z",
+      "created_date": "2026-12-09T15:10:24.067Z",
       "dagger": 0,
       "description": "As a condition of a surprise inheritance, a small-town Nebraskan girl and her family move to New York City. (Ages 14 and up)",
       "first_chapter_link": "",
@@ -28,12 +84,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9798347100217",
       "publisher": "Simon & Schuster",
-      "rank": 1,
+      "rank": 2,
       "rank_last_week": 1,
       "sunday_review_link": "",
       "title": "TRUST FALL",
-      "updated_date": "2026-12-02T15:31:52.012Z",
-      "weeks_on_list": 9,
+      "updated_date": "2026-12-09T15:10:24.067Z",
+      "weeks_on_list": 10,
       "isbns": [
         {
           "isbn10": "",
@@ -64,118 +120,6 @@
       ]
     },
     {
-      "age_group": "Ages 13 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/0063462540?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Veronica Roth",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063462540.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/0cb6c865-536a-58ae-8e8c-f2f453c3c5a7",
-      "contributor": "by Veronica Roth",
-      "contributor_note": "",
-      "created_date": "2026-10-14T17:13:56.25Z",
-      "dagger": 0,
-      "description": "When Beatrice Prior’s choosing ceremony is interrupted by rebels, her life is changed. (Ages 13 and up)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063462540",
-      "publisher": "HarperCollins",
-      "rank": 2,
-      "rank_last_week": 2,
-      "sunday_review_link": "",
-      "title": "THE SIXTH FACTION",
-      "updated_date": "2026-10-14T17:13:56.25Z",
-      "weeks_on_list": 8,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780063462540"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063462540?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063462540?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063462540&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-sixth-faction-deluxe-limited-edition-veronica-roth%2F1149914472%3Fean%3D9780063462540&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSixth-Faction-Deluxe-Limited%2FVeronica-Roth%2F9780063462540"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063462540"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 12 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GTNKQHBH?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Half-Asleep Chris",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217308156.jpg",
-      "book_image_height": 500,
-      "book_image_width": 397,
-      "book_review_link": "",
-      "book_uri": "nyt://book/ffd6be53-84b9-5cd1-bf37-f45431e3aad9",
-      "contributor": "by Half-Asleep Chris",
-      "contributor_note": "",
-      "created_date": "2026-12-02T15:31:52.152Z",
-      "dagger": 0,
-      "description": "Fifty-plus arts and crafts projects that can be made from everyday materials. (Ages 12 and up)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217308156",
-      "publisher": "DK Children",
-      "rank": 3,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "THE UNORDINARY BOOK OF IDEAS",
-      "updated_date": "2026-12-02T15:31:52.152Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217308156"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GTNKQHBH?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217308156?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217308156&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-unordinary-book-of-ideas-half-asleep-chris%2F1152084113%3Fean%3D9798217308156&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FUnordinary-Book-Ideas%2FHalf-Asleep-Chris%2F9798217308156"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217308156"
-        }
-      ]
-    },
-    {
       "age_group": "Ages 11 to 15",
       "amazon_product_url": "https://www.amazon.com/dp/0544824385?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -196,12 +140,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780544824386",
       "publisher": "Clarion",
-      "rank": 4,
+      "rank": 3,
       "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "THE WAY THINGS WORK: NEWLY REVISED EDITION",
       "updated_date": "2026-07-01T20:45:18.253Z",
-      "weeks_on_list": 21,
+      "weeks_on_list": 22,
       "isbns": [
         {
           "isbn10": "",
@@ -232,6 +176,62 @@
       ]
     },
     {
+      "age_group": "Ages 13 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/0063462540?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Veronica Roth",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063462540.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "",
+      "book_uri": "nyt://book/0cb6c865-536a-58ae-8e8c-f2f453c3c5a7",
+      "contributor": "by Veronica Roth",
+      "contributor_note": "",
+      "created_date": "2026-10-14T17:13:56.25Z",
+      "dagger": 0,
+      "description": "When Beatrice Prior’s choosing ceremony is interrupted by rebels, her life is changed. (Ages 13 and up)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780063462540",
+      "publisher": "HarperCollins",
+      "rank": 4,
+      "rank_last_week": 2,
+      "sunday_review_link": "",
+      "title": "THE SIXTH FACTION",
+      "updated_date": "2026-10-14T17:13:56.25Z",
+      "weeks_on_list": 9,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780063462540"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0063462540?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780063462540?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063462540&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-sixth-faction-deluxe-limited-edition-veronica-roth%2F1149914472%3Fean%3D9780063462540&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSixth-Faction-Deluxe-Limited%2FVeronica-Roth%2F9780063462540"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780063462540"
+        }
+      ]
+    },
+    {
       "age_group": "Ages 14 and up",
       "amazon_product_url": "https://www.amazon.com/dp/0593903471?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -253,11 +253,11 @@
       "primary_isbn13": "9780593903476",
       "publisher": "Knopf",
       "rank": 5,
-      "rank_last_week": 3,
+      "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "THE LAST KING OF FAERIE",
       "updated_date": "2026-11-10T21:23:43.648Z",
-      "weeks_on_list": 4,
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
@@ -288,36 +288,92 @@
       ]
     },
     {
+      "age_group": "Ages 13 to 18",
+      "amazon_product_url": "https://www.amazon.com/dp/1250359902?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Mara Rutherford",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250359902.jpg",
+      "book_image_height": 500,
+      "book_image_width": 324,
+      "book_review_link": "",
+      "book_uri": "nyt://book/7e643096-16e0-5473-b74c-f76f70c4d7e0",
+      "contributor": "by Mara Rutherford",
+      "contributor_note": "",
+      "created_date": "2026-12-09T15:10:24.196Z",
+      "dagger": 0,
+      "description": "A mage named Bastian Triplehorn gets more than he bargains for when he confers with a female matchmaker for familiars. (Ages 13 to 18)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250359902",
+      "publisher": "Wednesday",
+      "rank": 6,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "MY UNFAMILIAR",
+      "updated_date": "2026-12-09T15:10:24.196Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250359902"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250359902?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250359902?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250359902&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fmy-unfamiliar-mara-rutherford%2F1148909686%3Fean%3D9781250359902&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FMy-Unfamiliar%2FMara-Rutherford%2F9781250359902"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250359902"
+        }
+      ]
+    },
+    {
       "age_group": "Ages 12 and up",
       "amazon_product_url": "https://www.amazon.com/dp/0736447369?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
       "author": "Anna Bright",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217453269.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780736447362.jpg",
+      "book_image_height": 500,
+      "book_image_width": 353,
       "book_review_link": "",
-      "book_uri": "nyt://book/b8b6e03b-be39-552d-b2e4-15cc763d5a88",
+      "book_uri": "nyt://book/1a98bc13-924f-57e2-9f5d-8f0cf5435702",
       "contributor": "by Anna Bright",
       "contributor_note": "",
-      "created_date": "2026-12-02T16:28:46.152Z",
+      "created_date": "2026-09-16T18:02:43.834Z",
       "dagger": 0,
       "description": "Periwinkle and Weaver embark on a quest to find the magic tools to save the Pixie Dust Tree. (Ages 12 and up)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9798217453269",
+      "primary_isbn13": "9780736447362",
       "publisher": "Random House/Disney",
-      "rank": 6,
-      "rank_last_week": 10,
+      "rank": 7,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "WINGS OF REVERIE",
-      "updated_date": "2026-12-02T16:28:46.152Z",
-      "weeks_on_list": 17,
+      "updated_date": "2026-09-16T18:02:43.834Z",
+      "weeks_on_list": 18,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9798217453269"
+          "isbn13": "9780736447362"
         }
       ],
       "buy_links": [
@@ -330,8 +386,8 @@
           "url": "https://goto.applebooks.apple/9780736447362?at=10lIEQ"
         },
         {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217453269&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwings-of-reverie-anna-bright%2F1149150097%3Fean%3D9798217453269&intsrc=APIG_15890"
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780736447362&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwings-of-reverie-anna-bright%2F1149150097%3Fean%3D9780736447362&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
@@ -364,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781250376312",
       "publisher": "Feiwel & Friends",
-      "rank": 7,
-      "rank_last_week": 6,
+      "rank": 8,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "SCORPION DEEP",
       "updated_date": "2026-11-25T16:39:25.163Z",
-      "weeks_on_list": 5,
+      "weeks_on_list": 6,
       "isbns": [
         {
           "isbn10": "",
@@ -401,6 +457,62 @@
     },
     {
       "age_group": "Ages 12 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/0593904125?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "E. Lockhart",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593904121.jpg",
+      "book_image_height": 500,
+      "book_image_width": 401,
+      "book_review_link": "",
+      "book_uri": "nyt://book/5f4eec75-1489-5314-b37b-4e986b5ee138",
+      "contributor": "by E. Lockhart",
+      "contributor_note": "",
+      "created_date": "2026-10-14T17:13:56.823Z",
+      "dagger": 0,
+      "description": "In a small New England town known for its natural hot springs, five people go for a swim and a horrific event takes place. (Ages 12 and up)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780593904121",
+      "publisher": "Delacorte",
+      "rank": 9,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE POOLS",
+      "updated_date": "2026-10-14T17:13:56.823Z",
+      "weeks_on_list": 4,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780593904121"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0593904125?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593904121?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593904121&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-pools-e-lockhart%2F1149579801%3Fean%3D9780593904121&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPools%2FE-Lockhart%2F9780593904121"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593904121"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 12 and up",
       "amazon_product_url": "https://www.amazon.com/dp/B0GJ3M4C4P?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -420,12 +532,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9798217124183",
       "publisher": "Delacorte",
-      "rank": 8,
-      "rank_last_week": 0,
+      "rank": 10,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "OUR STRANGE DUET",
       "updated_date": "2026-09-09T18:10:32.228Z",
-      "weeks_on_list": 12,
+      "weeks_on_list": 13,
       "isbns": [
         {
           "isbn10": "",
@@ -452,118 +564,6 @@
         {
           "name": "Bookshop.org",
           "url": "https://bookshop.org/a/3546/9798217124183"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 14 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/0063516489?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Kiera Azar",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063516489.jpg",
-      "book_image_height": 500,
-      "book_image_width": 332,
-      "book_review_link": "",
-      "book_uri": "nyt://book/e4850da4-02ce-5f3f-a362-01451b2022e2",
-      "contributor": "by Kiera Azar",
-      "contributor_note": "",
-      "created_date": "2026-11-10T21:23:43.943Z",
-      "dagger": 0,
-      "description": "In this sequel to “Thorn Season” Alissa navigates the political landscape of the kingdom of Ansora. (Ages 14 and up)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063516489",
-      "publisher": "Storytide",
-      "rank": 9,
-      "rank_last_week": 7,
-      "sunday_review_link": "",
-      "title": "SHARPEST COURT",
-      "updated_date": "2026-11-10T21:23:43.943Z",
-      "weeks_on_list": 4,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780063516489"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063516489?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063516489?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063516489&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsharpest-court-kiera-azar%2F1149373608%3Fean%3D9780063516489&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSharpest-Court-Deluxe-Limited%2FKiera-Azar%2F9780063516489"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063516489"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 12 to 18",
-      "amazon_product_url": "https://www.amazon.com/dp/1250438845?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Marissa Meyer",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250438843.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/07b382a9-717d-513e-a611-73ebbd50a609",
-      "contributor": "by Marissa Meyer",
-      "contributor_note": "",
-      "created_date": "2026-12-02T16:30:18.98Z",
-      "dagger": 0,
-      "description": "Cath is a baker who becomes Wonderland’s hectoring Queen of Hearts. (Ages 12 to 18)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781250438843",
-      "publisher": "Feiwel & Friends",
-      "rank": 10,
-      "rank_last_week": 8,
-      "sunday_review_link": "",
-      "title": "HEARTLESS",
-      "updated_date": "2026-12-02T16:30:18.98Z",
-      "weeks_on_list": 26,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781250438843"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250438845?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250044655?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250438843&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fheartless-deluxe-edition-marissa-meyer%2F1151733202%3Fean%3D9781250438843&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHeartless-Deluxe%2FMarissa-Meyer%2F9781250438843"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250438843"
         }
       ]
     }
