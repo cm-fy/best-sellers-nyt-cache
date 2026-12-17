@@ -5,7 +5,7 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 10,
-  "uri": "nyt://bestsellerslist/a7e8f1af-1228-5625-a963-bbdabf8ae846",
+  "uri": "nyt://bestsellerslist/6347833a-23b4-5fb8-b9e0-36120f50f24e",
   "books": [
     {
       "age_group": "Ages 12 and up",
@@ -33,7 +33,7 @@
       "sunday_review_link": "",
       "title": "THE HUNGER GAMES",
       "updated_date": "2026-08-19T17:21:43.094Z",
-      "weeks_on_list": 452,
+      "weeks_on_list": 453,
       "isbns": [
         {
           "isbn10": "",
@@ -89,7 +89,7 @@
       "sunday_review_link": "",
       "title": "DIARY OF A WIMPY KID",
       "updated_date": "2026-10-28T17:27:54.723Z",
-      "weeks_on_list": 925,
+      "weeks_on_list": 926,
       "isbns": [
         {
           "isbn10": "",
@@ -145,7 +145,7 @@
       "sunday_review_link": "",
       "title": "HARRY POTTER",
       "updated_date": "2026-12-02T16:28:56.915Z",
-      "weeks_on_list": 924,
+      "weeks_on_list": 925,
       "isbns": [
         {
           "isbn10": "",
@@ -201,7 +201,7 @@
       "sunday_review_link": "",
       "title": "PERCY JACKSON & THE OLYMPIANS",
       "updated_date": "2026-05-20T18:34:32.452Z",
-      "weeks_on_list": 855,
+      "weeks_on_list": 856,
       "isbns": [
         {
           "isbn10": "",
@@ -253,11 +253,11 @@
       "primary_isbn13": "9780316382007",
       "publisher": "Little, Brown",
       "rank": 5,
-      "rank_last_week": 10,
+      "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "THE WILD ROBOT",
       "updated_date": "2026-11-04T19:58:19.871Z",
-      "weeks_on_list": 146,
+      "weeks_on_list": 147,
       "isbns": [
         {
           "isbn10": "",
@@ -288,62 +288,6 @@
       ]
     },
     {
-      "age_group": "Ages 9 to 11",
-      "amazon_product_url": "https://www.amazon.com/dp/1338565850?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Lauren Tarshis",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781338565850.jpg",
-      "book_image_height": 500,
-      "book_image_width": 349,
-      "book_review_link": "",
-      "book_uri": "nyt://book/f8b3017f-b7de-5f4c-9141-7257f7220947",
-      "contributor": "by Lauren Tarshis",
-      "contributor_note": "",
-      "created_date": "2026-12-09T15:10:23.421Z",
-      "dagger": 0,
-      "description": "Youngsters' tales of living through dangerous historical events. (Ages 9 to 11)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781338565850",
-      "publisher": "Scholastic",
-      "rank": 6,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "I SURVIVED",
-      "updated_date": "2026-12-09T15:10:23.421Z",
-      "weeks_on_list": 85,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781338565850"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1338565850?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781338565850?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781338565850&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fi-survived-lauren-tarshis%2F1138459273%3Fean%3D9781338565850&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSurvived%2FLauren-Tarshis%2F9781338565850"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781338565850"
-        }
-      ]
-    },
-    {
       "age_group": "Ages 12 and up",
       "amazon_product_url": "https://www.amazon.com/dp/0316587265?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -364,12 +308,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780316587266",
       "publisher": "Little, Brown",
-      "rank": 7,
-      "rank_last_week": 6,
+      "rank": 6,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "THE TWILIGHT SAGA",
       "updated_date": "2026-12-09T15:10:23.546Z",
-      "weeks_on_list": 299,
+      "weeks_on_list": 300,
       "isbns": [
         {
           "isbn10": "",
@@ -400,6 +344,62 @@
       ]
     },
     {
+      "age_group": "Ages 9 to 11",
+      "amazon_product_url": "https://www.amazon.com/dp/1338565850?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Lauren Tarshis",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781338565850.jpg",
+      "book_image_height": 500,
+      "book_image_width": 349,
+      "book_review_link": "",
+      "book_uri": "nyt://book/f8b3017f-b7de-5f4c-9141-7257f7220947",
+      "contributor": "by Lauren Tarshis",
+      "contributor_note": "",
+      "created_date": "2026-12-09T15:10:23.421Z",
+      "dagger": 0,
+      "description": "Youngsters' tales of living through dangerous historical events. (Ages 9 to 11)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781338565850",
+      "publisher": "Scholastic",
+      "rank": 7,
+      "rank_last_week": 6,
+      "sunday_review_link": "",
+      "title": "I SURVIVED",
+      "updated_date": "2026-12-09T15:10:23.421Z",
+      "weeks_on_list": 86,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781338565850"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1338565850?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781338565850?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781338565850&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fi-survived-lauren-tarshis%2F1138459273%3Fean%3D9781338565850&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSurvived%2FLauren-Tarshis%2F9781338565850"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781338565850"
+        }
+      ]
+    },
+    {
       "age_group": "Ages 12 to 17",
       "amazon_product_url": "https://www.amazon.com/dp/0316556610?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -421,11 +421,11 @@
       "primary_isbn13": "9780316556613",
       "publisher": "Little, Brown",
       "rank": 8,
-      "rank_last_week": 5,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "THE NATURALS",
       "updated_date": "2026-12-09T15:10:23.679Z",
-      "weeks_on_list": 9,
+      "weeks_on_list": 10,
       "isbns": [
         {
           "isbn10": "",
@@ -456,62 +456,6 @@
       ]
     },
     {
-      "age_group": "Ages 12 to 18",
-      "amazon_product_url": "https://www.amazon.com/dp/0316581712?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Jennifer Lynn Barnes",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780316581714.jpg",
-      "book_image_height": 500,
-      "book_image_width": 394,
-      "book_review_link": "",
-      "book_uri": "nyt://book/3abbb75c-c1c0-5daf-9423-785b7c6adaa5",
-      "contributor": "by Jennifer Lynn Barnes",
-      "contributor_note": "",
-      "created_date": "2026-12-09T15:10:23.808Z",
-      "dagger": 0,
-      "description": "Avery Grambs tries to figure out why an inheritance from a stranger was bestowed upon her. (Ages 12 to 18)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780316581714",
-      "publisher": "Little, Brown",
-      "rank": 9,
-      "rank_last_week": 8,
-      "sunday_review_link": "",
-      "title": "THE INHERITANCE GAMES",
-      "updated_date": "2026-12-09T15:10:23.808Z",
-      "weeks_on_list": 109,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780316581714"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0316581712?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780316581714?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316581714&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-inheritance-games-paperback-collection-jennifer-lynn-barnes%2F1144963627%3Fean%3D9780316581714&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FInheritance-Games-Paperback-Collection%2FJennifer-Lynn-Barnes%2F9780316581714"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780316581714"
-        }
-      ]
-    },
-    {
       "age_group": "Ages 9 to 13",
       "amazon_product_url": "https://www.amazon.com/dp/166598838X?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -532,12 +476,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781665988384",
       "publisher": "Simon & Schuster",
-      "rank": 10,
-      "rank_last_week": 0,
+      "rank": 9,
+      "rank_last_week": 10,
       "sunday_review_link": "",
       "title": "DORK DIARIES",
       "updated_date": "2026-03-25T22:37:42.719Z",
-      "weeks_on_list": 339,
+      "weeks_on_list": 340,
       "isbns": [
         {
           "isbn10": "",
@@ -564,6 +508,62 @@
         {
           "name": "Bookshop.org",
           "url": "https://bookshop.org/a/3546/9781665988384"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 13 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/1419794108?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Alex Aster",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781419794100.jpg",
+      "book_image_height": 438,
+      "book_image_width": 500,
+      "book_review_link": "",
+      "book_uri": "nyt://book/f72f62f2-8a04-5790-a51c-198d367818a2",
+      "contributor": "by Alex Aster",
+      "contributor_note": "",
+      "created_date": "2026-12-16T14:29:59.182Z",
+      "dagger": 0,
+      "description": "Every 100 years the island of Lightlark appears and a deadly competition called the Centennial takes place. (Ages 13 and up)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781419794100",
+      "publisher": "Amulet",
+      "rank": 10,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "LIGHTLARK SAGA",
+      "updated_date": "2026-12-16T14:29:59.182Z",
+      "weeks_on_list": 49,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781419794100"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1419794108?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781419794100?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781419794100&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcrowntide-alex-aster%2F1150726874%3Fean%3D9781419794100&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCrowntide%2FAlex-Aster%2F9781419794100"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781419794100"
         }
       ]
     }

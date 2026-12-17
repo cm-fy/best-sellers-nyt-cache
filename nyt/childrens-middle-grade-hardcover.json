@@ -5,7 +5,7 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 13,
-  "uri": "nyt://bestsellerslist/717d9358-e902-5f0e-a531-847090a13afc",
+  "uri": "nyt://bestsellerslist/74f17803-6121-5189-84d2-cf8bc893d3e2",
   "books": [
     {
       "age_group": "Ages 8 and up",
@@ -33,7 +33,7 @@
       "sunday_review_link": "",
       "title": "THE COMPLETE COOKBOOK FOR YOUNG CHEFS",
       "updated_date": "2026-03-04T23:40:05.9Z",
-      "weeks_on_list": 298,
+      "weeks_on_list": 299,
       "isbns": [
         {
           "isbn10": "",
@@ -85,11 +85,11 @@
       "primary_isbn13": "9781492677697",
       "publisher": "Sourcebooks Explore",
       "rank": 2,
-      "rank_last_week": 3,
+      "rank_last_week": 2,
       "sunday_review_link": "",
       "title": "THE COMPLETE BAKING BOOK FOR YOUNG CHEFS",
       "updated_date": "2026-03-25T22:37:42.847Z",
-      "weeks_on_list": 87,
+      "weeks_on_list": 88,
       "isbns": [
         {
           "isbn10": "",
@@ -141,11 +141,11 @@
       "primary_isbn13": "9798217445981",
       "publisher": "Random House",
       "rank": 3,
-      "rank_last_week": 2,
+      "rank_last_week": 3,
       "sunday_review_link": "",
       "title": "THE WILD ZONE",
       "updated_date": "2026-10-07T18:18:37.398Z",
-      "weeks_on_list": 10,
+      "weeks_on_list": 11,
       "isbns": [
         {
           "isbn10": "",
@@ -177,62 +177,6 @@
     },
     {
       "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/1250424992?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Aaron Blabey",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250424990.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/77e03599-0421-5285-9ebf-1642ceffd419",
-      "contributor": "by Aaron Blabey",
-      "contributor_note": "",
-      "created_date": "2026-10-07T22:08:31.992Z",
-      "dagger": 0,
-      "description": "An 11-year-old named Griff is Earth’s last hope against an extraterrestrial threat. (Ages 8 to 12)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781250424990",
-      "publisher": "Odd Dot",
-      "rank": 4,
-      "rank_last_week": 6,
-      "sunday_review_link": "",
-      "title": "GAME OF PETS: THE BOY WHO KNEW TOO MUCH",
-      "updated_date": "2026-10-07T22:08:31.992Z",
-      "weeks_on_list": 10,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781250424990"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250424992?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250424990?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250424990&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fgame-of-pets-book-1-aaron-blabey%2F1148921652%3Fean%3D9781250424990&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FGame-Pets-Book%2FAaron-Blabey%2F9781250424990"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250424990"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 8 to 12",
       "amazon_product_url": "https://www.amazon.com/dp/0063515105?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -252,12 +196,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063515109",
       "publisher": "Clarion",
-      "rank": 5,
-      "rank_last_week": 4,
+      "rank": 4,
+      "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "BUILDING 903",
       "updated_date": "2026-10-07T18:18:37.525Z",
-      "weeks_on_list": 10,
+      "weeks_on_list": 11,
       "isbns": [
         {
           "isbn10": "",
@@ -289,6 +233,62 @@
     },
     {
       "age_group": "Ages 8 to 12",
+      "amazon_product_url": "https://www.amazon.com/dp/1250424992?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Aaron Blabey",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250424990.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/77e03599-0421-5285-9ebf-1642ceffd419",
+      "contributor": "by Aaron Blabey",
+      "contributor_note": "",
+      "created_date": "2026-10-07T22:08:31.992Z",
+      "dagger": 0,
+      "description": "An 11-year-old named Griff is Earth’s last hope against an extraterrestrial threat. (Ages 8 to 12)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250424990",
+      "publisher": "Odd Dot",
+      "rank": 5,
+      "rank_last_week": 4,
+      "sunday_review_link": "",
+      "title": "GAME OF PETS: THE BOY WHO KNEW TOO MUCH",
+      "updated_date": "2026-10-07T22:08:31.992Z",
+      "weeks_on_list": 11,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250424990"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250424992?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250424990?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250424990&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fgame-of-pets-book-1-aaron-blabey%2F1148921652%3Fean%3D9781250424990&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FGame-Pets-Book%2FAaron-Blabey%2F9781250424990"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250424990"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 8 to 12",
       "amazon_product_url": "https://www.amazon.com/dp/1546185941?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -309,11 +309,11 @@
       "primary_isbn13": "9781546185949",
       "publisher": "Scholastic",
       "rank": 6,
-      "rank_last_week": 7,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "LICORICE",
       "updated_date": "2026-10-28T17:47:49.26Z",
-      "weeks_on_list": 7,
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -365,11 +365,11 @@
       "primary_isbn13": "9781464246029",
       "publisher": "Stonefruit Studio",
       "rank": 7,
-      "rank_last_week": 0,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "THIS IS A DOOR",
       "updated_date": "2026-11-04T19:53:51.735Z",
-      "weeks_on_list": 5,
+      "weeks_on_list": 6,
       "isbns": [
         {
           "isbn10": "",
@@ -401,6 +401,62 @@
     },
     {
       "age_group": "Ages 8 to 12",
+      "amazon_product_url": "https://www.amazon.com/dp/B0FWZXSMGW?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Maddie Frost",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798347103997.jpg",
+      "book_image_height": 500,
+      "book_image_width": 339,
+      "book_review_link": "",
+      "book_uri": "nyt://book/0c9f5255-de3a-5e45-8502-2910b7e1ff4f",
+      "contributor": "by Maddie Frost",
+      "contributor_note": "",
+      "created_date": "2026-06-10T17:37:54.95Z",
+      "dagger": 0,
+      "description": "When Rubie’s best friend breaks her ankle and can’t make it to summer camp, Rubie must go by herself. (Ages 8 to 12)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798347103997",
+      "publisher": "Aladdin",
+      "rank": 8,
+      "rank_last_week": 10,
+      "sunday_review_link": "",
+      "title": "REALLY RUBIE",
+      "updated_date": "2026-06-10T17:37:54.95Z",
+      "weeks_on_list": 7,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798347103997"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0FWZXSMGW?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798347103997?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798347103997&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Freally-rubie-maddie-frost%2F1148560017%3Fean%3D9798347103997&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FReally-Rubie%2FMaddie-Frost%2F9798347103997"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798347103997"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 8 to 12",
       "amazon_product_url": "https://www.amazon.com/dp/0063221179?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -420,12 +476,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063221178",
       "publisher": "Storytide",
-      "rank": 8,
-      "rank_last_week": 9,
+      "rank": 9,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "WOMBAT WAITING",
       "updated_date": "2026-05-13T17:27:20.403Z",
-      "weeks_on_list": 30,
+      "weeks_on_list": 31,
       "isbns": [
         {
           "isbn10": "",
@@ -476,12 +532,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781338893076",
       "publisher": "Scholastic",
-      "rank": 9,
-      "rank_last_week": 8,
+      "rank": 10,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "THE OFFICIAL HARRY POTTER COOKBOOK",
       "updated_date": "2026-12-02T15:31:51.673Z",
-      "weeks_on_list": 20,
+      "weeks_on_list": 21,
       "isbns": [
         {
           "isbn10": "",
@@ -508,62 +564,6 @@
         {
           "name": "Bookshop.org",
           "url": "https://bookshop.org/a/3546/9781338893076"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 8 to 12",
-      "amazon_product_url": "https://www.amazon.com/dp/B0FWZXSMGW?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Maddie Frost",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798347103997.jpg",
-      "book_image_height": 500,
-      "book_image_width": 339,
-      "book_review_link": "",
-      "book_uri": "nyt://book/0c9f5255-de3a-5e45-8502-2910b7e1ff4f",
-      "contributor": "by Maddie Frost",
-      "contributor_note": "",
-      "created_date": "2026-06-10T17:37:54.95Z",
-      "dagger": 0,
-      "description": "When Rubie’s best friend breaks her ankle and can’t make it to summer camp, Rubie must go by herself. (Ages 8 to 12)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798347103997",
-      "publisher": "Aladdin",
-      "rank": 10,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "REALLY RUBIE",
-      "updated_date": "2026-06-10T17:37:54.95Z",
-      "weeks_on_list": 6,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798347103997"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0FWZXSMGW?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798347103997?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798347103997&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Freally-rubie-maddie-frost%2F1148560017%3Fean%3D9798347103997&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FReally-Rubie%2FMaddie-Frost%2F9798347103997"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798347103997"
         }
       ]
     }

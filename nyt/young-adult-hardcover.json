@@ -5,7 +5,7 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 14,
-  "uri": "nyt://bestsellerslist/e380e9b9-544a-5936-984e-f94ae21a6319",
+  "uri": "nyt://bestsellerslist/d13ca13f-5628-511e-bd91-207372f80431",
   "books": [
     {
       "age_group": "Ages 12 and up",
@@ -29,11 +29,11 @@
       "primary_isbn13": "9781665972086",
       "publisher": "Simon & Schuster",
       "rank": 1,
-      "rank_last_week": 0,
+      "rank_last_week": 1,
       "sunday_review_link": "",
       "title": "RISING THUNDER",
       "updated_date": "2026-12-09T15:10:23.946Z",
-      "weeks_on_list": 1,
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
@@ -76,7 +76,7 @@
       "book_uri": "nyt://book/1ebf0f35-08bc-59cd-a97b-3728cb21f80d",
       "contributor": "by Lynn Painter",
       "contributor_note": "",
-      "created_date": "2026-12-09T15:10:24.067Z",
+      "created_date": "2026-12-16T14:29:59.324Z",
       "dagger": 0,
       "description": "As a condition of a surprise inheritance, a small-town Nebraskan girl and her family move to New York City. (Ages 14 and up)",
       "first_chapter_link": "",
@@ -85,11 +85,11 @@
       "primary_isbn13": "9798347100217",
       "publisher": "Simon & Schuster",
       "rank": 2,
-      "rank_last_week": 1,
+      "rank_last_week": 2,
       "sunday_review_link": "",
       "title": "TRUST FALL",
-      "updated_date": "2026-12-09T15:10:24.067Z",
-      "weeks_on_list": 10,
+      "updated_date": "2026-12-16T14:29:59.324Z",
+      "weeks_on_list": 11,
       "isbns": [
         {
           "isbn10": "",
@@ -141,11 +141,11 @@
       "primary_isbn13": "9780544824386",
       "publisher": "Clarion",
       "rank": 3,
-      "rank_last_week": 4,
+      "rank_last_week": 3,
       "sunday_review_link": "",
       "title": "THE WAY THINGS WORK: NEWLY REVISED EDITION",
       "updated_date": "2026-07-01T20:45:18.253Z",
-      "weeks_on_list": 22,
+      "weeks_on_list": 23,
       "isbns": [
         {
           "isbn10": "",
@@ -197,11 +197,11 @@
       "primary_isbn13": "9780063462540",
       "publisher": "HarperCollins",
       "rank": 4,
-      "rank_last_week": 2,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "THE SIXTH FACTION",
       "updated_date": "2026-10-14T17:13:56.25Z",
-      "weeks_on_list": 9,
+      "weeks_on_list": 10,
       "isbns": [
         {
           "isbn10": "",
@@ -257,7 +257,7 @@
       "sunday_review_link": "",
       "title": "THE LAST KING OF FAERIE",
       "updated_date": "2026-11-10T21:23:43.648Z",
-      "weeks_on_list": 5,
+      "weeks_on_list": 6,
       "isbns": [
         {
           "isbn10": "",
@@ -288,62 +288,6 @@
       ]
     },
     {
-      "age_group": "Ages 13 to 18",
-      "amazon_product_url": "https://www.amazon.com/dp/1250359902?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Mara Rutherford",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250359902.jpg",
-      "book_image_height": 500,
-      "book_image_width": 324,
-      "book_review_link": "",
-      "book_uri": "nyt://book/7e643096-16e0-5473-b74c-f76f70c4d7e0",
-      "contributor": "by Mara Rutherford",
-      "contributor_note": "",
-      "created_date": "2026-12-09T15:10:24.196Z",
-      "dagger": 0,
-      "description": "A mage named Bastian Triplehorn gets more than he bargains for when he confers with a female matchmaker for familiars. (Ages 13 to 18)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781250359902",
-      "publisher": "Wednesday",
-      "rank": 6,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "MY UNFAMILIAR",
-      "updated_date": "2026-12-09T15:10:24.196Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781250359902"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250359902?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250359902?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250359902&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fmy-unfamiliar-mara-rutherford%2F1148909686%3Fean%3D9781250359902&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FMy-Unfamiliar%2FMara-Rutherford%2F9781250359902"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250359902"
-        }
-      ]
-    },
-    {
       "age_group": "Ages 12 and up",
       "amazon_product_url": "https://www.amazon.com/dp/0736447369?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -364,12 +308,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780736447362",
       "publisher": "Random House/Disney",
-      "rank": 7,
-      "rank_last_week": 6,
+      "rank": 6,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "WINGS OF REVERIE",
       "updated_date": "2026-09-16T18:02:43.834Z",
-      "weeks_on_list": 18,
+      "weeks_on_list": 19,
       "isbns": [
         {
           "isbn10": "",
@@ -420,12 +364,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781250376312",
       "publisher": "Feiwel & Friends",
-      "rank": 8,
-      "rank_last_week": 7,
+      "rank": 7,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "SCORPION DEEP",
       "updated_date": "2026-11-25T16:39:25.163Z",
-      "weeks_on_list": 6,
+      "weeks_on_list": 7,
       "isbns": [
         {
           "isbn10": "",
@@ -457,57 +401,57 @@
     },
     {
       "age_group": "Ages 12 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/0593904125?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GTNKQHBH?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "E. Lockhart",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593904121.jpg",
+      "author": "Half-Asleep Chris",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217308156.jpg",
       "book_image_height": 500,
-      "book_image_width": 401,
+      "book_image_width": 397,
       "book_review_link": "",
-      "book_uri": "nyt://book/5f4eec75-1489-5314-b37b-4e986b5ee138",
-      "contributor": "by E. Lockhart",
+      "book_uri": "nyt://book/ffd6be53-84b9-5cd1-bf37-f45431e3aad9",
+      "contributor": "by Half-Asleep Chris",
       "contributor_note": "",
-      "created_date": "2026-10-14T17:13:56.823Z",
+      "created_date": "2026-12-02T15:31:52.152Z",
       "dagger": 0,
-      "description": "In a small New England town known for its natural hot springs, five people go for a swim and a horrific event takes place. (Ages 12 and up)",
+      "description": "Fifty-plus arts and crafts projects that can be made from everyday materials. (Ages 12 and up)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780593904121",
-      "publisher": "Delacorte",
-      "rank": 9,
+      "primary_isbn13": "9798217308156",
+      "publisher": "DK Children",
+      "rank": 8,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "THE POOLS",
-      "updated_date": "2026-10-14T17:13:56.823Z",
-      "weeks_on_list": 4,
+      "title": "THE UNORDINARY BOOK OF IDEAS",
+      "updated_date": "2026-12-02T15:31:52.152Z",
+      "weeks_on_list": 2,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780593904121"
+          "isbn13": "9798217308156"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593904125?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0GTNKQHBH?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593904121?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217308156?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593904121&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-pools-e-lockhart%2F1149579801%3Fean%3D9780593904121&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217308156&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-unordinary-book-of-ideas-half-asleep-chris%2F1152084113%3Fean%3D9798217308156&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPools%2FE-Lockhart%2F9780593904121"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FUnordinary-Book-Ideas%2FHalf-Asleep-Chris%2F9798217308156"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593904121"
+          "url": "https://bookshop.org/a/3546/9798217308156"
         }
       ]
     },
@@ -532,12 +476,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9798217124183",
       "publisher": "Delacorte",
-      "rank": 10,
-      "rank_last_week": 8,
+      "rank": 9,
+      "rank_last_week": 10,
       "sunday_review_link": "",
       "title": "OUR STRANGE DUET",
       "updated_date": "2026-09-09T18:10:32.228Z",
-      "weeks_on_list": 13,
+      "weeks_on_list": 14,
       "isbns": [
         {
           "isbn10": "",
@@ -564,6 +508,62 @@
         {
           "name": "Bookshop.org",
           "url": "https://bookshop.org/a/3546/9798217124183"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 12 to 18",
+      "amazon_product_url": "https://www.amazon.com/dp/1250438845?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Marissa Meyer",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250438843.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/07b382a9-717d-513e-a611-73ebbd50a609",
+      "contributor": "by Marissa Meyer",
+      "contributor_note": "",
+      "created_date": "2026-12-02T16:30:18.98Z",
+      "dagger": 0,
+      "description": "Cath is a baker who becomes Wonderland’s hectoring Queen of Hearts. (Ages 12 to 18)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250438843",
+      "publisher": "Feiwel & Friends",
+      "rank": 10,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "HEARTLESS",
+      "updated_date": "2026-12-02T16:30:18.98Z",
+      "weeks_on_list": 27,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250438843"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250438845?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250044655?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250438843&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fheartless-deluxe-edition-marissa-meyer%2F1151733202%3Fean%3D9781250438843&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHeartless-Deluxe%2FMarissa-Meyer%2F9781250438843"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250438843"
         }
       ]
     }

@@ -5,64 +5,8 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 24,
-  "uri": "nyt://bestsellerslist/e6963e1a-d29d-5d63-831f-cb6c94bcfb32",
+  "uri": "nyt://bestsellerslist/33381861-a7a7-5c9d-af00-ea02190978ed",
   "books": [
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1324124415?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Tyler Gardner",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781324124412.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "",
-      "book_uri": "nyt://book/5336f679-0f99-51c5-b299-ed28780bb7c7",
-      "contributor": "by Tyler Gardner",
-      "contributor_note": "",
-      "created_date": "2026-12-09T15:10:24.421Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781324124412",
-      "publisher": "Norton",
-      "rank": 1,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "REAL WEALTH",
-      "updated_date": "2026-12-09T15:10:24.421Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781324124412"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1324124415?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781324124412?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781324124412&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Freal-wealth-tyler-gardner%2F1149229793%3Fean%3D9781324124412&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FReal-Wealth%2FTyler-Gardner%2F9781324124412"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781324124412"
-        }
-      ]
-    },
     {
       "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0593234170?tag=thenewyorktim-20",
@@ -84,12 +28,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593234174",
       "publisher": "Clarkson Potter",
-      "rank": 2,
+      "rank": 1,
       "rank_last_week": 2,
       "sunday_review_link": "",
       "title": "SIMPLY INA",
       "updated_date": "2026-10-28T17:27:55.954Z",
-      "weeks_on_list": 7,
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -121,118 +65,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1401971369?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Mel Robbins and Sawyer Robbins",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781401971366.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/9639c9a8-e41f-50f7-beca-289f3fdd52af",
-      "contributor": "by Mel Robbins and Sawyer Robbins",
-      "contributor_note": "",
-      "created_date": "2026-10-22T19:42:06.651Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781401971366",
-      "publisher": "Hay House",
-      "rank": 3,
-      "rank_last_week": 4,
-      "sunday_review_link": "",
-      "title": "THE LET THEM THEORY",
-      "updated_date": "2026-10-22T19:42:06.651Z",
-      "weeks_on_list": 102,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781401971366"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1401971369?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781401971366?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781401971366&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-let-them-theory-mel-robbins%2F1146342595%3Fean%3D9781401971366&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BLET%2BTHEM%2BTHEORY%2FMel%2BRobbins%2F9781401971366"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781401971366"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1400356822?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Philip Anthony Mitchell",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781400356829.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/a9febde8-094b-5f49-b850-8fca759d615c",
-      "contributor": "by Philip Anthony Mitchell",
-      "contributor_note": "",
-      "created_date": "2026-11-04T20:08:31.959Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781400356829",
-      "publisher": "Thomas Nelson",
-      "rank": 4,
-      "rank_last_week": 3,
-      "sunday_review_link": "",
-      "title": "CONTEND",
-      "updated_date": "2026-11-04T20:08:31.959Z",
-      "weeks_on_list": 8,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781400356829"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1400356822?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781400356843?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781400356829&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcontend-philip-anthony-mitchell%2F1149894242%3Fean%3D9781400356829&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FContend%2FPhilip-Anthony-Mitchell%2F9781400356829"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781400356829"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1452179611?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -252,12 +84,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781452179612",
       "publisher": "Chronicle",
-      "rank": 5,
-      "rank_last_week": 9,
+      "rank": 2,
+      "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "FROM CROOK TO COOK",
       "updated_date": "2026-12-02T15:31:53.749Z",
-      "weeks_on_list": 14,
+      "weeks_on_list": 15,
       "isbns": [
         {
           "isbn10": "",
@@ -289,6 +121,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1400356822?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Philip Anthony Mitchell",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781400356829.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/a9febde8-094b-5f49-b850-8fca759d615c",
+      "contributor": "by Philip Anthony Mitchell",
+      "contributor_note": "",
+      "created_date": "2026-11-04T20:08:31.959Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781400356829",
+      "publisher": "Thomas Nelson",
+      "rank": 3,
+      "rank_last_week": 4,
+      "sunday_review_link": "",
+      "title": "CONTEND",
+      "updated_date": "2026-11-04T20:08:31.959Z",
+      "weeks_on_list": 9,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781400356829"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1400356822?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781400356843?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781400356829&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcontend-philip-anthony-mitchell%2F1149894242%3Fean%3D9781400356829&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FContend%2FPhilip-Anthony-Mitchell%2F9781400356829"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781400356829"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -308,12 +196,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9798217035410",
       "publisher": "Clarkson Potter",
-      "rank": 6,
-      "rank_last_week": 1,
+      "rank": 4,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "TODAY WE ARE COOKING...",
       "updated_date": "2026-11-10T21:23:44.707Z",
-      "weeks_on_list": 5,
+      "weeks_on_list": 6,
       "isbns": [
         {
           "isbn10": "",
@@ -345,62 +233,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "James Clear",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780735211292.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/0398a355-c032-534e-a0af-647b06f0840d",
-      "contributor": "by James Clear",
-      "contributor_note": "",
-      "created_date": "2026-10-21T18:00:43.614Z",
-      "dagger": 1,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780735211292",
-      "publisher": "Avery",
-      "rank": 7,
-      "rank_last_week": 5,
-      "sunday_review_link": "",
-      "title": "ATOMIC HABITS",
-      "updated_date": "2026-10-21T18:00:43.614Z",
-      "weeks_on_list": 366,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780735211292"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781847941831?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780735211292&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fatomic-habits-james-clear%2F1129201155%3Fean%3D9780735211292&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FATOMIC%2BHABITS%2FJames%2BClear%2F9780735211292"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780735211292"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -420,12 +252,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063587243",
       "publisher": "Fox News",
-      "rank": 8,
-      "rank_last_week": 7,
+      "rank": 5,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "THE ANGELS AMONG US",
       "updated_date": "2026-11-25T16:54:51.588Z",
-      "weeks_on_list": 3,
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
@@ -457,6 +289,174 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1401971369?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Mel Robbins and Sawyer Robbins",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781401971366.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/9639c9a8-e41f-50f7-beca-289f3fdd52af",
+      "contributor": "by Mel Robbins and Sawyer Robbins",
+      "contributor_note": "",
+      "created_date": "2026-10-22T19:42:06.651Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781401971366",
+      "publisher": "Hay House",
+      "rank": 6,
+      "rank_last_week": 3,
+      "sunday_review_link": "",
+      "title": "THE LET THEM THEORY",
+      "updated_date": "2026-10-22T19:42:06.651Z",
+      "weeks_on_list": 103,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781401971366"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1401971369?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781401971366?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781401971366&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-let-them-theory-mel-robbins%2F1146342595%3Fean%3D9781401971366&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BLET%2BTHEM%2BTHEORY%2FMel%2BRobbins%2F9781401971366"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781401971366"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "James Clear",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780735211292.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/0398a355-c032-534e-a0af-647b06f0840d",
+      "contributor": "by James Clear",
+      "contributor_note": "",
+      "created_date": "2026-10-21T18:00:43.614Z",
+      "dagger": 1,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780735211292",
+      "publisher": "Avery",
+      "rank": 7,
+      "rank_last_week": 7,
+      "sunday_review_link": "",
+      "title": "ATOMIC HABITS",
+      "updated_date": "2026-10-21T18:00:43.614Z",
+      "weeks_on_list": 367,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780735211292"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781847941831?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780735211292&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fatomic-habits-james-clear%2F1129201155%3Fean%3D9780735211292&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FATOMIC%2BHABITS%2FJames%2BClear%2F9780735211292"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780735211292"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1401966594?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Esther and Jerry Hicks",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781401966591.jpg",
+      "book_image_height": 500,
+      "book_image_width": 334,
+      "book_review_link": "",
+      "book_uri": "nyt://book/69d7e027-2f06-50ab-b6ae-2bf4ead12c50",
+      "contributor": "by Esther and Jerry Hicks",
+      "contributor_note": "",
+      "created_date": "2026-12-16T14:29:59.766Z",
+      "dagger": 1,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781401966591",
+      "publisher": "Hay House",
+      "rank": 8,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE ART OF ALLOWING",
+      "updated_date": "2026-12-16T14:29:59.766Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781401966591"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1401966594?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781401966591?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781401966591&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-art-of-allowing-esther-hicks%2F1151218785%3Fean%3D9781401966591&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FArt-Allowing%2FEsther-Hicks%2F9781401966591"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781401966591"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1668032147?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -477,11 +477,11 @@
       "primary_isbn13": "9781668032145",
       "publisher": "Simon Element",
       "rank": 9,
-      "rank_last_week": 6,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "PROTOCOLS",
       "updated_date": "2026-09-23T18:21:02.85Z",
-      "weeks_on_list": 11,
+      "weeks_on_list": 12,
       "isbns": [
         {
           "isbn10": "",
@@ -513,57 +513,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0D47VYQMY?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0593418573?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Joseph Nguyen",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798893310153.jpg",
+      "author": "Will Guidara",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593418574.jpg",
       "book_image_height": 400,
       "book_image_width": 312,
       "book_review_link": "",
-      "book_uri": "nyt://book/a1d80bc4-fa6e-5a17-958a-cc1e236ff4e5",
-      "contributor": "by Joseph Nguyen",
+      "book_uri": "nyt://book/bc1ec950-e54a-57a5-a404-c9007374b508",
+      "contributor": "by Will Guidara",
       "contributor_note": "",
-      "created_date": "2026-12-09T16:26:47.21Z",
+      "created_date": "2026-08-12T19:01:59.045Z",
       "dagger": 1,
       "description": "",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9798893310153",
-      "publisher": "Authors Equity",
+      "primary_isbn13": "9780593418574",
+      "publisher": "Optimism",
       "rank": 10,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "DON'T BELIEVE EVERYTHING YOU THINK, EXPANDED EDITION",
-      "updated_date": "2026-12-09T16:26:47.21Z",
-      "weeks_on_list": 66,
+      "title": "UNREASONABLE HOSPITALITY",
+      "updated_date": "2026-08-12T19:01:59.045Z",
+      "weeks_on_list": 53,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9798893310153"
+          "isbn13": "9780593418574"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0D47VYQMY?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0593418573?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781797187266?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780593418574?at=10lIEQ"
         },
         {
           "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798893310153&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdont-believe-everything-you-think-joseph-nguyen%2F1141623542%3Fean%3D9798893310153&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593418574&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Funreasonable-hospitality-will-guidara%2F1140825098%3Fean%3D9780593418574&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDont-Believe-Everything-Think-Expanded%2FJoseph-Nguyen%2F9798893310153"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FUNREASONABLE%2BHOSPITALITY%2FWill%2BGuidara%2F9780593418574"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798893310153"
+          "url": "https://bookshop.org/a/3546/9780593418574"
         }
       ]
     }

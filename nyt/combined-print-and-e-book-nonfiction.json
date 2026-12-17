@@ -5,232 +5,8 @@
   "normal_list_ends_at": 15,
   "updated": "WEEKLY",
   "list_id": 708,
-  "uri": "nyt://bestsellerslist/030b5dbe-d7b5-5836-ac25-791393eadf0f",
+  "uri": "nyt://bestsellerslist/b88573f5-f738-5f97-82a3-94b1e94dfca2",
   "books": [
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1668008238?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Bob Woodward with Claire McMullen",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781668008232.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "https://www.nytimes.com/2026/11/09/books/review/secrets-bob-woodward.html",
-      "book_uri": "nyt://book/7698b1b6-0239-5c6b-abf5-5cdb2967c2a9",
-      "contributor": "by Bob Woodward with Claire McMullen",
-      "contributor_note": "",
-      "created_date": "2026-12-02T15:31:56.88Z",
-      "dagger": 0,
-      "description": "A revealing memoir by the two-time Pulitzer Prize-winning journalist, who is an associate editor at The Washington Post.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781668008232",
-      "publisher": "Simon & Schuster",
-      "rank": 1,
-      "rank_last_week": 1,
-      "sunday_review_link": "",
-      "title": "SECRETS",
-      "updated_date": "2026-12-02T15:31:56.88Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781668008232"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1668008238?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781668008232?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668008232&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsecrets-bob-woodward%2F1149767323%3Fean%3D9781668008232&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSecrets-Reporting-Memoir%2FBob-Woodward%2F9781668008232"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781668008232"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Sylvester Stallone",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063443914.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/30f91091-08a9-58e8-9bc8-242ba1755a17",
-      "contributor": "by Sylvester Stallone",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:18:45.124Z",
-      "dagger": 0,
-      "description": "The Hollywood icon describes the challenges he encountered during his childhood and the start of his career.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063443914",
-      "publisher": "Morrow",
-      "rank": 2,
-      "rank_last_week": 2,
-      "sunday_review_link": "",
-      "title": "THE STEPS",
-      "updated_date": "2026-10-07T18:18:45.124Z",
-      "weeks_on_list": 10,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780063443914"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063443914?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063443914&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-steps-sylvester-stallone%2F1148277546%3Fean%3D9780063443914&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSteps%2FSylvester-Stallone%2F9780063443914"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063443914"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Rachel Maddow",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593444542.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "https://www.nytimes.com/2026/11/09/books/review/department-of-fate-rachel-maddow.html",
-      "book_uri": "nyt://book/45a6f8e0-d250-5f15-9ae4-d17d82cf4508",
-      "contributor": "by Rachel Maddow",
-      "contributor_note": "",
-      "created_date": "2026-11-18T17:05:47.127Z",
-      "dagger": 0,
-      "description": "The MS Now host details the complicated history of the United States Department of Justice over nearly 150 years.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780593444542",
-      "publisher": "Crown",
-      "rank": 3,
-      "rank_last_week": 4,
-      "sunday_review_link": "",
-      "title": "DEPARTMENT OF FATE",
-      "updated_date": "2026-11-18T17:05:47.127Z",
-      "weeks_on_list": 4,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780593444542"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593444542?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593444542&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdepartment-of-fate-rachel-maddow%2F1150181908%3Fean%3D9780593444542&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDepartment-Fate%2FRachel-Maddow%2F9780593444542"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593444542"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1538784726?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Collin Gosselin with Allie Kingsley Baker",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781538784723.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/9e029a5d-9f7e-590c-ac0e-fcafb2d06a86",
-      "contributor": "by Collin Gosselin with Allie Kingsley Baker",
-      "contributor_note": "",
-      "created_date": "2026-12-02T16:17:13.053Z",
-      "dagger": 0,
-      "description": "A dark tell-all by one of the sextuplets from the reality TV series “Jon & Kate Plus 8.”",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781538784723",
-      "publisher": "Grand Central",
-      "rank": 4,
-      "rank_last_week": 7,
-      "sunday_review_link": "",
-      "title": "IN THE SHADOW OF EIGHT",
-      "updated_date": "2026-12-02T16:17:13.053Z",
-      "weeks_on_list": 8,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781538784723"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1538784726?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781538784723?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538784723&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fin-the-shadow-of-eight-collin-gosselin%2F1150382503%3Fean%3D9781538784723&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FShadow-Eight%2FCollin-Gosselin%2F9781538784723"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781538784723"
-        }
-      ]
-    },
     {
       "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1324147431?tag=thenewyorktim-20",
@@ -252,12 +28,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781324147435",
       "publisher": "Liveright",
-      "rank": 5,
+      "rank": 1,
       "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "THE GALES OF NOVEMBER",
       "updated_date": "2026-11-10T21:23:45.758Z",
-      "weeks_on_list": 16,
+      "weeks_on_list": 17,
       "isbns": [
         {
           "isbn10": "",
@@ -289,169 +65,113 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593852222?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Chris Wallace with Mitch Weiss",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593852224.jpg",
+      "author": "Sylvester Stallone",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063443914.jpg",
       "book_image_height": 500,
       "book_image_width": 331,
       "book_review_link": "",
-      "book_uri": "nyt://book/7e18e40c-da33-57ab-806f-411f2d7b25bf",
-      "contributor": "by Chris Wallace with Mitch Weiss",
+      "book_uri": "nyt://book/30f91091-08a9-58e8-9bc8-242ba1755a17",
+      "contributor": "by Sylvester Stallone",
       "contributor_note": "",
-      "created_date": "2026-12-09T15:10:25.099Z",
+      "created_date": "2026-10-07T18:18:45.124Z",
       "dagger": 0,
-      "description": "A portrayal of Germany’s major offensive against Allied forces on the Western Front over 40 days during World War II.",
+      "description": "The Hollywood icon describes the challenges he encountered during his childhood and the start of his career.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780593852224",
-      "publisher": "Dutton",
-      "rank": 6,
-      "rank_last_week": 0,
+      "primary_isbn13": "9780063443914",
+      "publisher": "Morrow",
+      "rank": 2,
+      "rank_last_week": 2,
       "sunday_review_link": "",
-      "title": "COUNTDOWN BATTLE OF THE BULGE",
-      "updated_date": "2026-12-09T15:10:25.099Z",
-      "weeks_on_list": 1,
+      "title": "THE STEPS",
+      "updated_date": "2026-10-07T18:18:45.124Z",
+      "weeks_on_list": 11,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780593852224"
+          "isbn13": "9780063443914"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593852222?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593852224?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780063443914?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593852224&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcountdown-battle-of-the-bulge-chris-wallace%2F1149667470%3Fean%3D9780593852224&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063443914&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-steps-sylvester-stallone%2F1148277546%3Fean%3D9780063443914&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCountdown-Battle-Bulge%2FChris-Wallace%2F9780593852224"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSteps%2FSylvester-Stallone%2F9780063443914"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593852224"
+          "url": "https://bookshop.org/a/3546/9780063443914"
         }
       ]
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0316598488?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1668008238?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Joe Biden",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780316598484.jpg",
+      "author": "Bob Woodward with Claire McMullen",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668008232.jpg",
       "book_image_height": 500,
       "book_image_width": 331,
-      "book_review_link": "https://www.nytimes.com/2026/11/13/books/review/promise-me-america-joe-biden.html",
-      "book_uri": "nyt://book/fe59a986-71a0-5a3f-9294-860357b3e972",
-      "contributor": "by Joe Biden",
+      "book_review_link": "https://www.nytimes.com/2026/11/09/books/review/secrets-bob-woodward.html",
+      "book_uri": "nyt://book/7698b1b6-0239-5c6b-abf5-5cdb2967c2a9",
+      "contributor": "by Bob Woodward with Claire McMullen",
       "contributor_note": "",
-      "created_date": "2026-11-25T16:39:27.548Z",
+      "created_date": "2026-12-02T15:31:56.88Z",
       "dagger": 0,
-      "description": "In his presidential memoir, Biden evaluates how he dealt with difficulties he encountered while serving in the White House.",
+      "description": "A revealing memoir by the two-time Pulitzer Prize-winning journalist, who is an associate editor at The Washington Post.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780316598484",
-      "publisher": "Little, Brown",
-      "rank": 7,
-      "rank_last_week": 8,
+      "primary_isbn13": "9781668008232",
+      "publisher": "Simon & Schuster",
+      "rank": 3,
+      "rank_last_week": 1,
       "sunday_review_link": "",
-      "title": "PROMISE ME, AMERICA",
-      "updated_date": "2026-11-25T16:39:27.548Z",
+      "title": "SECRETS",
+      "updated_date": "2026-12-02T15:31:56.88Z",
       "weeks_on_list": 3,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780316598484"
+          "isbn13": "9781668008232"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0316598488?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1668008238?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780316598484?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781668008232?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316598484&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fpromise-me-america-joe-biden%2F1150781784%3Fean%3D9780316598484&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668008232&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsecrets-bob-woodward%2F1149767323%3Fean%3D9781668008232&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPromise-America%2FJoe-Biden%2F9780316598484"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSecrets-Reporting-Memoir%2FBob-Woodward%2F9781668008232"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780316598484"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Patrick Radden Keefe",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780385548533.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "https://www.nytimes.com/2026/04/08/books/review/london-falling-patrick-radden-keefe.html",
-      "book_uri": "nyt://book/0f065502-f228-525f-89c1-19b511d49a2e",
-      "contributor": "by Patrick Radden Keefe",
-      "contributor_note": "",
-      "created_date": "2026-04-15T21:36:09.161Z",
-      "dagger": 0,
-      "description": "The author of “Say Nothing” details the efforts by the parents of a 19-year-old Londoner to uncover the truth about his mysterious death and secret life.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780385548533",
-      "publisher": "Doubleday",
-      "rank": 8,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "LONDON FALLING",
-      "updated_date": "2026-04-15T21:36:09.161Z",
-      "weeks_on_list": 25,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780385548533"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780385548533?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780385548533&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Flondon-falling-patrick-radden-keefe%2F1147793831%3Fean%3D9780385548533&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLondon-Falling%2FPatrick-Radden-Keefe%2F9780385548533"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780385548533"
+          "url": "https://bookshop.org/a/3546/9781668008232"
         }
       ]
     },
@@ -476,12 +196,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781982174248",
       "publisher": "Avid Reader",
-      "rank": 9,
-      "rank_last_week": 12,
+      "rank": 4,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "THIS VAST ENTERPRISE",
       "updated_date": "2026-04-29T16:56:34.247Z",
-      "weeks_on_list": 7,
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -513,225 +233,225 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "David Hume Kennerly",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780847877133.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/27aca559-e83d-536a-b581-ce0ae7d780e5",
-      "contributor": "by David Hume Kennerly",
-      "contributor_note": "",
-      "created_date": "2026-12-02T16:16:10.849Z",
-      "dagger": 0,
-      "description": "A collection of the Pulitzer Prize–winning photographer’s work over six decades.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780847877133",
-      "publisher": "Rizzoli",
-      "rank": 10,
-      "rank_last_week": 6,
-      "sunday_review_link": "",
-      "title": "IN THE ROOM",
-      "updated_date": "2026-12-02T16:16:10.849Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780847877133"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780847877133?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780847877133&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fin-the-room-david-hume-kennerly%2F1149753269%3Fean%3D9780847877133&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRoom%2FDavid-Hume-Kennerly%2F9780847877133"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780847877133"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GPHPNZ14?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Adam Grant",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217059706.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/03dd7c47-d4a5-552a-8b70-23d241bfbd77",
-      "contributor": "by Adam Grant",
-      "contributor_note": "",
-      "created_date": "2026-10-21T17:53:19.896Z",
-      "dagger": 0,
-      "description": "The author of “Think Again” delves into what might reinforce the strengths or exacerbate the weaknesses of bonds within relationships.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217059706",
-      "publisher": "Viking",
-      "rank": 11,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "VIBE",
-      "updated_date": "2026-10-21T17:53:19.896Z",
-      "weeks_on_list": 6,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217059706"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GPHPNZ14?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217059713?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217059706&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fvibe-adam-grant%2F1149158802%3Fean%3D9798217059706&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FVibe%2FAdam-Grant%2F9798217059706"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217059706"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0143127748?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Bessel van der Kolk",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780143127741.jpg",
+      "author": "Patrick Radden Keefe",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780385548533.jpg",
       "book_image_height": 500,
-      "book_image_width": 325,
-      "book_review_link": "",
-      "book_uri": "nyt://book/e3e33e9d-0e67-5fec-b0d2-2ecddc38ce0e",
-      "contributor": "by Bessel van der Kolk",
+      "book_image_width": 329,
+      "book_review_link": "https://www.nytimes.com/2026/04/08/books/review/london-falling-patrick-radden-keefe.html",
+      "book_uri": "nyt://book/0f065502-f228-525f-89c1-19b511d49a2e",
+      "contributor": "by Patrick Radden Keefe",
       "contributor_note": "",
-      "created_date": "2026-07-08T18:31:31.813Z",
+      "created_date": "2026-04-15T21:36:09.161Z",
       "dagger": 0,
-      "description": "How trauma affects the body and mind, and innovative treatments for recovery.",
+      "description": "The author of “Say Nothing” details the efforts by the parents of a 19-year-old Londoner to uncover the truth about his mysterious death and secret life.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780143127741",
-      "publisher": "Penguin",
-      "rank": 12,
-      "rank_last_week": 13,
+      "primary_isbn13": "9780385548533",
+      "publisher": "Doubleday",
+      "rank": 5,
+      "rank_last_week": 8,
       "sunday_review_link": "",
-      "title": "THE BODY KEEPS THE SCORE",
-      "updated_date": "2026-07-08T18:31:31.813Z",
-      "weeks_on_list": 324,
+      "title": "LONDON FALLING",
+      "updated_date": "2026-04-15T21:36:09.161Z",
+      "weeks_on_list": 26,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780143127741"
+          "isbn13": "9780385548533"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0143127748?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780143127741?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780385548533?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780143127741&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-body-keeps-the-score-bessel-van-der-kolk-md%2F1117229987%3Fean%3D9780143127741&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780385548533&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Flondon-falling-patrick-radden-keefe%2F1147793831%3Fean%3D9780385548533&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBody-Keeps-Score%2FBessel-Van-Der-Kolk%2F9780143127741"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FLondon-Falling%2FPatrick-Radden-Keefe%2F9780385548533"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780143127741"
+          "url": "https://bookshop.org/a/3546/9780385548533"
         }
       ]
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0385534264?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/1538784726?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "David Grann",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780307742490.jpg",
-      "book_image_height": 0,
-      "book_image_width": 0,
+      "author": "Collin Gosselin with Allie Kingsley Baker",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781538784723.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
       "book_review_link": "",
-      "book_uri": "nyt://book/423213d6-9fa7-5fb1-8543-79dcd840c76e",
-      "contributor": "by David Grann",
+      "book_uri": "nyt://book/9e029a5d-9f7e-590c-ac0e-fcafb2d06a86",
+      "contributor": "by Collin Gosselin with Allie Kingsley Baker",
       "contributor_note": "",
-      "created_date": "2026-05-06T17:38:05.093Z",
+      "created_date": "2026-12-02T16:17:13.053Z",
       "dagger": 0,
-      "description": "The survivors of a shipwrecked British vessel on a secret mission during an imperial war with Spain have different accounts of events.",
+      "description": "A dark tell-all by one of the sextuplets from the reality TV series “Jon & Kate Plus 8.”",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780307742490",
-      "publisher": "Vintage",
-      "rank": 13,
-      "rank_last_week": 0,
+      "primary_isbn13": "9781538784723",
+      "publisher": "Grand Central",
+      "rank": 6,
+      "rank_last_week": 4,
       "sunday_review_link": "",
-      "title": "THE WAGER",
-      "updated_date": "2026-05-06T17:38:05.093Z",
-      "weeks_on_list": 77,
+      "title": "IN THE SHADOW OF EIGHT",
+      "updated_date": "2026-12-02T16:17:13.053Z",
+      "weeks_on_list": 9,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780307742490"
+          "isbn13": "9781538784723"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0385534264?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/1538784726?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780307742490?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781538784723?at=10lIEQ"
         },
         {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780307742490&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-wager-david-grann%2F1141813906%3Fean%3D9780307742490&intsrc=APIG_15890"
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538784723&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fin-the-shadow-of-eight-collin-gosselin%2F1150382503%3Fean%3D9781538784723&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BWAGER%2FDavid%2BGrann%2F9780307742490"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FShadow-Eight%2FCollin-Gosselin%2F9781538784723"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780307742490"
+          "url": "https://bookshop.org/a/3546/9781538784723"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Rachel Maddow",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593444542.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "https://www.nytimes.com/2026/11/09/books/review/department-of-fate-rachel-maddow.html",
+      "book_uri": "nyt://book/45a6f8e0-d250-5f15-9ae4-d17d82cf4508",
+      "contributor": "by Rachel Maddow",
+      "contributor_note": "",
+      "created_date": "2026-11-18T17:05:47.127Z",
+      "dagger": 0,
+      "description": "The MS Now host details the complicated history of the United States Department of Justice over nearly 150 years.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780593444542",
+      "publisher": "Crown",
+      "rank": 7,
+      "rank_last_week": 3,
+      "sunday_review_link": "",
+      "title": "DEPARTMENT OF FATE",
+      "updated_date": "2026-11-18T17:05:47.127Z",
+      "weeks_on_list": 5,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780593444542"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593444542?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593444542&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdepartment-of-fate-rachel-maddow%2F1150181908%3Fean%3D9780593444542&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDepartment-Fate%2FRachel-Maddow%2F9780593444542"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593444542"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/006349003X?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Brian Kilmeade",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063490031.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/e7347b6f-7e37-51ad-a4e8-808dbbb44679",
+      "contributor": "by Brian Kilmeade",
+      "contributor_note": "",
+      "created_date": "2026-10-28T18:18:35.314Z",
+      "dagger": 0,
+      "description": "A co-host of “Fox & Friends” portrays contributions made by six key people around the time of the formation of our country.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780063490031",
+      "publisher": "Morrow",
+      "rank": 8,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "UNITING THE STATES",
+      "updated_date": "2026-10-28T18:18:35.314Z",
+      "weeks_on_list": 5,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780063490031"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/006349003X?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780063490017?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063490031&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Funiting-the-states-brian-kilmeade%2F1149444205%3Fean%3D9780063490031&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FUniting-States%2FBrian-Kilmeade%2F9780063490031"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780063490031"
         }
       ]
     },
@@ -756,12 +476,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063574199",
       "publisher": "Harper",
-      "rank": 14,
+      "rank": 9,
       "rank_last_week": 14,
       "sunday_review_link": "",
       "title": "THE BOOK OF VALOR",
       "updated_date": "2026-11-18T17:05:47.529Z",
-      "weeks_on_list": 4,
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
@@ -793,57 +513,337 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0HLT5Z8HJ?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0143127748?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Pope Francis",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217492480.jpg",
+      "author": "Bessel van der Kolk",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780143127741.jpg",
       "book_image_height": 500,
-      "book_image_width": 333,
+      "book_image_width": 325,
       "book_review_link": "",
-      "book_uri": "nyt://book/bdc18330-262d-5f5c-b31e-ed27dda6a9fe",
-      "contributor": "by Pope Francis",
+      "book_uri": "nyt://book/e3e33e9d-0e67-5fec-b0d2-2ecddc38ce0e",
+      "contributor": "by Bessel van der Kolk",
       "contributor_note": "",
-      "created_date": "2026-12-02T15:31:57.022Z",
+      "created_date": "2026-07-08T18:31:31.813Z",
       "dagger": 0,
-      "description": "Entries by the pontiff, who died in 2025, written during his time at the Vatican; compiled and annotated by Víctor Manuel Fernández and translated by Sister Bernadette Reis.",
+      "description": "How trauma affects the body and mind, and innovative treatments for recovery.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9798217492480",
-      "publisher": "Image",
-      "rank": 15,
-      "rank_last_week": 3,
+      "primary_isbn13": "9780143127741",
+      "publisher": "Penguin",
+      "rank": 10,
+      "rank_last_week": 12,
       "sunday_review_link": "",
-      "title": "THE PRIVATE DIARY OF POPE FRANCIS",
-      "updated_date": "2026-12-02T15:31:57.022Z",
-      "weeks_on_list": 2,
+      "title": "THE BODY KEEPS THE SCORE",
+      "updated_date": "2026-07-08T18:31:31.813Z",
+      "weeks_on_list": 325,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9798217492480"
+          "isbn13": "9780143127741"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0HLT5Z8HJ?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0143127748?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217492480?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780143127741?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217492480&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-private-diary-of-pope-francis-pope-francis%2F1151569641%3Fean%3D9798217492480&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780143127741&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-body-keeps-the-score-bessel-van-der-kolk-md%2F1117229987%3Fean%3D9780143127741&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPrivate-Diary-Pope-Francis%2FPope-Francis%2F9798217492480"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBody-Keeps-Score%2FBessel-Van-Der-Kolk%2F9780143127741"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217492480"
+          "url": "https://bookshop.org/a/3546/9780143127741"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "David Hume Kennerly",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780847877133.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/27aca559-e83d-536a-b581-ce0ae7d780e5",
+      "contributor": "by David Hume Kennerly",
+      "contributor_note": "",
+      "created_date": "2026-12-16T14:59:31.778Z",
+      "dagger": 0,
+      "description": "A collection of the Pulitzer Prize–winning photographer’s work over six decades.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780847877133",
+      "publisher": "Rizzoli",
+      "rank": 11,
+      "rank_last_week": 10,
+      "sunday_review_link": "",
+      "title": "IN THE ROOM",
+      "updated_date": "2026-12-16T14:59:31.778Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780847877133"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://www.apple.com/apple-books/"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780847877133&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fin-the-room-david-hume-kennerly%2F1149753269%3Fean%3D9780847877133&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRoom%2FDavid-Hume-Kennerly%2F9780847877133"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780847877133"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1668095327?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Matthew Cole",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668095324.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "https://www.nytimes.com/2026/10/26/books/review/princes-and-thieves-matthew-cole.html",
+      "book_uri": "nyt://book/5324b646-67b7-5594-99fe-6fb3d1ec0f53",
+      "contributor": "by Matthew Cole",
+      "contributor_note": "",
+      "created_date": "2026-11-10T21:23:46.278Z",
+      "dagger": 0,
+      "description": "An account of the financial and political alliances between Jared Kushner, Erik Prince, Mohammed bin Zayed and Mohammed bin Salman.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781668095324",
+      "publisher": "Atria/One Signal",
+      "rank": 12,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "PRINCES AND THIEVES",
+      "updated_date": "2026-11-10T21:23:46.278Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781668095324"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1668095327?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781668095324?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668095324&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fprinces-and-thieves-matthew-cole%2F1151302703%3Fean%3D9781668095324&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPrinces-Thieves%2FMatthew-Cole%2F9781668095324"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781668095324"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0525562230?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Nathaniel Philbrick",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780525562238.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "https://www.nytimes.com/2026/10/04/books/review/the-rush-nathaniel-philbrick.html",
+      "book_uri": "nyt://book/e39a051e-30ba-5d5a-890b-4e8e919389ff",
+      "contributor": "by Nathaniel Philbrick",
+      "contributor_note": "",
+      "created_date": "2026-10-14T17:13:59.304Z",
+      "dagger": 0,
+      "description": "The author of “Travels With George” looks at how America’s modern contradictions were born out of California’s Gold Rush.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780525562238",
+      "publisher": "Viking",
+      "rank": 13,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE RUSH",
+      "updated_date": "2026-10-14T17:13:59.304Z",
+      "weeks_on_list": 2,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780525562238"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0525562230?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780525562238?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780525562238&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-rush-nathaniel-philbrick%2F1149136766%3Fean%3D9780525562238&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRush%2FNathaniel-Philbrick%2F9780525562238"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780525562238"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0593655036?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Jonathan Haidt",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593655030.jpg",
+      "book_image_height": 0,
+      "book_image_width": 0,
+      "book_review_link": "",
+      "book_uri": "nyt://book/7557cf43-7888-5c15-8206-d3541cccd89b",
+      "contributor": "by Jonathan Haidt",
+      "contributor_note": "",
+      "created_date": "2026-03-04T23:40:23.53Z",
+      "dagger": 0,
+      "description": "A co-author of “The Coddling of the American Mind” looks at the mental health impacts that a phone-based life has on children.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780593655030",
+      "publisher": "Penguin Press",
+      "rank": 14,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE ANXIOUS GENERATION",
+      "updated_date": "2026-03-04T23:40:23.53Z",
+      "weeks_on_list": 115,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780593655030"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0593655036?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593655030?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593655030&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-anxious-generation-jonathan-haidt%2F1143532841%3Fean%3D9780593655030&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BANXIOUS%2BGENERATION%2FJonathan%2BHaidt%2F9780593655030"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593655030"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Charles Spencer",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217379743.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/c262d874-79c3-5cad-bc05-39a2c97051b5",
+      "contributor": "by Charles Spencer",
+      "contributor_note": "",
+      "created_date": "2026-09-30T18:09:31.679Z",
+      "dagger": 0,
+      "description": "The ninth Earl Spencer shares personal stories about his sister, Diana, from childhood through her untimely death.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217379743",
+      "publisher": "Penguin Press",
+      "rank": 15,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "SWAN SONG",
+      "updated_date": "2026-09-30T18:09:31.679Z",
+      "weeks_on_list": 8,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217379743"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798217379743?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217379743&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fswan-song-charles-spencer%2F1151113422%3Fean%3D9798217379743&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSwan-Song-Diana-my-sister%2FCharles-Spencer%2F9798217379743"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798217379743"
         }
       ]
     }

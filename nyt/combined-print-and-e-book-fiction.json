@@ -5,64 +5,8 @@
   "normal_list_ends_at": 15,
   "updated": "WEEKLY",
   "list_id": 704,
-  "uri": "nyt://bestsellerslist/5a16d6f8-8098-52e8-a748-832b134aba45",
+  "uri": "nyt://bestsellerslist/cf9401af-aa05-58c6-b88e-d4a8ee32b795",
   "books": [
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GTD7TC9V?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Andy Weir",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217374274.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/55e627aa-32a6-5959-82e5-a170e7bef459",
-      "contributor": "by Andy Weir",
-      "contributor_note": "",
-      "created_date": "2026-12-09T15:59:08.952Z",
-      "dagger": 0,
-      "description": "Ryland Grace awakes from a long sleep alone and far from home, and the fate of humanity rests on his shoulders; the basis of the movie.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217374274",
-      "publisher": "Ballantine",
-      "rank": 1,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "PROJECT HAIL MARY",
-      "updated_date": "2026-12-09T15:59:08.952Z",
-      "weeks_on_list": 67,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217374274"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GTD7TC9V?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593135211?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217374274&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fproject-hail-mary-andy-weir%2F1137456421%3Fean%3D9798217374274&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FProject-Hail-Mary-Deluxe%2FAndy-Weir%2F9798217374274"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217374274"
-        }
-      ]
-    },
     {
       "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1668236516?tag=thenewyorktim-20",
@@ -84,12 +28,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781668236512",
       "publisher": "Atria",
-      "rank": 2,
-      "rank_last_week": 1,
+      "rank": 1,
+      "rank_last_week": 2,
       "sunday_review_link": "",
       "title": "THEO OF GOLDEN",
       "updated_date": "2026-03-04T23:40:20.88Z",
-      "weeks_on_list": 53,
+      "weeks_on_list": 54,
       "isbns": [
         {
           "isbn10": "",
@@ -140,12 +84,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593820254",
       "publisher": "Ace",
-      "rank": 3,
-      "rank_last_week": 2,
+      "rank": 2,
+      "rank_last_week": 3,
       "sunday_review_link": "",
       "title": "DUNGEON CRAWLER CARL",
       "updated_date": "2026-10-21T17:57:40.507Z",
-      "weeks_on_list": 48,
+      "weeks_on_list": 49,
       "isbns": [
         {
           "isbn10": "",
@@ -196,12 +140,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781954118812",
       "publisher": "Spiegel & Grau",
-      "rank": 4,
+      "rank": 3,
       "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "THE CALAMITY CLUB",
       "updated_date": "2026-05-13T21:30:50.865Z",
-      "weeks_on_list": 31,
+      "weeks_on_list": 32,
       "isbns": [
         {
           "isbn10": "",
@@ -233,6 +177,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GTD7TC9V?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Andy Weir",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217374274.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/55e627aa-32a6-5959-82e5-a170e7bef459",
+      "contributor": "by Andy Weir",
+      "contributor_note": "",
+      "created_date": "2026-12-16T14:29:59.899Z",
+      "dagger": 0,
+      "description": "Ryland Grace awakes from a long sleep alone and far from home, and the fate of humanity rests on his shoulders; the basis of the movie.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217374274",
+      "publisher": "Ballantine",
+      "rank": 4,
+      "rank_last_week": 1,
+      "sunday_review_link": "",
+      "title": "PROJECT HAIL MARY",
+      "updated_date": "2026-12-16T14:29:59.899Z",
+      "weeks_on_list": 68,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217374274"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0GTD7TC9V?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593135211?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217374274&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fproject-hail-mary-andy-weir%2F1137456421%3Fean%3D9798217374274&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FProject-Hail-Mary-Deluxe%2FAndy-Weir%2F9798217374274"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798217374274"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1639739130?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -253,11 +253,11 @@
       "primary_isbn13": "9781639739134",
       "publisher": "Bloomsbury",
       "rank": 5,
-      "rank_last_week": 3,
+      "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "A COURT OF SPLINTERED HARMONY",
       "updated_date": "2026-11-04T19:00:06.185Z",
-      "weeks_on_list": 6,
+      "weeks_on_list": 7,
       "isbns": [
         {
           "isbn10": "",
@@ -289,174 +289,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/153877125X?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Julie Soto",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781538771259.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/36f666e7-9bc6-5e4c-a2be-63608dee1800",
-      "contributor": "by Julie Soto",
-      "contributor_note": "",
-      "created_date": "2026-12-09T16:03:02.347Z",
-      "dagger": 0,
-      "description": "The second book in the Evermore trilogy. Briony forms a tricky alliance with a former enemy and uses cunning in faraway courts.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781538771259",
-      "publisher": "Forever",
-      "rank": 6,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "VINE OF HEARTS",
-      "updated_date": "2026-12-09T16:03:02.347Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781538771259"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/153877125X?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781538786123?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538771259&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fvine-of-hearts-julie-soto%2F1149660175%3Fean%3D9781538771259&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FVine-Hearts-Deluxe-Limited%2FJulie-Soto%2F9781538771259"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781538771259"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0385550545?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "John Grisham",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780385550543.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "",
-      "book_uri": "nyt://book/a7ee5364-063d-5297-8677-b6076b2f0562",
-      "contributor": "by John Grisham",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:18:44.279Z",
-      "dagger": 0,
-      "description": "When a couple is kidnapped during a honeymoon trip in the French countryside, a young lawyer is used as part of a C.I.A. operation.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780385550543",
-      "publisher": "Doubleday",
-      "rank": 7,
-      "rank_last_week": 5,
-      "sunday_review_link": "",
-      "title": "THE FRENCH ILLUSION",
-      "updated_date": "2026-10-07T18:18:44.279Z",
-      "weeks_on_list": 10,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780385550543"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0385550545?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780385550543?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780385550543&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-french-illusion-john-grisham%2F1149667428%3Fean%3D9780385550543&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFrench-Illusion%2FJohn-Grisham%2F9780385550543"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780385550543"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1668224631?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Mary Beth Keane",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781668224632.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "",
-      "book_uri": "nyt://book/dd9fcf8b-8e7b-5845-ad86-afe0cb7d240d",
-      "contributor": "by Mary Beth Keane",
-      "contributor_note": "",
-      "created_date": "2026-11-18T17:05:42.52Z",
-      "dagger": 0,
-      "description": "After a tragedy in Ireland in the 1960s, a father chooses to send his 11 grieving sons in different directions.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781668224632",
-      "publisher": "Scribner",
-      "rank": 8,
-      "rank_last_week": 8,
-      "sunday_review_link": "",
-      "title": "WHALE HARBOR",
-      "updated_date": "2026-11-18T17:05:42.52Z",
-      "weeks_on_list": 3,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781668224632"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1668224631?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781668224632?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668224632&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwhale-harbor-mary-beth-keane%2F1149510265%3Fean%3D9781668224632&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWhale-Harbor%2FMary-Beth-Keane%2F9781668224632"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781668224632"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1250284546?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -476,12 +308,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781250284549",
       "publisher": "St. Martin's",
-      "rank": 9,
-      "rank_last_week": 13,
+      "rank": 6,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "MAD MABEL",
       "updated_date": "2026-04-29T16:56:33.551Z",
-      "weeks_on_list": 14,
+      "weeks_on_list": 15,
       "isbns": [
         {
           "isbn10": "",
@@ -513,6 +345,118 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1668224631?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Mary Beth Keane",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781668224632.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/dd9fcf8b-8e7b-5845-ad86-afe0cb7d240d",
+      "contributor": "by Mary Beth Keane",
+      "contributor_note": "",
+      "created_date": "2026-11-18T17:05:42.52Z",
+      "dagger": 0,
+      "description": "After a tragedy in Ireland in the 1960s, a father chooses to send his 11 grieving sons in different directions.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781668224632",
+      "publisher": "Scribner",
+      "rank": 7,
+      "rank_last_week": 8,
+      "sunday_review_link": "",
+      "title": "WHALE HARBOR",
+      "updated_date": "2026-11-18T17:05:42.52Z",
+      "weeks_on_list": 4,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781668224632"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1668224631?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781668224632?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668224632&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwhale-harbor-mary-beth-keane%2F1149510265%3Fean%3D9781668224632&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWhale-Harbor%2FMary-Beth-Keane%2F9781668224632"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781668224632"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0385550545?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "John Grisham",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780385550543.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/a7ee5364-063d-5297-8677-b6076b2f0562",
+      "contributor": "by John Grisham",
+      "contributor_note": "",
+      "created_date": "2026-10-07T18:18:44.279Z",
+      "dagger": 0,
+      "description": "When a couple is kidnapped during a honeymoon trip in the French countryside, a young lawyer is used as part of a C.I.A. operation.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780385550543",
+      "publisher": "Doubleday",
+      "rank": 8,
+      "rank_last_week": 7,
+      "sunday_review_link": "",
+      "title": "THE FRENCH ILLUSION",
+      "updated_date": "2026-10-07T18:18:44.279Z",
+      "weeks_on_list": 11,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780385550543"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0385550545?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780385550543?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780385550543&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-french-illusion-john-grisham%2F1149667428%3Fean%3D9780385550543&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFrench-Illusion%2FJohn-Grisham%2F9780385550543"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780385550543"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/034553980X?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -532,12 +476,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780345539809",
       "publisher": "Del Rey",
-      "rank": 10,
+      "rank": 9,
       "rank_last_week": 10,
       "sunday_review_link": "",
       "title": "RED RISING",
       "updated_date": "2026-07-08T17:19:39.242Z",
-      "weeks_on_list": 3,
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
@@ -569,6 +513,118 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1250462657?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Brandon Sanderson",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250462657.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/383cd7c2-b443-590a-a96e-a616aa2446ec",
+      "contributor": "by Brandon Sanderson",
+      "contributor_note": "",
+      "created_date": "2026-12-16T14:30:00.028Z",
+      "dagger": 0,
+      "description": "An orphaned foundling named December learns of an oncoming plague and embarks on a difficult journey to warn the king’s court.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250462657",
+      "publisher": "Tor",
+      "rank": 10,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE FIRES OF DECEMBER",
+      "updated_date": "2026-12-16T14:30:00.028Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250462657"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250462657?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250462657?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250462657&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-fires-of-december-brandon-sanderson%2F1151190891%3Fean%3D9781250462657&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFires-December%2FBrandon-Sanderson%2F9781250462657"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250462657"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0063511630?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Ann Patchett",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063511637.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/6480f0ac-57e1-5272-9566-118c913fe058",
+      "contributor": "by Ann Patchett",
+      "contributor_note": "",
+      "created_date": "2026-06-10T21:51:30.058Z",
+      "dagger": 0,
+      "description": "Decades after their time together, a woman reconnects with her stepfather and they look back at the directions their lives have taken.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780063511637",
+      "publisher": "Harper",
+      "rank": 11,
+      "rank_last_week": 14,
+      "sunday_review_link": "",
+      "title": "WHISTLER",
+      "updated_date": "2026-06-10T21:51:30.058Z",
+      "weeks_on_list": 21,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780063511637"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0063511630?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780063511637?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063511637&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwhistler-ann-patchett%2F1148504538%3Fean%3D9780063511637&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWhistler%2FAnn-Patchett%2F9780063511637"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780063511637"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "http://www.amazon.com/The-Nightingale-Kristin-Hannah/dp/0312577222?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -588,12 +644,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781250080400",
       "publisher": "St. Martin's Griffin",
-      "rank": 11,
-      "rank_last_week": 6,
+      "rank": 12,
+      "rank_last_week": 11,
       "sunday_review_link": "",
       "title": "THE NIGHTINGALE",
       "updated_date": "2026-11-25T16:39:27.382Z",
-      "weeks_on_list": 91,
+      "weeks_on_list": 92,
       "isbns": [
         {
           "isbn10": "",
@@ -625,6 +681,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0385550340?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Ariel Lawhon",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780385550345.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "https://www.nytimes.com/2026/09/08/books/review/the-pirate-queen-ariel-lawhon.html",
+      "book_uri": "nyt://book/917506e8-c130-5dba-ab81-08d312a53e34",
+      "contributor": "by Ariel Lawhon",
+      "contributor_note": "",
+      "created_date": "2026-09-16T18:02:46.037Z",
+      "dagger": 0,
+      "description": "In 16th-century Ireland, Grace O’Malley endures betrayal and hardship before leading a fleet of ships to defend her land.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780385550345",
+      "publisher": "Doubleday",
+      "rank": 13,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE PIRATE QUEEN",
+      "updated_date": "2026-09-16T18:02:46.037Z",
+      "weeks_on_list": 4,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780385550345"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0385550340?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780385550345?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780385550345&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-pirate-queen-ariel-lawhon%2F1149957216%3Fean%3D9780385550345&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPirate-Queen%2FAriel-Lawhon%2F9780385550345"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780385550345"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0593820274?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -644,12 +756,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593820278",
       "publisher": "Ace",
-      "rank": 12,
-      "rank_last_week": 0,
+      "rank": 14,
+      "rank_last_week": 12,
       "sunday_review_link": "",
       "title": "CARL'S DOOMSDAY SCENARIO",
       "updated_date": "2026-08-12T18:23:45.637Z",
-      "weeks_on_list": 9,
+      "weeks_on_list": 10,
       "isbns": [
         {
           "isbn10": "",
@@ -700,12 +812,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593804216",
       "publisher": "Knopf",
-      "rank": 13,
-      "rank_last_week": 12,
+      "rank": 15,
+      "rank_last_week": 13,
       "sunday_review_link": "",
       "title": "YESTERYEAR",
       "updated_date": "2026-04-16T20:39:40.59Z",
-      "weeks_on_list": 29,
+      "weeks_on_list": 30,
       "isbns": [
         {
           "isbn10": "",
@@ -732,118 +844,6 @@
         {
           "name": "Bookshop.org",
           "url": "https://bookshop.org/a/3546/9780593804216"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0063511630?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Ann Patchett",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063511637.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/6480f0ac-57e1-5272-9566-118c913fe058",
-      "contributor": "by Ann Patchett",
-      "contributor_note": "",
-      "created_date": "2026-06-10T21:51:30.058Z",
-      "dagger": 0,
-      "description": "Decades after their time together, a woman reconnects with her stepfather and they look back at the directions their lives have taken.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063511637",
-      "publisher": "Harper",
-      "rank": 14,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "WHISTLER",
-      "updated_date": "2026-06-10T21:51:30.058Z",
-      "weeks_on_list": 20,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780063511637"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063511630?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063511637?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063511637&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fwhistler-ann-patchett%2F1148504538%3Fean%3D9780063511637&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FWhistler%2FAnn-Patchett%2F9780063511637"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063511637"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1250481805?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Casey McQuiston",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250481801.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "",
-      "book_uri": "nyt://book/22c27d4b-c29a-5b0c-9a3c-9be298463a75",
-      "contributor": "by Casey McQuiston",
-      "contributor_note": "",
-      "created_date": "2026-12-09T15:10:24.957Z",
-      "dagger": 0,
-      "description": "Alex and Henry’s relationship is chronicled through handwritten letters, journals and other ephemera over two decades.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781250481801",
-      "publisher": "St. Martin's",
-      "rank": 15,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "RED, WHITE & ROYAL BLUE: THE PRIVATE CORRESPONDENCE",
-      "updated_date": "2026-12-09T15:10:24.957Z",
-      "weeks_on_list": 1,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781250481801"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250481805?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250481801?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250481801&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fred-white-royal-blue-casey-mcquiston%2F1150164693%3Fean%3D9781250481801&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRed-White-Royal-Blue-Private%2FCasey-McQuiston%2F9781250481801"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250481801"
         }
       ]
     }
