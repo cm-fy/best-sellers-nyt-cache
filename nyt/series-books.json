@@ -5,7 +5,7 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 10,
-  "uri": "nyt://bestsellerslist/6347833a-23b4-5fb8-b9e0-36120f50f24e",
+  "uri": "nyt://bestsellerslist/6dc6af71-00c9-5cbd-9421-54b41ae85300",
   "books": [
     {
       "age_group": "Ages 12 and up",
@@ -33,7 +33,7 @@
       "sunday_review_link": "",
       "title": "THE HUNGER GAMES",
       "updated_date": "2026-08-19T17:21:43.094Z",
-      "weeks_on_list": 453,
+      "weeks_on_list": 454,
       "isbns": [
         {
           "isbn10": "",
@@ -89,7 +89,7 @@
       "sunday_review_link": "",
       "title": "DIARY OF A WIMPY KID",
       "updated_date": "2026-10-28T17:27:54.723Z",
-      "weeks_on_list": 926,
+      "weeks_on_list": 927,
       "isbns": [
         {
           "isbn10": "",
@@ -145,7 +145,7 @@
       "sunday_review_link": "",
       "title": "HARRY POTTER",
       "updated_date": "2026-12-02T16:28:56.915Z",
-      "weeks_on_list": 925,
+      "weeks_on_list": 926,
       "isbns": [
         {
           "isbn10": "",
@@ -201,7 +201,7 @@
       "sunday_review_link": "",
       "title": "PERCY JACKSON & THE OLYMPIANS",
       "updated_date": "2026-05-20T18:34:32.452Z",
-      "weeks_on_list": 856,
+      "weeks_on_list": 857,
       "isbns": [
         {
           "isbn10": "",
@@ -257,7 +257,7 @@
       "sunday_review_link": "",
       "title": "THE WILD ROBOT",
       "updated_date": "2026-11-04T19:58:19.871Z",
-      "weeks_on_list": 147,
+      "weeks_on_list": 148,
       "isbns": [
         {
           "isbn10": "",
@@ -288,62 +288,6 @@
       ]
     },
     {
-      "age_group": "Ages 12 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/0316587265?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Stephenie Meyer",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780316587266.jpg",
-      "book_image_height": 500,
-      "book_image_width": 500,
-      "book_review_link": "",
-      "book_uri": "nyt://book/6247f9eb-8f0f-5ebd-9ad7-b81c552b4b57",
-      "contributor": "by Stephenie Meyer",
-      "contributor_note": "",
-      "created_date": "2026-12-09T15:10:23.546Z",
-      "dagger": 0,
-      "description": "Vampires and werewolves and their intrigues in high school. (Ages 12 and up)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780316587266",
-      "publisher": "Little, Brown",
-      "rank": 6,
-      "rank_last_week": 7,
-      "sunday_review_link": "",
-      "title": "THE TWILIGHT SAGA",
-      "updated_date": "2026-12-09T15:10:23.546Z",
-      "weeks_on_list": 300,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780316587266"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0316587265?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780316587266?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316587266&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-twilight-saga-deluxe-hardcover-collection-stephenie-meyer%2F1146969116%3Fean%3D9780316587266&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTwilight-Saga-Deluxe-Hardcover-Collection%2FStephenie-Meyer%2F9780316587266"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780316587266"
-        }
-      ]
-    },
-    {
       "age_group": "Ages 9 to 11",
       "amazon_product_url": "https://www.amazon.com/dp/1338565850?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -364,12 +308,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781338565850",
       "publisher": "Scholastic",
-      "rank": 7,
-      "rank_last_week": 6,
+      "rank": 6,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "I SURVIVED",
       "updated_date": "2026-12-09T15:10:23.421Z",
-      "weeks_on_list": 86,
+      "weeks_on_list": 87,
       "isbns": [
         {
           "isbn10": "",
@@ -400,6 +344,62 @@
       ]
     },
     {
+      "age_group": "Ages 12 to 18",
+      "amazon_product_url": "https://www.amazon.com/dp/0759555400?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Jennifer Lynn Barnes",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780759555402.jpg",
+      "book_image_height": 500,
+      "book_image_width": 333,
+      "book_review_link": "",
+      "book_uri": "nyt://book/e2abd326-9377-54d9-bf9c-5125478dd1c1",
+      "contributor": "by Jennifer Lynn Barnes",
+      "contributor_note": "",
+      "created_date": "2026-12-02T15:31:51.401Z",
+      "dagger": 0,
+      "description": "Avery Grambs tries to figure out why an inheritance from a stranger was bestowed upon her. (Ages 12 to 18)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780759555402",
+      "publisher": "Little, Brown",
+      "rank": 7,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THE INHERITANCE GAMES",
+      "updated_date": "2026-12-02T15:31:51.401Z",
+      "weeks_on_list": 110,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780759555402"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0759555400?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780759555402?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780759555402&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-inheritance-games-jennifer-lynn-barnes%2F1136584326%3Fean%3D9780759555402&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FInheritance-Games%2FJennifer-Lynn-Barnes%2F9780759555402"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780759555402"
+        }
+      ]
+    },
+    {
       "age_group": "Ages 12 to 17",
       "amazon_product_url": "https://www.amazon.com/dp/0316556610?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -425,7 +425,7 @@
       "sunday_review_link": "",
       "title": "THE NATURALS",
       "updated_date": "2026-12-09T15:10:23.679Z",
-      "weeks_on_list": 10,
+      "weeks_on_list": 11,
       "isbns": [
         {
           "isbn10": "",
@@ -477,11 +477,11 @@
       "primary_isbn13": "9781665988384",
       "publisher": "Simon & Schuster",
       "rank": 9,
-      "rank_last_week": 10,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "DORK DIARIES",
       "updated_date": "2026-03-25T22:37:42.719Z",
-      "weeks_on_list": 340,
+      "weeks_on_list": 341,
       "isbns": [
         {
           "isbn10": "",
@@ -512,58 +512,58 @@
       ]
     },
     {
-      "age_group": "Ages 13 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/1419794108?tag=thenewyorktim-20",
+      "age_group": "Ages 12 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/0316599395?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Alex Aster",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781419794100.jpg",
-      "book_image_height": 438,
-      "book_image_width": 500,
+      "author": "Stephenie Meyer",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780316599399.jpg",
+      "book_image_height": 500,
+      "book_image_width": 333,
       "book_review_link": "",
-      "book_uri": "nyt://book/f72f62f2-8a04-5790-a51c-198d367818a2",
-      "contributor": "by Alex Aster",
+      "book_uri": "nyt://book/11d6d99f-d28d-5fbe-b3b0-30b8b9dc0c49",
+      "contributor": "by Stephenie Meyer",
       "contributor_note": "",
-      "created_date": "2026-12-16T14:29:59.182Z",
+      "created_date": "2026-10-14T17:13:55.31Z",
       "dagger": 0,
-      "description": "Every 100 years the island of Lightlark appears and a deadly competition called the Centennial takes place. (Ages 13 and up)",
+      "description": "Vampires and werewolves and their intrigues in high school. (Ages 12 and up)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781419794100",
-      "publisher": "Amulet",
+      "primary_isbn13": "9780316599399",
+      "publisher": "Little, Brown",
       "rank": 10,
-      "rank_last_week": 0,
+      "rank_last_week": 6,
       "sunday_review_link": "",
-      "title": "LIGHTLARK SAGA",
-      "updated_date": "2026-12-16T14:29:59.182Z",
-      "weeks_on_list": 49,
+      "title": "THE TWILIGHT SAGA",
+      "updated_date": "2026-10-14T17:13:55.31Z",
+      "weeks_on_list": 301,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781419794100"
+          "isbn13": "9780316599399"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1419794108?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0316599395?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781419794100?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780316599399?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781419794100&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcrowntide-alex-aster%2F1150726874%3Fean%3D9781419794100&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780316599399&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fnew-moon-stephenie-meyer%2F1148293660%3Fean%3D9780316599399&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCrowntide%2FAlex-Aster%2F9781419794100"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FNew-Moon-Deluxe-Collectors%2FStephenie-Meyer%2F9780316599399"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781419794100"
+          "url": "https://bookshop.org/a/3546/9780316599399"
         }
       ]
     }

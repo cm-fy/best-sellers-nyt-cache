@@ -5,64 +5,8 @@
   "normal_list_ends_at": 15,
   "updated": "WEEKLY",
   "list_id": 2,
-  "uri": "nyt://bestsellerslist/5c25037e-1efc-5038-886e-f39497f6cbf4",
+  "uri": "nyt://bestsellerslist/87361602-bf07-5f53-8146-fee03d2abc3e",
   "books": [
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Sylvester Stallone",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063443914.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "",
-      "book_uri": "nyt://book/30f91091-08a9-58e8-9bc8-242ba1755a17",
-      "contributor": "by Sylvester Stallone",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:18:45.124Z",
-      "dagger": 0,
-      "description": "The Hollywood icon describes the challenges he encountered during his childhood and the start of his career.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063443914",
-      "publisher": "Morrow",
-      "rank": 1,
-      "rank_last_week": 1,
-      "sunday_review_link": "",
-      "title": "THE STEPS",
-      "updated_date": "2026-10-07T18:18:45.124Z",
-      "weeks_on_list": 11,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780063443914"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063443914?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063443914&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-steps-sylvester-stallone%2F1148277546%3Fean%3D9780063443914&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSteps%2FSylvester-Stallone%2F9780063443914"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063443914"
-        }
-      ]
-    },
     {
       "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1982174242?tag=thenewyorktim-20",
@@ -84,12 +28,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781982174248",
       "publisher": "Avid Reader",
-      "rank": 2,
-      "rank_last_week": 7,
+      "rank": 1,
+      "rank_last_week": 2,
       "sunday_review_link": "",
       "title": "THIS VAST ENTERPRISE",
       "updated_date": "2026-04-29T16:56:34.247Z",
-      "weeks_on_list": 7,
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -140,12 +84,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781668008232",
       "publisher": "Simon & Schuster",
-      "rank": 3,
-      "rank_last_week": 2,
+      "rank": 2,
+      "rank_last_week": 3,
       "sunday_review_link": "",
       "title": "SECRETS",
       "updated_date": "2026-12-02T15:31:56.88Z",
-      "weeks_on_list": 3,
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
@@ -177,6 +121,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Sylvester Stallone",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063443914.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "",
+      "book_uri": "nyt://book/30f91091-08a9-58e8-9bc8-242ba1755a17",
+      "contributor": "by Sylvester Stallone",
+      "contributor_note": "",
+      "created_date": "2026-10-07T18:18:45.124Z",
+      "dagger": 0,
+      "description": "The Hollywood icon describes the challenges he encountered during his childhood and the start of his career.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780063443914",
+      "publisher": "Morrow",
+      "rank": 3,
+      "rank_last_week": 1,
+      "sunday_review_link": "",
+      "title": "THE STEPS",
+      "updated_date": "2026-10-07T18:18:45.124Z",
+      "weeks_on_list": 12,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780063443914"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0063443910?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780063443914?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063443914&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-steps-sylvester-stallone%2F1148277546%3Fean%3D9780063443914&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSteps%2FSylvester-Stallone%2F9780063443914"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780063443914"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0385548532?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -197,11 +197,11 @@
       "primary_isbn13": "9780385548533",
       "publisher": "Doubleday",
       "rank": 4,
-      "rank_last_week": 10,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "LONDON FALLING",
       "updated_date": "2026-04-15T21:36:09.161Z",
-      "weeks_on_list": 25,
+      "weeks_on_list": 26,
       "isbns": [
         {
           "isbn10": "",
@@ -233,6 +233,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1324131659?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Michael Lewis",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781324131656.jpg",
+      "book_image_height": 500,
+      "book_image_width": 327,
+      "book_review_link": "https://www.nytimes.com/2026/10/05/books/review/blockers-michael-lewis.html",
+      "book_uri": "nyt://book/7726beec-f187-5ebc-8cf9-cf5a50a3fb22",
+      "contributor": "by Michael Lewis",
+      "contributor_note": "",
+      "created_date": "2026-10-14T17:13:59.02Z",
+      "dagger": 0,
+      "description": "The author of “The Fifth Risk” tells the story of President Trump’s Department of Government Efficiency through the lens of six public servants.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781324131656",
+      "publisher": "Norton",
+      "rank": 5,
+      "rank_last_week": 15,
+      "sunday_review_link": "",
+      "title": "BLOCKERS",
+      "updated_date": "2026-10-14T17:13:59.02Z",
+      "weeks_on_list": 10,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781324131656"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1324131659?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781324131656?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781324131656&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fblockers-michael-lewis%2F1150303688%3Fean%3D9781324131656&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBlockers-Rebels-Deep-State%2FMichael-Lewis%2F9781324131656"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781324131656"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/059344454X?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -252,12 +308,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593444542",
       "publisher": "Crown",
-      "rank": 5,
-      "rank_last_week": 3,
+      "rank": 6,
+      "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "DEPARTMENT OF FATE",
       "updated_date": "2026-11-18T17:05:47.127Z",
-      "weeks_on_list": 5,
+      "weeks_on_list": 6,
       "isbns": [
         {
           "isbn10": "",
@@ -308,12 +364,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063490031",
       "publisher": "Morrow",
-      "rank": 6,
-      "rank_last_week": 0,
+      "rank": 7,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "UNITING THE STATES",
       "updated_date": "2026-10-28T18:18:35.314Z",
-      "weeks_on_list": 5,
+      "weeks_on_list": 6,
       "isbns": [
         {
           "isbn10": "",
@@ -364,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781538784723",
       "publisher": "Grand Central",
-      "rank": 7,
-      "rank_last_week": 4,
+      "rank": 8,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "IN THE SHADOW OF EIGHT",
       "updated_date": "2026-12-02T16:17:13.053Z",
-      "weeks_on_list": 9,
+      "weeks_on_list": 10,
       "isbns": [
         {
           "isbn10": "",
@@ -401,6 +457,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GSYJP51M?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Andy Cohen",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217090143.jpg",
+      "book_image_height": 500,
+      "book_image_width": 415,
+      "book_review_link": "",
+      "book_uri": "nyt://book/553baf48-d9eb-5f30-b9b3-82d3e0e61201",
+      "contributor": "by Andy Cohen",
+      "contributor_note": "",
+      "created_date": "2026-10-28T17:27:57.817Z",
+      "dagger": 0,
+      "description": "The Emmy Award–winning host shares recollections and photographs from reality TV over two decades.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217090143",
+      "publisher": "Andy Cohen",
+      "rank": 9,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "ANDY'S BRAVO SCRAPBOOK",
+      "updated_date": "2026-10-28T17:27:57.817Z",
+      "weeks_on_list": 4,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217090143"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0GSYJP51M?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798217090143?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217090143&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fandys-bravo-scrapbook-andy-cohen%2F1149929848%3Fean%3D9798217090143&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAndys-Bravo-Scrapbook%2FAndy-Cohen%2F9798217090143"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798217090143"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0063574195?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -420,12 +532,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063574199",
       "publisher": "Harper",
-      "rank": 8,
-      "rank_last_week": 11,
+      "rank": 10,
+      "rank_last_week": 8,
       "sunday_review_link": "",
       "title": "THE BOOK OF VALOR",
       "updated_date": "2026-11-18T17:05:47.529Z",
-      "weeks_on_list": 5,
+      "weeks_on_list": 6,
       "isbns": [
         {
           "isbn10": "",
@@ -457,230 +569,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "David Hume Kennerly",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780847877133.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/27aca559-e83d-536a-b581-ce0ae7d780e5",
-      "contributor": "by David Hume Kennerly",
-      "contributor_note": "",
-      "created_date": "2026-12-16T14:59:31.778Z",
-      "dagger": 0,
-      "description": "A collection of the Pulitzer Prize–winning photographer’s work over six decades.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780847877133",
-      "publisher": "Rizzoli",
-      "rank": 9,
-      "rank_last_week": 8,
-      "sunday_review_link": "",
-      "title": "IN THE ROOM",
-      "updated_date": "2026-12-16T14:59:31.778Z",
-      "weeks_on_list": 3,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780847877133"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0847877132?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://www.apple.com/apple-books/"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780847877133&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fin-the-room-david-hume-kennerly%2F1149753269%3Fean%3D9780847877133&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRoom%2FDavid-Hume-Kennerly%2F9780847877133"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780847877133"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1668095327?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Matthew Cole",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781668095324.jpg",
-      "book_image_height": 500,
-      "book_image_width": 331,
-      "book_review_link": "https://www.nytimes.com/2026/10/26/books/review/princes-and-thieves-matthew-cole.html",
-      "book_uri": "nyt://book/5324b646-67b7-5594-99fe-6fb3d1ec0f53",
-      "contributor": "by Matthew Cole",
-      "contributor_note": "",
-      "created_date": "2026-11-10T21:23:46.278Z",
-      "dagger": 0,
-      "description": "An account of the financial and political alliances between Jared Kushner, Erik Prince, Mohammed bin Zayed and Mohammed bin Salman.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781668095324",
-      "publisher": "Atria/One Signal",
-      "rank": 10,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "PRINCES AND THIEVES",
-      "updated_date": "2026-11-10T21:23:46.278Z",
-      "weeks_on_list": 3,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781668095324"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1668095327?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781668095324?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781668095324&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fprinces-and-thieves-matthew-cole%2F1151302703%3Fean%3D9781668095324&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FPrinces-Thieves%2FMatthew-Cole%2F9781668095324"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781668095324"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593655036?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Jonathan Haidt",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593655030.jpg",
-      "book_image_height": 0,
-      "book_image_width": 0,
-      "book_review_link": "",
-      "book_uri": "nyt://book/7557cf43-7888-5c15-8206-d3541cccd89b",
-      "contributor": "by Jonathan Haidt",
-      "contributor_note": "",
-      "created_date": "2026-03-04T23:40:23.53Z",
-      "dagger": 0,
-      "description": "A co-author of “The Coddling of the American Mind” looks at the mental health impacts that a phone-based life has on children.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780593655030",
-      "publisher": "Penguin Press",
-      "rank": 11,
-      "rank_last_week": 12,
-      "sunday_review_link": "",
-      "title": "THE ANXIOUS GENERATION",
-      "updated_date": "2026-03-04T23:40:23.53Z",
-      "weeks_on_list": 125,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780593655030"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593655036?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593655030?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593655030&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-anxious-generation-jonathan-haidt%2F1143532841%3Fean%3D9780593655030&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BANXIOUS%2BGENERATION%2FJonathan%2BHaidt%2F9780593655030"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593655030"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Charles Spencer",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217379743.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "",
-      "book_uri": "nyt://book/c262d874-79c3-5cad-bc05-39a2c97051b5",
-      "contributor": "by Charles Spencer",
-      "contributor_note": "",
-      "created_date": "2026-09-30T18:09:31.679Z",
-      "dagger": 0,
-      "description": "The ninth Earl Spencer shares personal stories about his sister, Diana, from childhood through her untimely death.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217379743",
-      "publisher": "Penguin Press",
-      "rank": 12,
-      "rank_last_week": 13,
-      "sunday_review_link": "",
-      "title": "SWAN SONG",
-      "updated_date": "2026-09-30T18:09:31.679Z",
-      "weeks_on_list": 11,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217379743"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217379743?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217379743&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fswan-song-charles-spencer%2F1151113422%3Fean%3D9798217379743&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSwan-Song-Diana-my-sister%2FCharles-Spencer%2F9798217379743"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217379743"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0525562230?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -700,12 +588,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780525562238",
       "publisher": "Viking",
-      "rank": 13,
-      "rank_last_week": 0,
+      "rank": 11,
+      "rank_last_week": 13,
       "sunday_review_link": "",
       "title": "THE RUSH",
       "updated_date": "2026-10-14T17:13:59.304Z",
-      "weeks_on_list": 3,
+      "weeks_on_list": 4,
       "isbns": [
         {
           "isbn10": "",
@@ -737,6 +625,118 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Charles Spencer",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217379743.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/c262d874-79c3-5cad-bc05-39a2c97051b5",
+      "contributor": "by Charles Spencer",
+      "contributor_note": "",
+      "created_date": "2026-09-30T18:09:31.679Z",
+      "dagger": 0,
+      "description": "The ninth Earl Spencer shares personal stories about his sister, Diana, from childhood through her untimely death.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217379743",
+      "publisher": "Penguin Press",
+      "rank": 12,
+      "rank_last_week": 12,
+      "sunday_review_link": "",
+      "title": "SWAN SONG",
+      "updated_date": "2026-09-30T18:09:31.679Z",
+      "weeks_on_list": 12,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217379743"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0GZ6YK1L6?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798217379743?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217379743&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fswan-song-charles-spencer%2F1151113422%3Fean%3D9798217379743&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSwan-Song-Diana-my-sister%2FCharles-Spencer%2F9798217379743"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798217379743"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1538781174?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Trisha Paytas",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781538781173.jpg",
+      "book_image_height": 500,
+      "book_image_width": 331,
+      "book_review_link": "",
+      "book_uri": "nyt://book/50764d0c-b4de-5e43-9832-85a50a17ee00",
+      "contributor": "by Trisha Paytas",
+      "contributor_note": "",
+      "created_date": "2026-11-18T17:05:47.261Z",
+      "dagger": 0,
+      "description": "The actress and social media influencer reveals how she navigated the highs and lows of her pursuit of fame.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781538781173",
+      "publisher": "Grand Central",
+      "rank": 13,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "CRYING ON THE KITCHEN FLOOR",
+      "updated_date": "2026-11-18T17:05:47.261Z",
+      "weeks_on_list": 5,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781538781173"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1538781174?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781538781173?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781538781173&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fcrying-on-the-kitchen-floor-trisha-paytas%2F1149747026%3Fean%3D9781538781173&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FCrying-Kitchen-Floor%2FTrisha-Paytas%2F9781538781173"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781538781173"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0316598488?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -757,11 +757,11 @@
       "primary_isbn13": "9780316598484",
       "publisher": "Little, Brown",
       "rank": 14,
-      "rank_last_week": 5,
+      "rank_last_week": 14,
       "sunday_review_link": "",
       "title": "PROMISE ME, AMERICA",
       "updated_date": "2026-11-25T16:39:27.548Z",
-      "weeks_on_list": 4,
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
@@ -793,57 +793,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1324131659?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0593655273?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Michael Lewis",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781324131656.jpg",
+      "author": "David Byrne",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593655276.jpg",
       "book_image_height": 500,
-      "book_image_width": 327,
-      "book_review_link": "https://www.nytimes.com/2026/10/05/books/review/blockers-michael-lewis.html",
-      "book_uri": "nyt://book/7726beec-f187-5ebc-8cf9-cf5a50a3fb22",
-      "contributor": "by Michael Lewis",
+      "book_image_width": 333,
+      "book_review_link": "https://www.nytimes.com/2026/10/07/books/review/sleeping-beauties-david-byrne.html",
+      "book_uri": "nyt://book/60819f66-c742-5bf6-9519-c1bd7def0f26",
+      "contributor": "by David Byrne",
       "contributor_note": "",
-      "created_date": "2026-10-14T17:13:59.02Z",
+      "created_date": "2026-10-14T17:13:59.874Z",
       "dagger": 0,
-      "description": "The author of “The Fifth Risk” tells the story of President Trump’s Department of Government Efficiency through the lens of six public servants.",
+      "description": "The co-founder of Talking Heads and multidisciplinary artist shares insights on how innovations get reawakened.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781324131656",
-      "publisher": "Norton",
+      "primary_isbn13": "9780593655276",
+      "publisher": "Penguin Press",
       "rank": 15,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "BLOCKERS",
-      "updated_date": "2026-10-14T17:13:59.02Z",
-      "weeks_on_list": 9,
+      "title": "SLEEPING BEAUTIES",
+      "updated_date": "2026-10-14T17:13:59.874Z",
+      "weeks_on_list": 3,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781324131656"
+          "isbn13": "9780593655276"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1324131659?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0593655273?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781324131656?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780593655276?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781324131656&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fblockers-michael-lewis%2F1150303688%3Fean%3D9781324131656&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593655276&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsleeping-beauties-david-byrne%2F1149916072%3Fean%3D9780593655276&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBlockers-Rebels-Deep-State%2FMichael-Lewis%2F9781324131656"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSleeping-Beauties%2FDavid-Byrne%2F9780593655276"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781324131656"
+          "url": "https://bookshop.org/a/3546/9780593655276"
         }
       ]
     }

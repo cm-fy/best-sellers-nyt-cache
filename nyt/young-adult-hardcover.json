@@ -5,64 +5,8 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 14,
-  "uri": "nyt://bestsellerslist/d13ca13f-5628-511e-bd91-207372f80431",
+  "uri": "nyt://bestsellerslist/dc346efd-035b-5417-91ab-d95f7bed91f7",
   "books": [
-    {
-      "age_group": "Ages 12 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/1665972084?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Neal Shusterman",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781665972086.jpg",
-      "book_image_height": 500,
-      "book_image_width": 330,
-      "book_review_link": "",
-      "book_uri": "nyt://book/07229d06-2f4d-5ab3-83c5-ce8d791a01cc",
-      "contributor": "by Neal Shusterman",
-      "contributor_note": "",
-      "created_date": "2026-12-09T15:10:23.946Z",
-      "dagger": 0,
-      "description": "In this prequel to \"Scythe,\" the complicated origins of the Thunderhead are revealed. (Ages 12 and up)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781665972086",
-      "publisher": "Simon & Schuster",
-      "rank": 1,
-      "rank_last_week": 1,
-      "sunday_review_link": "",
-      "title": "RISING THUNDER",
-      "updated_date": "2026-12-09T15:10:23.946Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781665972086"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1665972084?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781665972086?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781665972086&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Frising-thunder-neal-shusterman%2F1149525793%3Fean%3D9781665972086&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRising-Thunder%2FNeal-Shusterman%2F9781665972086"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781665972086"
-        }
-      ]
-    },
     {
       "age_group": "Ages 14 and up",
       "amazon_product_url": "https://www.amazon.com/dp/B0GPNMBRHV?tag=thenewyorktim-20",
@@ -76,7 +20,7 @@
       "book_uri": "nyt://book/1ebf0f35-08bc-59cd-a97b-3728cb21f80d",
       "contributor": "by Lynn Painter",
       "contributor_note": "",
-      "created_date": "2026-12-16T14:29:59.324Z",
+      "created_date": "2026-12-23T15:06:00.824Z",
       "dagger": 0,
       "description": "As a condition of a surprise inheritance, a small-town Nebraskan girl and her family move to New York City. (Ages 14 and up)",
       "first_chapter_link": "",
@@ -84,12 +28,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9798347100217",
       "publisher": "Simon & Schuster",
-      "rank": 2,
+      "rank": 1,
       "rank_last_week": 2,
       "sunday_review_link": "",
       "title": "TRUST FALL",
-      "updated_date": "2026-12-16T14:29:59.324Z",
-      "weeks_on_list": 11,
+      "updated_date": "2026-12-23T15:06:00.824Z",
+      "weeks_on_list": 12,
       "isbns": [
         {
           "isbn10": "",
@@ -140,12 +84,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780544824386",
       "publisher": "Clarion",
-      "rank": 3,
+      "rank": 2,
       "rank_last_week": 3,
       "sunday_review_link": "",
       "title": "THE WAY THINGS WORK: NEWLY REVISED EDITION",
       "updated_date": "2026-07-01T20:45:18.253Z",
-      "weeks_on_list": 23,
+      "weeks_on_list": 24,
       "isbns": [
         {
           "isbn10": "",
@@ -196,12 +140,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063462540",
       "publisher": "HarperCollins",
-      "rank": 4,
+      "rank": 3,
       "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "THE SIXTH FACTION",
       "updated_date": "2026-10-14T17:13:56.25Z",
-      "weeks_on_list": 10,
+      "weeks_on_list": 11,
       "isbns": [
         {
           "isbn10": "",
@@ -232,6 +176,62 @@
       ]
     },
     {
+      "age_group": "Ages 12 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/1665972084?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Neal Shusterman",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781665972086.jpg",
+      "book_image_height": 500,
+      "book_image_width": 330,
+      "book_review_link": "",
+      "book_uri": "nyt://book/07229d06-2f4d-5ab3-83c5-ce8d791a01cc",
+      "contributor": "by Neal Shusterman",
+      "contributor_note": "",
+      "created_date": "2026-12-09T15:10:23.946Z",
+      "dagger": 0,
+      "description": "In this prequel to \"Scythe,\" the complicated origins of the Thunderhead are revealed. (Ages 12 and up)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781665972086",
+      "publisher": "Simon & Schuster",
+      "rank": 4,
+      "rank_last_week": 1,
+      "sunday_review_link": "",
+      "title": "RISING THUNDER",
+      "updated_date": "2026-12-09T15:10:23.946Z",
+      "weeks_on_list": 3,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781665972086"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1665972084?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781665972086?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781665972086&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Frising-thunder-neal-shusterman%2F1149525793%3Fean%3D9781665972086&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FRising-Thunder%2FNeal-Shusterman%2F9781665972086"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781665972086"
+        }
+      ]
+    },
+    {
       "age_group": "Ages 14 and up",
       "amazon_product_url": "https://www.amazon.com/dp/0593903471?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -257,7 +257,7 @@
       "sunday_review_link": "",
       "title": "THE LAST KING OF FAERIE",
       "updated_date": "2026-11-10T21:23:43.648Z",
-      "weeks_on_list": 6,
+      "weeks_on_list": 7,
       "isbns": [
         {
           "isbn10": "",
@@ -309,11 +309,11 @@
       "primary_isbn13": "9780736447362",
       "publisher": "Random House/Disney",
       "rank": 6,
-      "rank_last_week": 7,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "WINGS OF REVERIE",
       "updated_date": "2026-09-16T18:02:43.834Z",
-      "weeks_on_list": 19,
+      "weeks_on_list": 20,
       "isbns": [
         {
           "isbn10": "",
@@ -365,11 +365,11 @@
       "primary_isbn13": "9781250376312",
       "publisher": "Feiwel & Friends",
       "rank": 7,
-      "rank_last_week": 8,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "SCORPION DEEP",
       "updated_date": "2026-11-25T16:39:25.163Z",
-      "weeks_on_list": 7,
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -401,62 +401,6 @@
     },
     {
       "age_group": "Ages 12 and up",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GTNKQHBH?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Half-Asleep Chris",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217308156.jpg",
-      "book_image_height": 500,
-      "book_image_width": 397,
-      "book_review_link": "",
-      "book_uri": "nyt://book/ffd6be53-84b9-5cd1-bf37-f45431e3aad9",
-      "contributor": "by Half-Asleep Chris",
-      "contributor_note": "",
-      "created_date": "2026-12-02T15:31:52.152Z",
-      "dagger": 0,
-      "description": "Fifty-plus arts and crafts projects that can be made from everyday materials. (Ages 12 and up)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217308156",
-      "publisher": "DK Children",
-      "rank": 8,
-      "rank_last_week": 0,
-      "sunday_review_link": "",
-      "title": "THE UNORDINARY BOOK OF IDEAS",
-      "updated_date": "2026-12-02T15:31:52.152Z",
-      "weeks_on_list": 2,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217308156"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GTNKQHBH?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217308156?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217308156&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-unordinary-book-of-ideas-half-asleep-chris%2F1152084113%3Fean%3D9798217308156&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FUnordinary-Book-Ideas%2FHalf-Asleep-Chris%2F9798217308156"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217308156"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 12 and up",
       "amazon_product_url": "https://www.amazon.com/dp/B0GJ3M4C4P?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -476,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9798217124183",
       "publisher": "Delacorte",
-      "rank": 9,
-      "rank_last_week": 10,
+      "rank": 8,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "OUR STRANGE DUET",
       "updated_date": "2026-09-09T18:10:32.228Z",
-      "weeks_on_list": 14,
+      "weeks_on_list": 15,
       "isbns": [
         {
           "isbn10": "",
@@ -532,12 +476,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781250438843",
       "publisher": "Feiwel & Friends",
-      "rank": 10,
-      "rank_last_week": 0,
+      "rank": 9,
+      "rank_last_week": 10,
       "sunday_review_link": "",
       "title": "HEARTLESS",
       "updated_date": "2026-12-02T16:30:18.98Z",
-      "weeks_on_list": 27,
+      "weeks_on_list": 28,
       "isbns": [
         {
           "isbn10": "",
@@ -564,6 +508,62 @@
         {
           "name": "Bookshop.org",
           "url": "https://bookshop.org/a/3546/9781250438843"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 14 and up",
+      "amazon_product_url": "https://www.amazon.com/dp/0063516489?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Kiera Azar",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063516489.jpg",
+      "book_image_height": 500,
+      "book_image_width": 332,
+      "book_review_link": "",
+      "book_uri": "nyt://book/e4850da4-02ce-5f3f-a362-01451b2022e2",
+      "contributor": "by Kiera Azar",
+      "contributor_note": "",
+      "created_date": "2026-11-10T21:23:43.943Z",
+      "dagger": 0,
+      "description": "In this sequel to “Thorn Season” Alissa navigates the political landscape of the kingdom of Ansora. (Ages 14 and up)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780063516489",
+      "publisher": "Storytide",
+      "rank": 10,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "SHARPEST COURT",
+      "updated_date": "2026-11-10T21:23:43.943Z",
+      "weeks_on_list": 5,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780063516489"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0063516489?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780063516489?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063516489&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsharpest-court-kiera-azar%2F1149373608%3Fean%3D9780063516489&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSharpest-Court-Deluxe-Limited%2FKiera-Azar%2F9780063516489"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780063516489"
         }
       ]
     }

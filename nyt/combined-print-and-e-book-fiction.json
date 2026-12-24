@@ -5,7 +5,7 @@
   "normal_list_ends_at": 15,
   "updated": "WEEKLY",
   "list_id": 704,
-  "uri": "nyt://bestsellerslist/cf9401af-aa05-58c6-b88e-d4a8ee32b795",
+  "uri": "nyt://bestsellerslist/e86a02ad-0e5c-58e5-9766-81d5dac366c7",
   "books": [
     {
       "age_group": "",
@@ -29,11 +29,11 @@
       "primary_isbn13": "9781668236512",
       "publisher": "Atria",
       "rank": 1,
-      "rank_last_week": 2,
+      "rank_last_week": 1,
       "sunday_review_link": "",
       "title": "THEO OF GOLDEN",
       "updated_date": "2026-03-04T23:40:20.88Z",
-      "weeks_on_list": 54,
+      "weeks_on_list": 55,
       "isbns": [
         {
           "isbn10": "",
@@ -85,11 +85,11 @@
       "primary_isbn13": "9780593820254",
       "publisher": "Ace",
       "rank": 2,
-      "rank_last_week": 3,
+      "rank_last_week": 2,
       "sunday_review_link": "",
       "title": "DUNGEON CRAWLER CARL",
       "updated_date": "2026-10-21T17:57:40.507Z",
-      "weeks_on_list": 49,
+      "weeks_on_list": 50,
       "isbns": [
         {
           "isbn10": "",
@@ -141,11 +141,11 @@
       "primary_isbn13": "9781954118812",
       "publisher": "Spiegel & Grau",
       "rank": 3,
-      "rank_last_week": 4,
+      "rank_last_week": 3,
       "sunday_review_link": "",
       "title": "THE CALAMITY CLUB",
       "updated_date": "2026-05-13T21:30:50.865Z",
-      "weeks_on_list": 32,
+      "weeks_on_list": 33,
       "isbns": [
         {
           "isbn10": "",
@@ -177,6 +177,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1250284546?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Sally Hepworth",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250284549.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/5f243b1b-9205-5936-bccb-e00e106cc594",
+      "contributor": "by Sally Hepworth",
+      "contributor_note": "",
+      "created_date": "2026-04-29T16:56:33.551Z",
+      "dagger": 0,
+      "description": "An elderly woman who was once Australia’s youngest convicted murderer tries to keep her previous life hidden.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250284549",
+      "publisher": "St. Martin's",
+      "rank": 4,
+      "rank_last_week": 6,
+      "sunday_review_link": "",
+      "title": "MAD MABEL",
+      "updated_date": "2026-04-29T16:56:33.551Z",
+      "weeks_on_list": 16,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250284549"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250284546?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250284549?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250284549&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fmad-mabel-sally-hepworth%2F1147243855%3Fean%3D9781250284549&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FMad-Mabel%2FSally-Hepworth%2F9781250284549"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250284549"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/B0GTD7TC9V?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -188,7 +244,7 @@
       "book_uri": "nyt://book/55e627aa-32a6-5959-82e5-a170e7bef459",
       "contributor": "by Andy Weir",
       "contributor_note": "",
-      "created_date": "2026-12-16T14:29:59.899Z",
+      "created_date": "2026-12-23T15:06:01.375Z",
       "dagger": 0,
       "description": "Ryland Grace awakes from a long sleep alone and far from home, and the fate of humanity rests on his shoulders; the basis of the movie.",
       "first_chapter_link": "",
@@ -196,12 +252,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9798217374274",
       "publisher": "Ballantine",
-      "rank": 4,
-      "rank_last_week": 1,
+      "rank": 5,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "PROJECT HAIL MARY",
-      "updated_date": "2026-12-16T14:29:59.899Z",
-      "weeks_on_list": 68,
+      "updated_date": "2026-12-23T15:06:01.375Z",
+      "weeks_on_list": 69,
       "isbns": [
         {
           "isbn10": "",
@@ -252,12 +308,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781639739134",
       "publisher": "Bloomsbury",
-      "rank": 5,
+      "rank": 6,
       "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "A COURT OF SPLINTERED HARMONY",
       "updated_date": "2026-11-04T19:00:06.185Z",
-      "weeks_on_list": 7,
+      "weeks_on_list": 8,
       "isbns": [
         {
           "isbn10": "",
@@ -289,62 +345,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1250284546?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Sally Hepworth",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250284549.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "",
-      "book_uri": "nyt://book/5f243b1b-9205-5936-bccb-e00e106cc594",
-      "contributor": "by Sally Hepworth",
-      "contributor_note": "",
-      "created_date": "2026-04-29T16:56:33.551Z",
-      "dagger": 0,
-      "description": "An elderly woman who was once Australia’s youngest convicted murderer tries to keep her previous life hidden.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781250284549",
-      "publisher": "St. Martin's",
-      "rank": 6,
-      "rank_last_week": 9,
-      "sunday_review_link": "",
-      "title": "MAD MABEL",
-      "updated_date": "2026-04-29T16:56:33.551Z",
-      "weeks_on_list": 15,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781250284549"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250284546?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250284549?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250284549&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fmad-mabel-sally-hepworth%2F1147243855%3Fean%3D9781250284549&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FMad-Mabel%2FSally-Hepworth%2F9781250284549"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250284549"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1668224631?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -365,11 +365,11 @@
       "primary_isbn13": "9781668224632",
       "publisher": "Scribner",
       "rank": 7,
-      "rank_last_week": 8,
+      "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "WHALE HARBOR",
       "updated_date": "2026-11-18T17:05:42.52Z",
-      "weeks_on_list": 4,
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
@@ -401,62 +401,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0385550545?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "John Grisham",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780385550543.jpg",
-      "book_image_height": 500,
-      "book_image_width": 329,
-      "book_review_link": "",
-      "book_uri": "nyt://book/a7ee5364-063d-5297-8677-b6076b2f0562",
-      "contributor": "by John Grisham",
-      "contributor_note": "",
-      "created_date": "2026-10-07T18:18:44.279Z",
-      "dagger": 0,
-      "description": "When a couple is kidnapped during a honeymoon trip in the French countryside, a young lawyer is used as part of a C.I.A. operation.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780385550543",
-      "publisher": "Doubleday",
-      "rank": 8,
-      "rank_last_week": 7,
-      "sunday_review_link": "",
-      "title": "THE FRENCH ILLUSION",
-      "updated_date": "2026-10-07T18:18:44.279Z",
-      "weeks_on_list": 11,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780385550543"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0385550545?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780385550543?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780385550543&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-french-illusion-john-grisham%2F1149667428%3Fean%3D9780385550543&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFrench-Illusion%2FJohn-Grisham%2F9780385550543"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780385550543"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/034553980X?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -476,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780345539809",
       "publisher": "Del Rey",
-      "rank": 9,
-      "rank_last_week": 10,
+      "rank": 8,
+      "rank_last_week": 9,
       "sunday_review_link": "",
       "title": "RED RISING",
       "updated_date": "2026-07-08T17:19:39.242Z",
-      "weeks_on_list": 4,
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
@@ -513,57 +457,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1250462657?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0385550545?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Brandon Sanderson",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250462657.jpg",
+      "author": "John Grisham",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780385550543.jpg",
       "book_image_height": 500,
       "book_image_width": 329,
       "book_review_link": "",
-      "book_uri": "nyt://book/383cd7c2-b443-590a-a96e-a616aa2446ec",
-      "contributor": "by Brandon Sanderson",
+      "book_uri": "nyt://book/a7ee5364-063d-5297-8677-b6076b2f0562",
+      "contributor": "by John Grisham",
       "contributor_note": "",
-      "created_date": "2026-12-16T14:30:00.028Z",
+      "created_date": "2026-10-07T18:18:44.279Z",
       "dagger": 0,
-      "description": "An orphaned foundling named December learns of an oncoming plague and embarks on a difficult journey to warn the king’s court.",
+      "description": "When a couple is kidnapped during a honeymoon trip in the French countryside, a young lawyer is used as part of a C.I.A. operation.",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781250462657",
-      "publisher": "Tor",
-      "rank": 10,
-      "rank_last_week": 0,
+      "primary_isbn13": "9780385550543",
+      "publisher": "Doubleday",
+      "rank": 9,
+      "rank_last_week": 8,
       "sunday_review_link": "",
-      "title": "THE FIRES OF DECEMBER",
-      "updated_date": "2026-12-16T14:30:00.028Z",
-      "weeks_on_list": 1,
+      "title": "THE FRENCH ILLUSION",
+      "updated_date": "2026-10-07T18:18:44.279Z",
+      "weeks_on_list": 12,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781250462657"
+          "isbn13": "9780385550543"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1250462657?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0385550545?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250462657?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780385550543?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250462657&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-fires-of-december-brandon-sanderson%2F1151190891%3Fean%3D9781250462657&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780385550543&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-french-illusion-john-grisham%2F1149667428%3Fean%3D9780385550543&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFires-December%2FBrandon-Sanderson%2F9781250462657"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FFrench-Illusion%2FJohn-Grisham%2F9780385550543"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250462657"
+          "url": "https://bookshop.org/a/3546/9780385550543"
         }
       ]
     },
@@ -588,12 +532,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780063511637",
       "publisher": "Harper",
-      "rank": 11,
-      "rank_last_week": 14,
+      "rank": 10,
+      "rank_last_week": 11,
       "sunday_review_link": "",
       "title": "WHISTLER",
       "updated_date": "2026-06-10T21:51:30.058Z",
-      "weeks_on_list": 21,
+      "weeks_on_list": 22,
       "isbns": [
         {
           "isbn10": "",
@@ -625,62 +569,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "http://www.amazon.com/The-Nightingale-Kristin-Hannah/dp/0312577222?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Kristin Hannah",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781250080400.jpg",
-      "book_image_height": 195,
-      "book_image_width": 128,
-      "book_review_link": "",
-      "book_uri": "nyt://book/8a85f33a-5d68-560b-9eb4-6979ba3331bc",
-      "contributor": "by Kristin Hannah",
-      "contributor_note": "",
-      "created_date": "2026-11-25T16:39:27.382Z",
-      "dagger": 0,
-      "description": "Two sisters are separated in World War II France: one in the countryside, the other in Paris.",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781250080400",
-      "publisher": "St. Martin's Griffin",
-      "rank": 12,
-      "rank_last_week": 11,
-      "sunday_review_link": "",
-      "title": "THE NIGHTINGALE",
-      "updated_date": "2026-11-25T16:39:27.382Z",
-      "weeks_on_list": 92,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781250080400"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "http://www.amazon.com/The-Nightingale-Kristin-Hannah/dp/0312577222?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781250080400?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250080400&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-nightingale-kristin-hannah%2F1119169484%3Fean%3D9781250080400&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BNIGHTINGALE%2FKristin%2BHannah%2F9781250080400"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781250080400"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0385550340?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -700,12 +588,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780385550345",
       "publisher": "Doubleday",
-      "rank": 13,
-      "rank_last_week": 0,
+      "rank": 11,
+      "rank_last_week": 13,
       "sunday_review_link": "",
       "title": "THE PIRATE QUEEN",
       "updated_date": "2026-09-16T18:02:46.037Z",
-      "weeks_on_list": 4,
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
@@ -737,6 +625,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "http://www.amazon.com/The-Nightingale-Kristin-Hannah/dp/0312577222?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Kristin Hannah",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250080400.jpg",
+      "book_image_height": 195,
+      "book_image_width": 128,
+      "book_review_link": "",
+      "book_uri": "nyt://book/8a85f33a-5d68-560b-9eb4-6979ba3331bc",
+      "contributor": "by Kristin Hannah",
+      "contributor_note": "",
+      "created_date": "2026-11-25T16:39:27.382Z",
+      "dagger": 0,
+      "description": "Two sisters are separated in World War II France: one in the countryside, the other in Paris.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250080400",
+      "publisher": "St. Martin's Griffin",
+      "rank": 12,
+      "rank_last_week": 12,
+      "sunday_review_link": "",
+      "title": "THE NIGHTINGALE",
+      "updated_date": "2026-11-25T16:39:27.382Z",
+      "weeks_on_list": 93,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250080400"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "http://www.amazon.com/The-Nightingale-Kristin-Hannah/dp/0312577222?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250080400?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250080400&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-nightingale-kristin-hannah%2F1119169484%3Fean%3D9781250080400&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FTHE%2BNIGHTINGALE%2FKristin%2BHannah%2F9781250080400"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250080400"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/0593820274?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -756,12 +700,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593820278",
       "publisher": "Ace",
-      "rank": 14,
-      "rank_last_week": 12,
+      "rank": 13,
+      "rank_last_week": 14,
       "sunday_review_link": "",
       "title": "CARL'S DOOMSDAY SCENARIO",
       "updated_date": "2026-08-12T18:23:45.637Z",
-      "weeks_on_list": 10,
+      "weeks_on_list": 11,
       "isbns": [
         {
           "isbn10": "",
@@ -812,12 +756,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780593804216",
       "publisher": "Knopf",
-      "rank": 15,
-      "rank_last_week": 13,
+      "rank": 14,
+      "rank_last_week": 15,
       "sunday_review_link": "",
       "title": "YESTERYEAR",
       "updated_date": "2026-04-16T20:39:40.59Z",
-      "weeks_on_list": 30,
+      "weeks_on_list": 31,
       "isbns": [
         {
           "isbn10": "",
@@ -844,6 +788,62 @@
         {
           "name": "Bookshop.org",
           "url": "https://bookshop.org/a/3546/9780593804216"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1682818098?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Rebecca Yarros",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781682818091.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/3d0ddb68-415c-528a-b63e-d05f19c03573",
+      "contributor": "by Rebecca Yarros",
+      "contributor_note": "",
+      "created_date": "2026-11-18T17:17:54.585Z",
+      "dagger": 0,
+      "description": "Thirteen short stories, set in the Empyrean world, in which cadets compete to earn the bond of a dragon.",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781682818091",
+      "publisher": "Red Tower",
+      "rank": 15,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "THRESHING DAY",
+      "updated_date": "2026-11-18T17:17:54.585Z",
+      "weeks_on_list": 10,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781682818091"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1682818098?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781682818527?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781682818091&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthreshing-day-rebecca-yarros%2F1150799611%3Fean%3D9781682818091&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FThreshing-Day-Standard%2FRebecca-Yarros%2F9781682818091"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781682818091"
         }
       ]
     }

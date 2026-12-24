@@ -5,64 +5,8 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 24,
-  "uri": "nyt://bestsellerslist/33381861-a7a7-5c9d-af00-ea02190978ed",
+  "uri": "nyt://bestsellerslist/7eedb94d-0ea8-50c5-96b4-7b5e5d534168",
   "books": [
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593234170?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Ina Garten",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593234174.jpg",
-      "book_image_height": 500,
-      "book_image_width": 381,
-      "book_review_link": "",
-      "book_uri": "nyt://book/48b8ec97-110c-57dc-8e69-6389607bfbb0",
-      "contributor": "by Ina Garten",
-      "contributor_note": "",
-      "created_date": "2026-10-28T17:27:55.954Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780593234174",
-      "publisher": "Clarkson Potter",
-      "rank": 1,
-      "rank_last_week": 2,
-      "sunday_review_link": "",
-      "title": "SIMPLY INA",
-      "updated_date": "2026-10-28T17:27:55.954Z",
-      "weeks_on_list": 8,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780593234174"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593234170?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593234174?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593234174&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsimply-ina-ina-garten%2F1149724863%3Fean%3D9780593234174&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSimply-Ina%2FIna-Garten%2F9780593234174"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593234174"
-        }
-      ]
-    },
     {
       "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1452179611?tag=thenewyorktim-20",
@@ -84,12 +28,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781452179612",
       "publisher": "Chronicle",
-      "rank": 2,
-      "rank_last_week": 5,
+      "rank": 1,
+      "rank_last_week": 2,
       "sunday_review_link": "",
       "title": "FROM CROOK TO COOK",
       "updated_date": "2026-12-02T15:31:53.749Z",
-      "weeks_on_list": 15,
+      "weeks_on_list": 16,
       "isbns": [
         {
           "isbn10": "",
@@ -121,6 +65,62 @@
     },
     {
       "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/0593234170?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Ina Garten",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780593234174.jpg",
+      "book_image_height": 500,
+      "book_image_width": 381,
+      "book_review_link": "",
+      "book_uri": "nyt://book/48b8ec97-110c-57dc-8e69-6389607bfbb0",
+      "contributor": "by Ina Garten",
+      "contributor_note": "",
+      "created_date": "2026-10-28T17:27:55.954Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9780593234174",
+      "publisher": "Clarkson Potter",
+      "rank": 2,
+      "rank_last_week": 1,
+      "sunday_review_link": "",
+      "title": "SIMPLY INA",
+      "updated_date": "2026-10-28T17:27:55.954Z",
+      "weeks_on_list": 9,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9780593234174"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/0593234170?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9780593234174?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593234174&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsimply-ina-ina-garten%2F1149724863%3Fean%3D9780593234174&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSimply-Ina%2FIna-Garten%2F9780593234174"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9780593234174"
+        }
+      ]
+    },
+    {
+      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1400356822?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -141,11 +141,11 @@
       "primary_isbn13": "9781400356829",
       "publisher": "Thomas Nelson",
       "rank": 3,
-      "rank_last_week": 4,
+      "rank_last_week": 3,
       "sunday_review_link": "",
       "title": "CONTEND",
       "updated_date": "2026-11-04T20:08:31.959Z",
-      "weeks_on_list": 9,
+      "weeks_on_list": 10,
       "isbns": [
         {
           "isbn10": "",
@@ -177,118 +177,6 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Tini Younger",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217035410.jpg",
-      "book_image_height": 500,
-      "book_image_width": 423,
-      "book_review_link": "",
-      "book_uri": "nyt://book/d0e3e9ce-cce6-5143-b9ab-63e5e08e4d6d",
-      "contributor": "by Tini Younger",
-      "contributor_note": "",
-      "created_date": "2026-11-10T21:23:44.707Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217035410",
-      "publisher": "Clarkson Potter",
-      "rank": 4,
-      "rank_last_week": 6,
-      "sunday_review_link": "",
-      "title": "TODAY WE ARE COOKING...",
-      "updated_date": "2026-11-10T21:23:44.707Z",
-      "weeks_on_list": 6,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217035410"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217035410?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217035410&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ftoday-we-are-cooking-tini-younger%2F1149321465%3Fean%3D9798217035410&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FToday-We-Cooking%2FTini-Younger%2F9798217035410"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217035410"
-        }
-      ]
-    },
-    {
-      "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Marc Siegel",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780063587243.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/8923ec60-75cd-5bb4-9e90-6e2b9e9c0ad5",
-      "contributor": "by Marc Siegel",
-      "contributor_note": "",
-      "created_date": "2026-11-25T16:54:51.588Z",
-      "dagger": 0,
-      "description": "",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9780063587243",
-      "publisher": "Fox News",
-      "rank": 5,
-      "rank_last_week": 8,
-      "sunday_review_link": "",
-      "title": "THE ANGELS AMONG US",
-      "updated_date": "2026-11-25T16:54:51.588Z",
-      "weeks_on_list": 4,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9780063587243"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780063587250?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063587243&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-angels-among-us-dr-marc-siegel%2F1151361198%3Fean%3D9780063587243&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAngels-Among-Us%2FMarc-Siegel%2F9780063587243"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780063587243"
-        }
-      ]
-    },
-    {
-      "age_group": "",
       "amazon_product_url": "https://www.amazon.com/dp/1401971369?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
@@ -308,12 +196,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781401971366",
       "publisher": "Hay House",
-      "rank": 6,
-      "rank_last_week": 3,
+      "rank": 4,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "THE LET THEM THEORY",
       "updated_date": "2026-10-22T19:42:06.651Z",
-      "weeks_on_list": 103,
+      "weeks_on_list": 104,
       "isbns": [
         {
           "isbn10": "",
@@ -364,12 +252,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9780735211292",
       "publisher": "Avery",
-      "rank": 7,
+      "rank": 5,
       "rank_last_week": 7,
       "sunday_review_link": "",
       "title": "ATOMIC HABITS",
       "updated_date": "2026-10-21T18:00:43.614Z",
-      "weeks_on_list": 367,
+      "weeks_on_list": 368,
       "isbns": [
         {
           "isbn10": "",
@@ -401,57 +289,169 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/1401966594?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Esther and Jerry Hicks",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781401966591.jpg",
-      "book_image_height": 500,
-      "book_image_width": 334,
+      "author": "Marc Siegel",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9780063587243.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
       "book_review_link": "",
-      "book_uri": "nyt://book/69d7e027-2f06-50ab-b6ae-2bf4ead12c50",
-      "contributor": "by Esther and Jerry Hicks",
+      "book_uri": "nyt://book/8923ec60-75cd-5bb4-9e90-6e2b9e9c0ad5",
+      "contributor": "by Marc Siegel",
       "contributor_note": "",
-      "created_date": "2026-12-16T14:29:59.766Z",
-      "dagger": 1,
+      "created_date": "2026-11-25T16:54:51.588Z",
+      "dagger": 0,
       "description": "",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781401966591",
-      "publisher": "Hay House",
-      "rank": 8,
-      "rank_last_week": 0,
+      "primary_isbn13": "9780063587243",
+      "publisher": "Fox News",
+      "rank": 6,
+      "rank_last_week": 5,
       "sunday_review_link": "",
-      "title": "THE ART OF ALLOWING",
-      "updated_date": "2026-12-16T14:29:59.766Z",
-      "weeks_on_list": 1,
+      "title": "THE ANGELS AMONG US",
+      "updated_date": "2026-11-25T16:54:51.588Z",
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781401966591"
+          "isbn13": "9780063587243"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1401966594?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/0063587246?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781401966591?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9780063587250?at=10lIEQ"
         },
         {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781401966591&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-art-of-allowing-esther-hicks%2F1151218785%3Fean%3D9781401966591&intsrc=APIG_15890"
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780063587243&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-angels-among-us-dr-marc-siegel%2F1151361198%3Fean%3D9780063587243&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FArt-Allowing%2FEsther-Hicks%2F9781401966591"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAngels-Among-Us%2FMarc-Siegel%2F9780063587243"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781401966591"
+          "url": "https://bookshop.org/a/3546/9780063587243"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Tini Younger",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217035410.jpg",
+      "book_image_height": 500,
+      "book_image_width": 423,
+      "book_review_link": "",
+      "book_uri": "nyt://book/d0e3e9ce-cce6-5143-b9ab-63e5e08e4d6d",
+      "contributor": "by Tini Younger",
+      "contributor_note": "",
+      "created_date": "2026-11-10T21:23:44.707Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9798217035410",
+      "publisher": "Clarkson Potter",
+      "rank": 7,
+      "rank_last_week": 4,
+      "sunday_review_link": "",
+      "title": "TODAY WE ARE COOKING...",
+      "updated_date": "2026-11-10T21:23:44.707Z",
+      "weeks_on_list": 7,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9798217035410"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/B0GK74W9YM?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9798217035410?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217035410&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Ftoday-we-are-cooking-tini-younger%2F1149321465%3Fean%3D9798217035410&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FToday-We-Cooking%2FTini-Younger%2F9798217035410"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9798217035410"
+        }
+      ]
+    },
+    {
+      "age_group": "",
+      "amazon_product_url": "https://www.amazon.com/dp/1250385806?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Michael Greger",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781250385802.jpg",
+      "book_image_height": 500,
+      "book_image_width": 329,
+      "book_review_link": "",
+      "book_uri": "nyt://book/1289139e-e382-50a3-9d52-8d266678166a",
+      "contributor": "by Michael Greger",
+      "contributor_note": "",
+      "created_date": "2026-12-23T15:06:01.102Z",
+      "dagger": 0,
+      "description": "",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781250385802",
+      "publisher": "Flatiron",
+      "rank": 8,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "HOW NOT TO HURT",
+      "updated_date": "2026-12-23T15:06:01.102Z",
+      "weeks_on_list": 1,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781250385802"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1250385806?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781250385802?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781250385802&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-not-to-hurt-michael-greger-md-faclm%2F1149484006%3Fean%3D9781250385802&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHow-Not-Hurt%2FMichael-Greger%2F9781250385802"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781250385802"
         }
       ]
     },
@@ -481,7 +481,7 @@
       "sunday_review_link": "",
       "title": "PROTOCOLS",
       "updated_date": "2026-09-23T18:21:02.85Z",
-      "weeks_on_list": 12,
+      "weeks_on_list": 13,
       "isbns": [
         {
           "isbn10": "",
@@ -513,57 +513,57 @@
     },
     {
       "age_group": "",
-      "amazon_product_url": "https://www.amazon.com/dp/0593418573?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/dp/B0HJC1XLCV?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Will Guidara",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9780593418574.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
+      "author": "Tony Robbins and Dean Graziosi",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798318618673.jpg",
+      "book_image_height": 500,
+      "book_image_width": 340,
       "book_review_link": "",
-      "book_uri": "nyt://book/bc1ec950-e54a-57a5-a404-c9007374b508",
-      "contributor": "by Will Guidara",
+      "book_uri": "nyt://book/353112dc-f943-5056-bc44-e5020ea02b01",
+      "contributor": "by Tony Robbins and Dean Graziosi",
       "contributor_note": "",
-      "created_date": "2026-08-12T19:01:59.045Z",
+      "created_date": "2026-12-23T15:06:01.239Z",
       "dagger": 1,
       "description": "",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9780593418574",
-      "publisher": "Optimism",
+      "primary_isbn13": "9798318618673",
+      "publisher": "Hay House",
       "rank": 10,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "UNREASONABLE HOSPITALITY",
-      "updated_date": "2026-08-12T19:01:59.045Z",
-      "weeks_on_list": 53,
+      "title": "THE AI ADVANTAGE",
+      "updated_date": "2026-12-23T15:06:01.239Z",
+      "weeks_on_list": 1,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9780593418574"
+          "isbn13": "9798318618673"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/0593418573?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0HJC1XLCV?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9780593418574?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798318618673?at=10lIEQ"
         },
         {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9780593418574&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Funreasonable-hospitality-will-guidara%2F1140825098%3Fean%3D9780593418574&intsrc=APIG_15890"
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798318618673&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-ai-advantage-tony-robbins%2F1151300750%3Fean%3D9798318618673&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FUNREASONABLE%2BHOSPITALITY%2FWill%2BGuidara%2F9780593418574"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FAI-Advantage%2FTony-Robbins%2F9798318618673"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9780593418574"
+          "url": "https://bookshop.org/a/3546/9798318618673"
         }
       ]
     }

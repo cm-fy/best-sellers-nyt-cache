@@ -5,176 +5,8 @@
   "normal_list_ends_at": 10,
   "updated": "WEEKLY",
   "list_id": 7,
-  "uri": "nyt://bestsellerslist/d8daed4e-9598-5b1f-ba31-c1f71fd5bef7",
+  "uri": "nyt://bestsellerslist/43711542-e031-51a8-b81a-daf4bb9e4125",
   "books": [
-    {
-      "age_group": "Ages 3 to 6",
-      "amazon_product_url": "https://www.amazon.com/dp/1492646318?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Adam Wallace",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781492646310.jpg",
-      "book_image_height": 500,
-      "book_image_width": 500,
-      "book_review_link": "",
-      "book_uri": "nyt://book/aa4ad7f4-f27f-54ef-897f-0da3069855d6",
-      "contributor": "by Adam Wallace. Illustrated by Andy Elkerton",
-      "contributor_note": "Illustrated by Andy Elkerton",
-      "created_date": "2026-12-02T15:31:51.099Z",
-      "dagger": 0,
-      "description": "A tiny narrator dodges traps while making the Christmas rounds. (Ages 3 to 6)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781492646310",
-      "publisher": "Sourcebooks Jabberwocky",
-      "rank": 1,
-      "rank_last_week": 2,
-      "sunday_review_link": "",
-      "title": "HOW TO CATCH AN ELF",
-      "updated_date": "2026-12-02T15:31:51.099Z",
-      "weeks_on_list": 56,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781492646310"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1492646318?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781492646310?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781492646310&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-an-elf-adam-wallace%2F1123725837%3Fean%3D9781492646310&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHow-Catch-Elf%2FAdam-Wallace%2F9781492646310"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781492646310"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 4 to 10",
-      "amazon_product_url": "https://www.amazon.com/dp/1728236207?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Adam Wallace",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781728236209.jpg",
-      "book_image_height": 500,
-      "book_image_width": 500,
-      "book_review_link": "",
-      "book_uri": "nyt://book/447404af-62dd-561f-ae15-582ee5f474d7",
-      "contributor": "by Adam Wallace. Illustrated by Andy Elkerton",
-      "contributor_note": "Illustrated by Andy Elkerton",
-      "created_date": "2026-12-09T15:10:23.085Z",
-      "dagger": 0,
-      "description": "Kids build a snowman that comes to life! (Ages 4 to 10)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781728236209",
-      "publisher": "Sourcebooks Wonderland",
-      "rank": 2,
-      "rank_last_week": 8,
-      "sunday_review_link": "",
-      "title": "HOW TO CATCH A SNOWMAN",
-      "updated_date": "2026-12-09T15:10:23.085Z",
-      "weeks_on_list": 10,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781728236209"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1728236207?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781728236209?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781728236209&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-a-snowman-adam-wallace%2F1128554864%3Fean%3D9781728236209&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHOW%2BTO%2BCATCH%2BA%2BSNOWMAN%2FAdam%2BWallace.%2F9781728236209"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781728236209"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 3 to 5",
-      "amazon_product_url": "https://www.amazon.com/dp/1454952776?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Mo Willems",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781454952770.jpg",
-      "book_image_height": 500,
-      "book_image_width": 500,
-      "book_review_link": "",
-      "book_uri": "nyt://book/a1f68c4a-abb8-5a3a-a404-1fcbfbc36187",
-      "contributor": "by Mo Willems",
-      "contributor_note": "",
-      "created_date": "2026-11-10T21:23:42.739Z",
-      "dagger": 0,
-      "description": "The pigeon has his sights set on driving Santa's sleigh. (Ages 3 to 5)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781454952770",
-      "publisher": "Union Square Kids",
-      "rank": 3,
-      "rank_last_week": 5,
-      "sunday_review_link": "",
-      "title": "DON'T LET THE PIGEON DRIVE THE SLEIGH!",
-      "updated_date": "2026-11-10T21:23:42.739Z",
-      "weeks_on_list": 37,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781454952770"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1454952776?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781454952770?at=10lIEQ"
-        },
-        {
-          "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781454952770&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdont-let-the-pigeon-drive-the-sleigh-mo-willems%2F1143204428%3Fean%3D9781454952770&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDON%2527T%2BLET%2BTHE%2BPIGEON%2BDRIVE%2BTHE%2BSLEIGH%2521%2FMo%2BWillems%2F9781454952770"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781454952770"
-        }
-      ]
-    },
     {
       "age_group": "Ages 3 to 7",
       "amazon_product_url": "https://www.amazon.com/dp/B0FR88W56X?tag=thenewyorktim-20",
@@ -196,12 +28,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9798217223138",
       "publisher": "Random House",
-      "rank": 4,
-      "rank_last_week": 10,
+      "rank": 1,
+      "rank_last_week": 4,
       "sunday_review_link": "",
       "title": "IS THIS A PLUM?",
       "updated_date": "2026-11-25T16:39:24.316Z",
-      "weeks_on_list": 4,
+      "weeks_on_list": 5,
       "isbns": [
         {
           "isbn10": "",
@@ -232,6 +64,230 @@
       ]
     },
     {
+      "age_group": "Ages 3 to 5",
+      "amazon_product_url": "https://www.amazon.com/dp/1454952776?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Mo Willems",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781454952770.jpg",
+      "book_image_height": 500,
+      "book_image_width": 500,
+      "book_review_link": "",
+      "book_uri": "nyt://book/a1f68c4a-abb8-5a3a-a404-1fcbfbc36187",
+      "contributor": "by Mo Willems",
+      "contributor_note": "",
+      "created_date": "2026-11-10T21:23:42.739Z",
+      "dagger": 0,
+      "description": "The pigeon has his sights set on driving Santa's sleigh. (Ages 3 to 5)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781454952770",
+      "publisher": "Union Square Kids",
+      "rank": 2,
+      "rank_last_week": 3,
+      "sunday_review_link": "",
+      "title": "DON'T LET THE PIGEON DRIVE THE SLEIGH!",
+      "updated_date": "2026-11-10T21:23:42.739Z",
+      "weeks_on_list": 38,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781454952770"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1454952776?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781454952770?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781454952770&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdont-let-the-pigeon-drive-the-sleigh-mo-willems%2F1143204428%3Fean%3D9781454952770&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDON%2527T%2BLET%2BTHE%2BPIGEON%2BDRIVE%2BTHE%2BSLEIGH%2521%2FMo%2BWillems%2F9781454952770"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781454952770"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 3 to 6",
+      "amazon_product_url": "https://www.amazon.com/dp/1510704841?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Sally Hopgood",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781510704848.jpg",
+      "book_image_height": 400,
+      "book_image_width": 312,
+      "book_review_link": "",
+      "book_uri": "nyt://book/09e2bb62-b598-56cb-8dfe-d267fb8e3ede",
+      "contributor": "by Sally Hopgood. Illustrated by Emma Levey",
+      "contributor_note": "Illustrated by Emma Levey",
+      "created_date": "2026-05-27T22:36:37.131Z",
+      "dagger": 0,
+      "description": "A departing tortoise says goodbye to all his animal friends. (Ages 3 to 6)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781510704848",
+      "publisher": "Sky Pony",
+      "rank": 3,
+      "rank_last_week": 0,
+      "sunday_review_link": "",
+      "title": "SEE YOU LATER, ALLIGATOR!",
+      "updated_date": "2026-05-27T22:36:37.131Z",
+      "weeks_on_list": 48,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781510704848"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1510704841?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781510704855?at=10lIEQ"
+        },
+        {
+          "name": "Barnes and Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781510704848&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fsee-you-later-alligator-sally-hopgood%2F1123362706%3Fean%3D9781510704848&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FSEE%2BYOU%2BLATER%252C%2BALLIGATOR%2521%2FSally%2BHopgood.%2F9781510704848"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781510704848"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 4 to 10",
+      "amazon_product_url": "https://www.amazon.com/dp/1728236207?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Adam Wallace",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781728236209.jpg",
+      "book_image_height": 500,
+      "book_image_width": 500,
+      "book_review_link": "",
+      "book_uri": "nyt://book/447404af-62dd-561f-ae15-582ee5f474d7",
+      "contributor": "by Adam Wallace. Illustrated by Andy Elkerton",
+      "contributor_note": "Illustrated by Andy Elkerton",
+      "created_date": "2026-12-09T15:10:23.085Z",
+      "dagger": 0,
+      "description": "Kids build a snowman that comes to life! (Ages 4 to 10)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781728236209",
+      "publisher": "Sourcebooks Wonderland",
+      "rank": 4,
+      "rank_last_week": 2,
+      "sunday_review_link": "",
+      "title": "HOW TO CATCH A SNOWMAN",
+      "updated_date": "2026-12-09T15:10:23.085Z",
+      "weeks_on_list": 11,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781728236209"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1728236207?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781728236209?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781728236209&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-a-snowman-adam-wallace%2F1128554864%3Fean%3D9781728236209&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHOW%2BTO%2BCATCH%2BA%2BSNOWMAN%2FAdam%2BWallace.%2F9781728236209"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781728236209"
+        }
+      ]
+    },
+    {
+      "age_group": "Ages 4 to 10",
+      "amazon_product_url": "https://www.amazon.com/dp/1728274273?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Alice Walstead",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781728274270.jpg",
+      "book_image_height": 500,
+      "book_image_width": 500,
+      "book_review_link": "",
+      "book_uri": "nyt://book/d9013a2f-5ef7-5f3f-bb38-2d401fca2add",
+      "contributor": "by Alice Walstead. Illustrated by Andy Elkerton",
+      "contributor_note": "Illustrated by Andy Elkerton",
+      "created_date": "2026-06-08T16:03:46.948Z",
+      "dagger": 0,
+      "description": "The How to Catch Kids attempt to snare Santa Claus. (Ages 4 to 10)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781728274270",
+      "publisher": "Sourcebooks Wonderland",
+      "rank": 5,
+      "rank_last_week": 8,
+      "sunday_review_link": "",
+      "title": "HOW TO CATCH SANTA CLAUS",
+      "updated_date": "2026-06-08T16:03:46.948Z",
+      "weeks_on_list": 25,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781728274270"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1728274273?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781728274270?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781728274270&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-santa-claus-alice-walstead%2F1142781707%3Fean%3D9781728274270&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHOW%2BTO%2BCATCH%2BSANTA%2BCLAUS%2FAlice%2BWalstead.%2F9781728274270"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781728274270"
+        }
+      ]
+    },
+    {
       "age_group": "Ages 6 and up",
       "amazon_product_url": "https://www.amazon.com/dp/1546129952?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -252,12 +308,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781546129950",
       "publisher": "Scholastic",
-      "rank": 5,
-      "rank_last_week": 4,
+      "rank": 6,
+      "rank_last_week": 5,
       "sunday_review_link": "",
       "title": "CHRISTMAS AT HOGWARTS",
       "updated_date": "2026-12-09T15:10:22.729Z",
-      "weeks_on_list": 19,
+      "weeks_on_list": 20,
       "isbns": [
         {
           "isbn10": "",
@@ -288,6 +344,62 @@
       ]
     },
     {
+      "age_group": "Ages 3 to 6",
+      "amazon_product_url": "https://www.amazon.com/dp/1492646318?tag=thenewyorktim-20",
+      "article_chapter_link": "",
+      "asterisk": 0,
+      "author": "Adam Wallace",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781492646310.jpg",
+      "book_image_height": 500,
+      "book_image_width": 500,
+      "book_review_link": "",
+      "book_uri": "nyt://book/aa4ad7f4-f27f-54ef-897f-0da3069855d6",
+      "contributor": "by Adam Wallace. Illustrated by Andy Elkerton",
+      "contributor_note": "Illustrated by Andy Elkerton",
+      "created_date": "2026-12-02T15:31:51.099Z",
+      "dagger": 0,
+      "description": "A tiny narrator dodges traps while making the Christmas rounds. (Ages 3 to 6)",
+      "first_chapter_link": "",
+      "price": "0.00",
+      "primary_isbn10": "",
+      "primary_isbn13": "9781492646310",
+      "publisher": "Sourcebooks Jabberwocky",
+      "rank": 7,
+      "rank_last_week": 1,
+      "sunday_review_link": "",
+      "title": "HOW TO CATCH AN ELF",
+      "updated_date": "2026-12-02T15:31:51.099Z",
+      "weeks_on_list": 57,
+      "isbns": [
+        {
+          "isbn10": "",
+          "isbn13": "9781492646310"
+        }
+      ],
+      "buy_links": [
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/dp/1492646318?tag=thenewyorktim-20"
+        },
+        {
+          "name": "Apple Books",
+          "url": "https://goto.applebooks.apple/9781492646310?at=10lIEQ"
+        },
+        {
+          "name": "Barnes & Noble",
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781492646310&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-an-elf-adam-wallace%2F1123725837%3Fean%3D9781492646310&intsrc=APIG_15890"
+        },
+        {
+          "name": "Books-A-Million",
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHow-Catch-Elf%2FAdam-Wallace%2F9781492646310"
+        },
+        {
+          "name": "Bookshop.org",
+          "url": "https://bookshop.org/a/3546/9781492646310"
+        }
+      ]
+    },
+    {
       "age_group": "Ages 4 and up",
       "amazon_product_url": "https://www.amazon.com/dp/1728223555?tag=thenewyorktim-20",
       "article_chapter_link": "",
@@ -308,12 +420,12 @@
       "primary_isbn10": "",
       "primary_isbn13": "9781728223551",
       "publisher": "Sourcebooks Wonderland",
-      "rank": 6,
-      "rank_last_week": 0,
+      "rank": 8,
+      "rank_last_week": 6,
       "sunday_review_link": "",
       "title": "LITTLE RED SLEIGH",
       "updated_date": "2026-12-16T14:29:59.04Z",
-      "weeks_on_list": 22,
+      "weeks_on_list": 23,
       "isbns": [
         {
           "isbn10": "",
@@ -345,225 +457,113 @@
     },
     {
       "age_group": "Ages 4 to 8",
-      "amazon_product_url": "https://www.amazon.com/dp/B0GJKD21CF?tag=thenewyorktim-20",
+      "amazon_product_url": "https://www.amazon.com/How-Catch-Unicorn-Adam-Wallace/dp/1492669733?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Devin Elle Kurtz",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9798217450152.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
+      "author": "Adam Wallace",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9781492669739.jpg",
+      "book_image_height": 330,
+      "book_image_width": 330,
       "book_review_link": "",
-      "book_uri": "nyt://book/d91897c0-6157-59e3-85b1-86bb47538efc",
-      "contributor": "by Devin Elle Kurtz",
-      "contributor_note": "",
-      "created_date": "2026-11-10T21:32:28.754Z",
-      "dagger": 0,
-      "description": "While delivering Christmas cookies in a snowstorm, Ember the dragon is blown off course down the chimney of a cantankerous giant. (Ages 4 to 8)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9798217450152",
-      "publisher": "Knopf",
-      "rank": 7,
-      "rank_last_week": 6,
-      "sunday_review_link": "",
-      "title": "THE BAKERY DRAGON AND THE GIANT COOKIE",
-      "updated_date": "2026-11-10T21:32:28.754Z",
-      "weeks_on_list": 6,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9798217450152"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/B0GJKD21CF?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9798217118748?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217450152&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fthe-bakery-dragon-and-the-giant-cookie-devin-elle-kurtz%2F1149731561%3Fean%3D9798217450152&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBakery-Dragon-Giant-Cookie%2FDevin-Elle-Kurtz%2F9798217118748"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9798217118748"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 4 to 10",
-      "amazon_product_url": "https://www.amazon.com/dp/1728274273?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Alice Walstead",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781728274270.jpg",
-      "book_image_height": 500,
-      "book_image_width": 500,
-      "book_review_link": "",
-      "book_uri": "nyt://book/d9013a2f-5ef7-5f3f-bb38-2d401fca2add",
-      "contributor": "by Alice Walstead. Illustrated by Andy Elkerton",
+      "book_uri": "nyt://book/c45cf6ec-9c12-534e-99a7-c443a0d375ff",
+      "contributor": "by Adam Wallace. Illustrated by Andy Elkerton",
       "contributor_note": "Illustrated by Andy Elkerton",
-      "created_date": "2026-06-08T16:03:46.948Z",
+      "created_date": "2026-07-01T17:54:34.675Z",
       "dagger": 0,
-      "description": "The How to Catch Kids attempt to snare Santa Claus. (Ages 4 to 10)",
+      "description": "Children attempt to capture the mythical creature. (Ages 4 to 8)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781728274270",
+      "primary_isbn13": "9781492669739",
       "publisher": "Sourcebooks Wonderland",
-      "rank": 8,
+      "rank": 9,
       "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "HOW TO CATCH SANTA CLAUS",
-      "updated_date": "2026-06-08T16:03:46.948Z",
-      "weeks_on_list": 24,
+      "title": "HOW TO CATCH A UNICORN",
+      "updated_date": "2026-07-01T17:54:34.675Z",
+      "weeks_on_list": 66,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781728274270"
+          "isbn13": "9781492669739"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1728274273?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/How-Catch-Unicorn-Adam-Wallace/dp/1492669733?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781728274270?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9781492669739?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781728274270&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-santa-claus-alice-walstead%2F1142781707%3Fean%3D9781728274270&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781492669739&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-a-unicorn-adam-wallace%2F1128943354%3Fean%3D9781492669739&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHOW%2BTO%2BCATCH%2BSANTA%2BCLAUS%2FAlice%2BWalstead.%2F9781728274270"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHOW%2BTO%2BCATCH%2BA%2BUNICORN%2FAdam%2BWallace.%2F9781492669739"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781728274270"
+          "url": "https://bookshop.org/a/3546/9781492669739"
         }
       ]
     },
     {
-      "age_group": "Ages 4 to 8",
-      "amazon_product_url": "https://www.amazon.com/dp/153625505X?tag=thenewyorktim-20",
+      "age_group": "Ages 3 to 5",
+      "amazon_product_url": "https://www.amazon.com/dp/B0DSHGGQ3P?tag=thenewyorktim-20",
       "article_chapter_link": "",
       "asterisk": 0,
-      "author": "Matt Tavares",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781536255058.jpg",
-      "book_image_height": 400,
-      "book_image_width": 312,
-      "book_review_link": "",
-      "book_uri": "nyt://book/a070bd8a-6b7e-5fab-b6eb-c138bf5d47a1",
-      "contributor": "by Matt Tavares",
-      "contributor_note": "",
-      "created_date": "2026-12-09T16:02:06.832Z",
-      "dagger": 0,
-      "description": "The origin story of Dasher, the first of Santa's flying reindeer. (Ages 4 to 8)",
-      "first_chapter_link": "",
-      "price": "0.00",
-      "primary_isbn10": "",
-      "primary_isbn13": "9781536255058",
-      "publisher": "Candlewick",
-      "rank": 9,
-      "rank_last_week": 7,
-      "sunday_review_link": "",
-      "title": "DASHER",
-      "updated_date": "2026-12-09T16:02:06.832Z",
-      "weeks_on_list": 13,
-      "isbns": [
-        {
-          "isbn10": "",
-          "isbn13": "9781536255058"
-        }
-      ],
-      "buy_links": [
-        {
-          "name": "Amazon",
-          "url": "https://www.amazon.com/dp/153625505X?tag=thenewyorktim-20"
-        },
-        {
-          "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781536201376?at=10lIEQ"
-        },
-        {
-          "name": "Barnes and Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781536255058&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fdasher-matt-tavares%2F1130336444%3Fean%3D9781536255058&intsrc=APIG_15890"
-        },
-        {
-          "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FDasher-Animated-Special-Cover%2FMatt-Tavares%2F9781536255058"
-        },
-        {
-          "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781536255058"
-        }
-      ]
-    },
-    {
-      "age_group": "Ages 4 to 8",
-      "amazon_product_url": "https://www.amazon.com/dp/1728276136?tag=thenewyorktim-20",
-      "article_chapter_link": "",
-      "asterisk": 0,
-      "author": "Alice Walstead",
-      "book_image": "https://static01.nyt.com/bestsellers/images/9781728276137.jpg",
-      "book_image_height": 500,
+      "author": "Lauren Holowaty",
+      "book_image": "https://static01.nyt.com/bestsellers/images/9798217050864.jpg",
+      "book_image_height": 499,
       "book_image_width": 500,
       "book_review_link": "",
-      "book_uri": "nyt://book/6bbd5ac7-a808-5448-8c39-7896f76fb733",
-      "contributor": "by Alice Walstead. Illustrated by Andy Elkerton",
-      "contributor_note": "Illustrated by Andy Elkerton",
-      "created_date": "2026-11-18T17:05:44.33Z",
+      "book_uri": "nyt://book/79be2790-a2b0-515b-9458-ca48f2dd4cba",
+      "contributor": "by Lauren Holowaty. Illustrated by Kiara Hankinson, Jemma Bayley and Costa Kassab",
+      "contributor_note": "Illustrated by Kiara Hankinson, Jemma Bayley and Costa Kassab",
+      "created_date": "2026-06-08T16:03:46.503Z",
       "dagger": 0,
-      "description": "The Catch Club Kids attempt to nab Comet the reindeer. (Ages 4 to 8)",
+      "description": "Bluey's take on \"A Visit From St. Nicholas.\" (Ages 3 to 5)",
       "first_chapter_link": "",
       "price": "0.00",
       "primary_isbn10": "",
-      "primary_isbn13": "9781728276137",
-      "publisher": "Sourcebooks Wonderland",
+      "primary_isbn13": "9798217050864",
+      "publisher": "Penguin",
       "rank": 10,
-      "rank_last_week": 3,
+      "rank_last_week": 0,
       "sunday_review_link": "",
-      "title": "HOW TO CATCH A REINDEER",
-      "updated_date": "2026-11-18T17:05:44.33Z",
-      "weeks_on_list": 18,
+      "title": "BLUEY'S NIGHT BEFORE CHRISTMAS",
+      "updated_date": "2026-06-08T16:03:46.503Z",
+      "weeks_on_list": 10,
       "isbns": [
         {
           "isbn10": "",
-          "isbn13": "9781728276137"
+          "isbn13": "9798217050864"
         }
       ],
       "buy_links": [
         {
           "name": "Amazon",
-          "url": "https://www.amazon.com/dp/1728276136?tag=thenewyorktim-20"
+          "url": "https://www.amazon.com/dp/B0DSHGGQ3P?tag=thenewyorktim-20"
         },
         {
           "name": "Apple Books",
-          "url": "https://goto.applebooks.apple/9781728276137?at=10lIEQ"
+          "url": "https://goto.applebooks.apple/9798217050864?at=10lIEQ"
         },
         {
           "name": "Barnes & Noble",
-          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9781728276137&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fhow-to-catch-a-reindeer-alice-walstead%2F1141493572%3Fean%3D9781728276137&intsrc=APIG_15890"
+          "url": "https://barnesandnoble.sjv.io/c/197432/1961179/22009?prodsku=9798217050864&u=https%3A%2F%2Fwww.barnesandnoble.com%2Fw%2Fblueys-night-before-christmas-lauren-holowaty%2F1146895519%3Fean%3D9798217050864&intsrc=APIG_15890"
         },
         {
           "name": "Books-A-Million",
-          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FHOW%2BTO%2BCATCH%2BA%2BREINDEER%2FAlice%2BWalstead.%2F9781728276137"
+          "url": "https://www.anrdoezrs.net/click-7990613-35140?url=https%3A%2F%2Fwww.booksamillion.com%2Fp%2FBlueys-Night-Before-Christmas%2FLauren-Holowaty%2F9798217050864"
         },
         {
           "name": "Bookshop.org",
-          "url": "https://bookshop.org/a/3546/9781728276137"
+          "url": "https://bookshop.org/a/3546/9798217050864"
         }
       ]
     }
